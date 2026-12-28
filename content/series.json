@@ -1,0 +1,169 @@
+[
+ {
+  "id": "krishna-katha",
+  "title": [
+   "Krishna's story",
+   "कृष्ण कथा"
+  ],
+  "image": "krishna",
+  "summary": [
+   "From a prison in Mathura to a friend's handful of rice",
+   "मथुरा के कारागार से मित्र के मुट्ठी भर चावल तक"
+  ],
+  "source": [
+   "Bhagavata Purana",
+   "भागवत पुराण"
+  ],
+  "stories": [
+   "krishna-birth",
+   "krishna-butter",
+   "krishna-kaliya",
+   "krishna-govardhan",
+   "krishna-kamsa",
+   "krishna-sudama"
+  ]
+ },
+ {
+  "id": "ramayana",
+  "title": [
+   "Ramayana",
+   "रामायण"
+  ],
+  "image": "ram",
+  "summary": [
+   "A prince, a promise and the long road home",
+   "एक राजकुमार, एक वचन और घर लौटने का लंबा मार्ग"
+  ],
+  "source": [
+   "Valmiki Ramayana, Ramcharitmanas",
+   "वाल्मीकि रामायण, रामचरितमानस"
+  ],
+  "stories": [
+   "ram-swayamvar",
+   "ram-exile",
+   "ram-shabari",
+   "ram-jatayu",
+   "ram-hanuman-leap",
+   "ram-lanka-burns",
+   "ram-setu",
+   "ram-sanjeevani",
+   "ram-return"
+  ]
+ },
+ {
+  "id": "mahabharata",
+  "title": [
+   "Mahabharata",
+   "महाभारत"
+  ],
+  "image": "s-gita",
+  "summary": [
+   "One family, one war, and every question about right and wrong",
+   "एक परिवार, एक युद्ध और धर्म के सारे प्रश्न"
+  ],
+  "source": [
+   "Mahabharata",
+   "महाभारत"
+  ],
+  "stories": [
+   "mb-bhishma",
+   "mb-ekalavya",
+   "mb-draupadi-swayamvar",
+   "mb-dice",
+   "mb-yaksha",
+   "mb-gita",
+   "mb-abhimanyu",
+   "mb-karna",
+   "mb-last-journey"
+  ]
+ },
+ {
+  "id": "shiva-katha",
+  "title": [
+   "Stories of Shiva",
+   "शिव कथा"
+  ],
+  "image": "shiva",
+  "summary": [
+   "Poison, a river, a long wait and a pillar of light",
+   "विष, एक नदी, लंबी प्रतीक्षा और ज्योति का स्तंभ"
+  ],
+  "source": [
+   "Shiva Purana, Ramayana",
+   "शिव पुराण, रामायण"
+  ],
+  "stories": [
+   "shiva-halahala",
+   "shiva-ganga",
+   "shiva-parvati",
+   "shiva-jyotirlinga"
+  ]
+ },
+ {
+  "id": "devi-katha",
+  "title": [
+   "Stories of the Goddess",
+   "देवी कथा"
+  ],
+  "image": "durga",
+  "summary": [
+   "Strength, fortune and a wife who out-argued Death",
+   "शक्ति, सौभाग्य और यम से तर्क जीतने वाली सावित्री"
+  ],
+  "source": [
+   "Devi Mahatmya, Mahabharata",
+   "देवी माहात्म्य, महाभारत"
+  ],
+  "stories": [
+   "devi-mahishasura",
+   "devi-kali",
+   "devi-lakshmi",
+   "devi-savitri"
+  ]
+ },
+ {
+  "id": "ganesha-katha",
+  "title": [
+   "Stories of Ganesha",
+   "गणेश कथा"
+  ],
+  "image": "d-ganesha",
+  "summary": [
+   "The boy at the door who became first among the gods",
+   "द्वार पर खड़ा बालक जो प्रथम पूज्य बना"
+  ],
+  "source": [
+   "Shiva Purana and folk tradition",
+   "शिव पुराण और लोक परंपरा"
+  ],
+  "stories": [
+   "ganesha-birth",
+   "ganesha-race",
+   "ganesha-tusk",
+   "ganesha-moon"
+  ]
+ },
+ {
+  "id": "bhakt-katha",
+  "title": [
+   "Vishnu and his devotees",
+   "विष्णु और उनके भक्त"
+  ],
+  "image": "s-gajendra",
+  "summary": [
+   "He came each time someone truly called",
+   "जब भी किसी ने सच्चे मन से पुकारा, वे आए"
+  ],
+  "source": [
+   "Bhagavata Purana, Ramayana",
+   "भागवत पुराण, रामायण"
+  ],
+  "stories": [
+   "vishnu-prahlada",
+   "vishnu-dhruva",
+   "vishnu-gajendra",
+   "vishnu-vamana",
+   "hanuman-sun"
+  ]
+ }
+]

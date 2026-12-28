@@ -1,0 +1,456 @@
+[
+ {
+  "id": "home-puja",
+  "title": [
+   "A simple puja at home",
+   "घर पर सरल पूजा"
+  ],
+  "kind": "practice",
+  "image": "diya",
+  "summary": [
+   "Ten quiet minutes, with what you already have",
+   "दस शांत मिनट, जो घर में है उसी से"
+  ],
+  "body": [
+   [
+    "Choose a clean corner, facing east if you can. Bathe, or at least wash your hands and feet. You need only a picture or image, a lamp, a little water, a flower and something sweet."
+   ],
+   [
+    "एक स्वच्छ कोना चुनें, हो सके तो मुख पूर्व की ओर हो। स्नान करें, या कम से कम हाथ-पैर धो लें। केवल एक चित्र या प्रतिमा, एक दीपक, थोड़ा जल, एक फूल और कुछ मीठा चाहिए।"
+   ]
+  ],
+  "steps": [
+   [
+    "Sit still for a few breaths and remember Ganesha.",
+    "कुछ साँसें शांत बैठें और गणेश का स्मरण करें।"
+   ],
+   [
+    "Light the lamp and incense.",
+    "दीपक और धूप जलाएँ।"
+   ],
+   [
+    "Offer water, then sandal paste or kumkum, then the flower.",
+    "जल, फिर चंदन या कुमकुम, फिर फूल अर्पित करें।"
+   ],
+   [
+    "Repeat a mantra you know, 11 or 21 times.",
+    "जो मंत्र आता हो, उसे 11 या 21 बार जपें।"
+   ],
+   [
+    "Offer the sweet as bhog and sing an aarti.",
+    "मीठे का भोग लगाएँ और आरती गाएँ।"
+   ],
+   [
+    "Ask forgiveness for anything missed, and share the prasad.",
+    "कोई भूल हुई हो तो क्षमा माँगें और प्रसाद बाँटें।"
+   ]
+  ]
+ },
+ {
+  "id": "lighting-a-diya",
+  "title": [
+   "Lighting a diya",
+   "दीपक जलाना"
+  ],
+  "kind": "practice",
+  "image": "diyas",
+  "summary": [
+   "The smallest act of worship in the day",
+   "दिन की सबसे छोटी उपासना"
+  ],
+  "body": [
+   [
+    "A lamp lit at dawn and at dusk marks the turning of the day. The flame stands for knowledge, which grows no smaller when it lights another flame."
+   ],
+   [
+    "सुबह और संध्या का दीपक दिन के बदलने का संकेत है। लौ ज्ञान का प्रतीक है, जो दूसरा दीपक जलाकर भी कम नहीं होती।"
+   ]
+  ],
+  "steps": [
+   [
+    "Use a clean lamp with ghee or sesame oil and a cotton wick.",
+    "साफ़ दीपक में घी या तिल का तेल और रुई की बाती लें।"
+   ],
+   [
+    "Place it on a little rice or a small plate, not on the bare floor.",
+    "उसे थोड़े अक्षत या छोटी थाली पर रखें, सीधे धरती पर नहीं।"
+   ],
+   [
+    "Light it with a prayer, for example Shubham Karoti Kalyanam.",
+    "प्रार्थना के साथ जलाएँ, जैसे शुभं करोति कल्याणम्।"
+   ],
+   [
+    "Never leave a flame alone near curtains, children or pets.",
+    "पर्दों, बच्चों या पालतू पशुओं के पास लौ को अकेला न छोड़ें।"
+   ]
+  ]
+ },
+ {
+  "id": "ekadashi-vrat",
+  "title": [
+   "Keeping an Ekadashi fast",
+   "एकादशी व्रत"
+  ],
+  "kind": "practice",
+  "image": "s-tulsi",
+  "summary": [
+   "Twice a month, a lighter day for body and mind",
+   "महीने में दो बार, शरीर और मन के लिए हल्का दिन"
+  ],
+  "body": [
+   [
+    "Ekadashi is the eleventh day of each lunar fortnight and is dear to Vishnu. The usual rule is to avoid grains and beans. Some take only water, many take fruit and milk, and everyone is free to keep it as health allows."
+   ],
+   [
+    "एकादशी हर पक्ष की ग्यारहवीं तिथि है और विष्णु को प्रिय है। सामान्य नियम है कि अन्न और दालें न लें। कुछ लोग केवल जल लेते हैं, अनेक फल और दूध, और हर कोई अपने स्वास्थ्य के अनुसार इसे रख सकता है।"
+   ]
+  ],
+  "steps": [
+   [
+    "Eat a simple, early meal on the evening before.",
+    "पिछली संध्या जल्दी और सादा भोजन करें।"
+   ],
+   [
+    "Offer tulsi to Vishnu, plucked the day before.",
+    "विष्णु को तुलसी चढ़ाएँ, जो एक दिन पहले तोड़ी गई हो।"
+   ],
+   [
+    "Take fruit, milk, nuts, potato or sabudana.",
+    "फल, दूध, मेवे, आलू या साबूदाना लें।"
+   ],
+   [
+    "Read or listen to something sacred in place of the screen.",
+    "स्क्रीन के बदले कुछ पावन पढ़ें या सुनें।"
+   ],
+   [
+    "Break the fast next morning after sunrise.",
+    "अगली सुबह सूर्योदय के बाद पारण करें।"
+   ],
+   [
+    "If you are pregnant, diabetic, elderly or on medicine, ask your doctor first.",
+    "गर्भवती, मधुमेह के रोगी, वृद्ध या दवा लेने वाले पहले डॉक्टर से पूछें।"
+   ]
+  ]
+ },
+ {
+  "id": "japa-mala",
+  "title": [
+   "How to do japa",
+   "जप कैसे करें"
+  ],
+  "kind": "practice",
+  "image": "river",
+  "summary": [
+   "One name, 108 beads, and a mind that slowly settles",
+   "एक नाम, 108 मनके और धीरे-धीरे ठहरता मन"
+  ],
+  "body": [
+   [
+    "Japa is the quiet repetition of a mantra. A mala has 108 beads and one larger bead called the meru, where a round ends. You can use a tulsi, rudraksha or sandal mala, your fingers, or the counter in this app."
+   ],
+   [
+    "जप मंत्र का शांत दोहराव है। माला में 108 मनके और एक बड़ा मनका होता है जिसे मेरु कहते हैं, जहाँ एक माला पूरी होती है। तुलसी, रुद्राक्ष या चंदन की माला लें, उँगलियों पर गिनें, या इस ऐप के जप काउंटर का उपयोग करें।"
+   ]
+  ],
+  "steps": [
+   [
+    "Sit comfortably with a straight back.",
+    "पीठ सीधी रखकर आराम से बैठें।"
+   ],
+   [
+    "Hold the mala in the right hand, over the middle finger.",
+    "माला दाहिने हाथ में मध्यमा उँगली पर रखें।"
+   ],
+   [
+    "Move one bead with the thumb for each repetition.",
+    "हर जप पर अँगूठे से एक मनका आगे बढ़ाएँ।"
+   ],
+   [
+    "At the meru, turn the mala around and do not cross it.",
+    "मेरु आने पर माला पलट लें, उसे पार न करें।"
+   ],
+   [
+    "When the mind wanders, return to the sound without scolding yourself.",
+    "मन भटके तो स्वयं को कोसे बिना ध्वनि पर लौट आएँ।"
+   ]
+  ]
+ },
+ {
+  "id": "temple-visit",
+  "title": [
+   "Visiting a temple",
+   "मंदिर कैसे जाएँ"
+  ],
+  "kind": "practice",
+  "image": "templedusk",
+  "summary": [
+   "What to wear, what to carry and how to take darshan",
+   "क्या पहनें, क्या ले जाएँ और दर्शन कैसे करें"
+  ],
+  "body": [
+   [
+    "A temple is treated as the home of the deity, so we enter as respectful guests. Customs differ from place to place. When in doubt, watch what the elders do or ask the priest."
+   ],
+   [
+    "मंदिर को देवता का घर माना जाता है, इसलिए हम आदर से अतिथि की तरह जाते हैं। परंपराएँ स्थान के अनुसार बदलती हैं। संशय हो तो बड़ों को देखें या पुजारी से पूछ लें।"
+   ]
+  ],
+  "steps": [
+   [
+    "Bathe and wear clean clothes that cover shoulders and knees.",
+    "स्नान कर स्वच्छ वस्त्र पहनें, जो कंधे और घुटने ढकें।"
+   ],
+   [
+    "Leave shoes outside and wash your feet if there is water.",
+    "जूते बाहर उतारें और जल हो तो पैर धो लें।"
+   ],
+   [
+    "Ring the bell softly and keep your phone silent.",
+    "घंटी धीरे से बजाएँ और फ़ोन मौन रखें।"
+   ],
+   [
+    "After darshan, walk around the shrine clockwise.",
+    "दर्शन के बाद दक्षिणावर्त परिक्रमा करें।"
+   ],
+   [
+    "Receive prasad in the right hand.",
+    "प्रसाद दाहिने हाथ में लें।"
+   ],
+   [
+    "Photograph only where it is allowed.",
+    "जहाँ अनुमति हो, वहीं चित्र लें।"
+   ]
+  ]
+ },
+ {
+  "id": "sankalp",
+  "title": [
+   "Beginning a daily practice",
+   "नित्य साधना की शुरुआत"
+  ],
+  "kind": "practice",
+  "image": "boats",
+  "summary": [
+   "Small enough to keep, steady enough to change you",
+   "इतनी छोटी कि निभ जाए, इतनी नियमित कि बदल दे"
+  ],
+  "body": [
+   [
+    "A sankalp is a clear promise you make to yourself before God. The tradition prefers something small done every day to something grand done once."
+   ],
+   [
+    "संकल्प वह स्पष्ट वचन है जो आप ईश्वर के सामने स्वयं को देते हैं। परंपरा एक बार के बड़े काम से अधिक, प्रतिदिन के छोटे काम को महत्व देती है।"
+   ]
+  ],
+  "steps": [
+   [
+    "Choose one thing: a lamp, one verse or one mala.",
+    "एक काम चुनें, एक दीप, एक श्लोक या एक माला।"
+   ],
+   [
+    "Fix the time and place, and keep them the same.",
+    "समय और स्थान तय करें और वही रखें।"
+   ],
+   [
+    "Say aloud how many days you will do it, for example 21.",
+    "बोलकर कहें कि कितने दिन करेंगे, जैसे 21।"
+   ],
+   [
+    "If you miss a day, begin again the next morning.",
+    "एक दिन छूट जाए तो अगली सुबह फिर शुरू करें।"
+   ]
+  ]
+ },
+ {
+  "id": "dharma",
+  "title": [
+   "Dharma",
+   "धर्म"
+  ],
+  "kind": "idea",
+  "image": "wheel",
+  "summary": [
+   "What holds life together",
+   "जो जीवन को धारण करता है"
+  ],
+  "body": [
+   [
+    "Dharma comes from a root that means to hold or support. It is wider than religion. It is the right conduct that keeps a person, a family and a society from falling apart. Truth, non-violence, honesty and self-control are dharma for everyone.",
+    "There is also a dharma of the moment: what a parent, a student, a doctor or a friend should do right now. The Mahabharata admits that this is often hard to see. Its advice is to ask whether an act would be bearable if it were done to you."
+   ],
+   [
+    "धर्म शब्द जिस धातु से बना है उसका अर्थ है धारण करना, सँभालना। यह मज़हब से व्यापक है। यह वह उचित आचरण है जो व्यक्ति, परिवार और समाज को बिखरने से बचाता है। सत्य, अहिंसा, ईमानदारी और संयम सबके लिए धर्म हैं।",
+    "एक धर्म उस क्षण का भी होता है, कि माता-पिता, विद्यार्थी, चिकित्सक या मित्र को इस समय क्या करना चाहिए। महाभारत मानती है कि इसे पहचानना प्रायः कठिन है। उसकी सलाह है कि सोचें, वही व्यवहार आपके साथ हो तो क्या सह पाएँगे।"
+   ]
+  ],
+  "steps": []
+ },
+ {
+  "id": "karma",
+  "title": [
+   "Karma",
+   "कर्म"
+  ],
+  "kind": "idea",
+  "image": "lotus",
+  "summary": [
+   "Action, and what grows from it",
+   "कर्म, और उससे उगने वाला फल"
+  ],
+  "body": [
+   [
+    "Karma simply means action. Every thought, word and deed plants a seed, and its fruit comes in its own season. This is not punishment by an angry God, and it is not a reason to blame someone who is suffering.",
+    "The Gita adds something freeing: you have a right to your action, not to its fruit. Do the work well, offer the result, and move on lighter."
+   ],
+   [
+    "कर्म का सीधा अर्थ है कार्य। हर विचार, वचन और कर्म एक बीज है, जिसका फल अपने समय पर आता है। यह किसी क्रोधित ईश्वर का दंड नहीं है, और न ही किसी दुखी व्यक्ति को दोष देने का कारण।",
+    "गीता इसमें मुक्त करने वाली बात जोड़ती है। अधिकार कर्म पर है, फल पर नहीं। काम अच्छे से करें, फल अर्पित करें और हल्के मन से आगे बढ़ें।"
+   ]
+  ],
+  "steps": []
+ },
+ {
+  "id": "atman",
+  "title": [
+   "Atman",
+   "आत्मा"
+  ],
+  "kind": "idea",
+  "image": "river",
+  "summary": [
+   "The one who is watching",
+   "वह जो देख रहा है"
+  ],
+  "body": [
+   [
+    "Your body has changed since childhood, and so have your thoughts. Yet something has been present through it all. The Upanishads call this quiet witness the atman, and say that it was never born and does not die.",
+    "Their boldest teaching is Tat tvam asi, \"you are that\": the self within you and the reality behind the universe are not two. Schools of Vedanta explain this in different ways, and all agree that it is worth a lifetime of asking."
+   ],
+   [
+    "बचपन से अब तक आपका शरीर बदला है और विचार भी। फिर भी कुछ है जो इस सबके बीच बना रहा। उपनिषद् इस शांत साक्षी को आत्मा कहते हैं, जो न जन्मी है न मरती है।",
+    "उनका सबसे साहसी वचन है तत् त्वम् असि, \"वह तुम हो\"। आपके भीतर की आत्मा और जगत का मूल सत्य दो नहीं हैं। वेदांत की अलग-अलग परंपराएँ इसे अलग ढंग से समझाती हैं, पर सब मानती हैं कि यह प्रश्न जीवन भर पूछने योग्य है।"
+   ]
+  ],
+  "steps": []
+ },
+ {
+  "id": "moksha",
+  "title": [
+   "Moksha",
+   "मोक्ष"
+  ],
+  "kind": "idea",
+  "image": "lotus",
+  "summary": [
+   "Freedom, the last of the four aims",
+   "स्वतंत्रता, चार पुरुषार्थों में अंतिम"
+  ],
+  "body": [
+   [
+    "Tradition gives human life four aims: dharma (right living), artha (wealth earned honestly), kama (love and enjoyment) and moksha (freedom). The first three are not looked down upon. They are asked to walk with dharma.",
+    "Moksha is release from the round of birth and death, and from the feeling of being small and separate. Some reach for it by knowledge, some by love, some by selfless work, and some by stilling the mind."
+   ],
+   [
+    "परंपरा मनुष्य जीवन के चार पुरुषार्थ बताती है। धर्म यानी उचित जीवन, अर्थ यानी ईमानदारी से कमाया धन, काम यानी प्रेम और आनंद, और मोक्ष यानी मुक्ति। पहले तीन को हीन नहीं माना गया, बस धर्म के साथ चलने को कहा गया है।",
+    "मोक्ष जन्म-मृत्यु के चक्र से मुक्ति है, और स्वयं को छोटा और अलग मानने के भाव से भी। कोई इसे ज्ञान से खोजता है, कोई प्रेम से, कोई निष्काम कर्म से और कोई मन को शांत करके।"
+   ]
+  ],
+  "steps": []
+ },
+ {
+  "id": "bhakti",
+  "title": [
+   "Bhakti",
+   "भक्ति"
+  ],
+  "kind": "idea",
+  "image": "flute",
+  "summary": [
+   "Loving God in the way that comes naturally to you",
+   "ईश्वर से वैसे प्रेम करना जैसे आपको सहज लगे"
+  ],
+  "body": [
+   [
+    "Bhakti is devotion with feeling. Mirabai sang to Krishna as her beloved, Tulsidas served Rama as his master, Yashoda scolded God as her son, and Surdas spoke to him as a friend. Tradition holds each of these to be complete.",
+    "The Bhagavata lists nine ways, among them listening, singing, remembering, serving and surrender. None of them asks for money, learning or birth in a certain family. Shabari offered berries, and that was enough."
+   ],
+   [
+    "भक्ति भाव भरा समर्पण है। मीराबाई ने कृष्ण को प्रियतम मानकर गाया, तुलसीदास ने राम की स्वामी मानकर सेवा की, यशोदा ने ईश्वर को पुत्र समझकर डाँटा और सूरदास ने सखा की तरह बात की। परंपरा इनमें से हर भाव को पूर्ण मानती है।",
+    "भागवत नवधा भक्ति बताता है, जिनमें श्रवण, कीर्तन, स्मरण, सेवा और आत्मनिवेदन हैं। इनमें से किसी के लिए धन, विद्या या विशेष कुल में जन्म आवश्यक नहीं। शबरी ने बेर दिए थे, और वही पर्याप्त था।"
+   ]
+  ],
+  "steps": []
+ },
+ {
+  "id": "yoga",
+  "title": [
+   "The four paths of yoga",
+   "योग के चार मार्ग"
+  ],
+  "kind": "idea",
+  "image": "boats",
+  "summary": [
+   "More than postures",
+   "आसनों से कहीं आगे"
+  ],
+  "body": [
+   [
+    "Yoga means joining. The Gita and later teachers describe four paths: karma yoga, the way of selfless work; bhakti yoga, the way of love; jnana yoga, the way of understanding; and raja yoga, the way of meditation set out by Patanjali.",
+    "Few people walk only one. Work, prayer, study and stillness can share a single day. Asanas are one of Patanjali's eight limbs, and they begin after kindness and truthfulness."
+   ],
+   [
+    "योग का अर्थ है जुड़ना। गीता और बाद के आचार्य चार मार्ग बताते हैं। कर्म योग निष्काम सेवा का मार्ग है, भक्ति योग प्रेम का, ज्ञान योग समझ का और राज योग ध्यान का, जिसे पतंजलि ने सूत्रबद्ध किया।",
+    "शायद ही कोई केवल एक मार्ग पर चलता हो। काम, प्रार्थना, स्वाध्याय और मौन एक ही दिन में साथ रह सकते हैं। आसन पतंजलि के आठ अंगों में से एक है, और वह अहिंसा तथा सत्य के बाद आता है।"
+   ]
+  ],
+  "steps": []
+ },
+ {
+  "id": "scriptures",
+  "title": [
+   "The scriptures at a glance",
+   "धर्मग्रंथ एक दृष्टि में"
+  ],
+  "kind": "idea",
+  "image": "s-kurukshetra",
+  "summary": [
+   "Where to begin, and what each book is",
+   "कहाँ से शुरू करें, और कौन सा ग्रंथ क्या है"
+  ],
+  "body": [
+   [
+    "The Vedas are the oldest: Rig, Yajur, Sama and Atharva, heard by the rishis and passed on by voice. The Upanishads, at their end, ask who we are. The Ramayana and Mahabharata carry the same wisdom as stories, and the Bhagavad Gita sits inside the Mahabharata. The eighteen major Puranas tell of the gods, creation and devotees.",
+    "If you are starting now, begin with the Gita or the Ramayana and read a little each day. Regional works such as the Ramcharitmanas, Kamba Ramayanam, Jnaneshwari and Tiruppavai are loved every bit as much."
+   ],
+   [
+    "वेद सबसे प्राचीन हैं, ऋग्, यजुर्, साम और अथर्व, जिन्हें ऋषियों ने सुना और वाणी से आगे पहुँचाया। उनके अंत में आने वाले उपनिषद् पूछते हैं कि हम कौन हैं। रामायण और महाभारत वही ज्ञान कथाओं में देते हैं, और भगवद्गीता महाभारत के भीतर है। अठारह महापुराण देवताओं, सृष्टि और भक्तों की कथाएँ कहते हैं।",
+    "यदि अभी शुरू कर रहे हैं, तो गीता या रामायण से आरंभ करें और प्रतिदिन थोड़ा पढ़ें। रामचरितमानस, कंब रामायणम्, ज्ञानेश्वरी और तिरुप्पावै जैसे क्षेत्रीय ग्रंथ भी उतने ही प्रिय हैं।"
+   ]
+  ],
+  "steps": []
+ },
+ {
+  "id": "namaste",
+  "title": [
+   "Namaste",
+   "नमस्ते"
+  ],
+  "kind": "idea",
+  "image": "s-shabari",
+  "summary": [
+   "A greeting that bows to what is sacred in the other",
+   "अभिवादन, जो सामने वाले में बसे ईश्वर को प्रणाम करता है"
+  ],
+  "body": [
+   [
+    "Namah te means \"I bow to you\". Palms meet at the heart, the head lowers a little, and for a moment two people are equal. The same gesture is offered to God, to parents, to a guest and to a stranger.",
+    "Touching the feet of elders comes from the same feeling, and the blessing given in return completes it."
+   ],
+   [
+    "नमः ते का अर्थ है \"आपको प्रणाम\"। हथेलियाँ हृदय के पास जुड़ती हैं, सिर थोड़ा झुकता है और एक क्षण के लिए दोनों बराबर हो जाते हैं। यही मुद्रा ईश्वर, माता-पिता, अतिथि और अपरिचित, सबके लिए है।",
+    "बड़ों के चरण छूना भी इसी भाव से आता है, और बदले में मिला आशीर्वाद उसे पूर्ण करता है।"
+   ]
+  ],
+  "steps": []
+ }
+]

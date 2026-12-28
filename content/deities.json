@@ -1,0 +1,1244 @@
+[
+ {
+  "id": "ganesha",
+  "title": [
+   "Ganesha",
+   "गणेश"
+  ],
+  "image": "d-ganesha",
+  "days": [
+   3
+  ],
+  "prayer": "ganesh-mantra",
+  "aliases": [
+   "ganpati",
+   "ganapati",
+   "vinayaka",
+   "vinayak",
+   "gajanan",
+   "ganesh",
+   "गणपति",
+   "विनायक",
+   "गजानन",
+   "विघ्नहर्ता"
+  ],
+  "summary": [
+   "Remover of obstacles, honoured before every beginning",
+   "विघ्नहर्ता, हर शुभ कार्य में प्रथम पूज्य"
+  ],
+  "body": [
+   [
+    "Ganesha is the son of Shiva and Parvati and the first to be remembered in any puja. Weddings, new shops, exams and journeys begin with his name. His elephant head stands for wisdom, his large ears for listening, and his small eyes for close attention.",
+    "He is loved as much as he is worshipped. People speak to him the way they would speak to a kind elder in the house, and offer him modak, durva grass and red flowers."
+   ],
+   [
+    "गणेश शिव और पार्वती के पुत्र हैं और हर पूजा में सबसे पहले उनका स्मरण होता है। विवाह हो, नई दुकान, परीक्षा या यात्रा, शुरुआत उन्हीं के नाम से होती है। उनका हाथी का मस्तक बुद्धि का, बड़े कान सुनने का और छोटी आँखें एकाग्रता का संकेत हैं।",
+    "उन्हें जितना पूजा जाता है, उतना ही प्यार भी किया जाता है। लोग उनसे घर के किसी स्नेही बड़े की तरह बात करते हैं और मोदक, दूर्वा तथा लाल फूल चढ़ाते हैं।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Modak",
+     "मोदक"
+    ],
+    "meaning": [
+     "The sweetness of knowledge, found inside",
+     "ज्ञान की मिठास, जो भीतर मिलती है"
+    ]
+   },
+   {
+    "name": [
+     "Broken tusk",
+     "एकदंत"
+    ],
+    "meaning": [
+     "Giving up something of one's own for good work",
+     "अच्छे काम के लिए अपना कुछ त्याग देना"
+    ]
+   },
+   {
+    "name": [
+     "The mouse",
+     "मूषक"
+    ],
+    "meaning": [
+     "Restless desire, calmed and put to use",
+     "चंचल इच्छा, जो वश में आकर काम आती है"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shiva",
+  "title": [
+   "Shiva",
+   "शिव"
+  ],
+  "image": "d-shiva",
+  "days": [
+   1
+  ],
+  "prayer": "om-namah-shivaya",
+  "aliases": [
+   "mahadev",
+   "mahadeva",
+   "shankar",
+   "bholenath",
+   "shambhu",
+   "rudra",
+   "neelkanth",
+   "nataraja",
+   "महादेव",
+   "शंकर",
+   "भोलेनाथ",
+   "नीलकंठ",
+   "नटराज"
+  ],
+  "summary": [
+   "Mahadeva, lord of stillness and of change",
+   "महादेव, ध्यान और परिवर्तन के स्वामी"
+  ],
+  "body": [
+   [
+    "Shiva sits in meditation on Mount Kailash with ash on his skin and the Ganga in his hair. He is also Nataraja, whose dance ends one age and begins another. In the Trimurti he is the one who dissolves, so that something new can be born.",
+    "Devotees call him Bholenath, the innocent lord, because he is easily pleased. Water and a few bel leaves, offered with an honest heart, are enough. Mondays, the month of Shravan and Maha Shivaratri are specially his."
+   ],
+   [
+    "शिव कैलास पर्वत पर ध्यान में बैठते हैं, शरीर पर भस्म और जटाओं में गंगा। वे ही नटराज भी हैं, जिनके नृत्य से एक युग समाप्त होता है और दूसरा आरंभ। त्रिमूर्ति में वे संहार करते हैं, ताकि कुछ नया जन्म ले सके।",
+    "भक्त उन्हें भोलेनाथ कहते हैं, क्योंकि वे सहज ही प्रसन्न हो जाते हैं। सच्चे मन से चढ़ाया जल और कुछ बेलपत्र ही पर्याप्त हैं। सोमवार, सावन का महीना और महाशिवरात्रि उन्हें विशेष प्रिय हैं।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Third eye",
+     "तीसरा नेत्र"
+    ],
+    "meaning": [
+     "Insight that burns away illusion",
+     "वह दृष्टि जो भ्रम को जला देती है"
+    ]
+   },
+   {
+    "name": [
+     "Crescent moon",
+     "अर्धचंद्र"
+    ],
+    "meaning": [
+     "Time, and a mind kept cool",
+     "समय और शीतल मन"
+    ]
+   },
+   {
+    "name": [
+     "Trident",
+     "त्रिशूल"
+    ],
+    "meaning": [
+     "Mastery over the three gunas",
+     "तीनों गुणों पर अधिकार"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vishnu",
+  "title": [
+   "Vishnu",
+   "विष्णु"
+  ],
+  "image": "d-vishnu",
+  "days": [
+   4
+  ],
+  "prayer": "vasudeva-mantra",
+  "aliases": [
+   "narayan",
+   "narayana",
+   "hari",
+   "jagdish",
+   "satyanarayan",
+   "नारायण",
+   "हरि",
+   "जगदीश",
+   "सत्यनारायण"
+  ],
+  "summary": [
+   "The preserver, who comes whenever dharma is in danger",
+   "पालनकर्ता, जो धर्म पर संकट आने पर अवतार लेते हैं"
+  ],
+  "body": [
+   [
+    "Vishnu rests on the serpent Shesha in the ocean of milk, with Lakshmi beside him, and holds the world in balance. When the balance breaks, he comes down. Tradition counts ten main avatars, from Matsya the fish to Rama, Krishna and Kalki, who is yet to come.",
+    "Thursday and Ekadashi are kept for him. Tulsi leaves are his favourite offering, and many homes hold a Satyanarayan katha at important times."
+   ],
+   [
+    "विष्णु क्षीरसागर में शेषनाग पर विश्राम करते हैं, साथ में लक्ष्मी विराजती हैं, और वे संसार का संतुलन बनाए रखते हैं। जब यह संतुलन टूटता है, वे अवतार लेते हैं। परंपरा में दस प्रमुख अवतार माने जाते हैं, मत्स्य से लेकर राम, कृष्ण और कल्कि तक, जिनका आना अभी शेष है।",
+    "गुरुवार और एकादशी उनके दिन हैं। तुलसीदल उन्हें सबसे प्रिय है, और अनेक घरों में शुभ अवसरों पर सत्यनारायण की कथा होती है।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Conch",
+     "शंख"
+    ],
+    "meaning": [
+     "The first sound, a call to wake up",
+     "आदि नाद, जागने का आह्वान"
+    ]
+   },
+   {
+    "name": [
+     "Discus",
+     "सुदर्शन चक्र"
+    ],
+    "meaning": [
+     "Time and justice that never miss",
+     "समय और न्याय, जो कभी नहीं चूकते"
+    ]
+   },
+   {
+    "name": [
+     "Lotus",
+     "कमल"
+    ],
+    "meaning": [
+     "Staying pure in the middle of the world",
+     "संसार में रहकर भी निर्मल रहना"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "krishna",
+  "title": [
+   "Krishna",
+   "कृष्ण"
+  ],
+  "image": "krishna",
+  "days": [
+   3
+  ],
+  "prayer": "vasudeva-mantra",
+  "aliases": [
+   "kanha",
+   "govind",
+   "govinda",
+   "gopal",
+   "madhav",
+   "shyam",
+   "kishan",
+   "banke bihari",
+   "कान्हा",
+   "गोविंद",
+   "गोपाल",
+   "माधव",
+   "श्याम",
+   "बिहारी"
+  ],
+  "summary": [
+   "The flute player of Vrindavan and the teacher of the Gita",
+   "वृंदावन के मुरलीधर और गीता के उपदेशक"
+  ],
+  "body": [
+   [
+    "Krishna is the eighth avatar of Vishnu. He was born in a prison in Mathura and raised by Yashoda and Nanda in Gokul. As a child he stole butter, and as a young man he played the flute for the whole of Vrindavan. On the field of Kurukshetra he gave Arjuna the Bhagavad Gita.",
+    "People love him in every relationship: as a baby in the cradle, a friend, a beloved, a guide. Perhaps no other form of God feels so close to so many."
+   ],
+   [
+    "कृष्ण विष्णु के आठवें अवतार हैं। उनका जन्म मथुरा के कारागार में हुआ और गोकुल में यशोदा और नंद ने उन्हें पाला। बचपन में उन्होंने माखन चुराया, किशोर होकर सारे वृंदावन को अपनी बाँसुरी सुनाई, और कुरुक्षेत्र के मैदान में अर्जुन को भगवद्गीता दी।",
+    "भक्त उन्हें हर संबंध में प्रेम करते हैं, पालने के शिशु की तरह, सखा की तरह, प्रियतम की तरह, मार्गदर्शक की तरह। शायद इसीलिए वे इतने लोगों को इतने अपने लगते हैं।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Flute",
+     "बाँसुरी"
+    ],
+    "meaning": [
+     "A life emptied of ego, so that music can pass through",
+     "अहंकार से खाली जीवन, जिसमें संगीत बह सके"
+    ]
+   },
+   {
+    "name": [
+     "Peacock feather",
+     "मोरपंख"
+    ],
+    "meaning": [
+     "Beauty worn lightly",
+     "सहज और सरल सौंदर्य"
+    ]
+   },
+   {
+    "name": [
+     "Butter",
+     "माखन"
+    ],
+    "meaning": [
+     "The pure heart he comes to steal",
+     "निर्मल मन, जिसे वे चुराने आते हैं"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rama",
+  "title": [
+   "Rama",
+   "राम"
+  ],
+  "image": "d-rama",
+  "days": [
+   2
+  ],
+  "prayer": "ram-mantra",
+  "aliases": [
+   "ram",
+   "shri ram",
+   "ramchandra",
+   "raghav",
+   "raghupati",
+   "श्रीराम",
+   "रामचंद्र",
+   "राघव",
+   "रघुपति"
+  ],
+  "summary": [
+   "Maryada Purushottam, who kept his word at every cost",
+   "मर्यादा पुरुषोत्तम, जिन्होंने हर मूल्य पर वचन निभाया"
+  ],
+  "body": [
+   [
+    "Rama, prince of Ayodhya and seventh avatar of Vishnu, gave up a throne on the morning it was to be his, so that his father's promise would not be broken. He spent fourteen years in the forest, made friends of boatmen and vanaras, and defeated Ravana.",
+    "His name is a greeting, a prayer and a farewell. He is remembered as a son, brother, husband and king who asked first what was right and only then what was easy."
+   ],
+   [
+    "अयोध्या के राजकुमार और विष्णु के सातवें अवतार राम ने उसी सुबह राजसिंहासन छोड़ दिया जिस दिन वह उन्हें मिलना था, ताकि पिता का वचन न टूटे। चौदह वर्ष वन में रहे, केवट और वानरों को मित्र बनाया और रावण को पराजित किया।",
+    "उनका नाम अभिवादन भी है, प्रार्थना भी और विदाई भी। उन्हें ऐसे पुत्र, भाई, पति और राजा के रूप में याद किया जाता है जिन्होंने पहले यह पूछा कि उचित क्या है, फिर यह कि सरल क्या है।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Bow",
+     "धनुष"
+    ],
+    "meaning": [
+     "Strength held ready, used only when needed",
+     "सामर्थ्य जो तैयार रहे, पर आवश्यकता पर ही चले"
+    ]
+   },
+   {
+    "name": [
+     "Bark robes",
+     "वल्कल वस्त्र"
+    ],
+    "meaning": [
+     "Dignity that does not depend on riches",
+     "वह गरिमा जो वैभव पर निर्भर नहीं"
+    ]
+   },
+   {
+    "name": [
+     "His name",
+     "राम नाम"
+    ],
+    "meaning": [
+     "The simplest prayer of all",
+     "सबसे सरल प्रार्थना"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hanuman",
+  "title": [
+   "Hanuman",
+   "हनुमान"
+  ],
+  "image": "d-hanuman",
+  "days": [
+   2,
+   6
+  ],
+  "prayer": "hanuman-mantra",
+  "aliases": [
+   "bajrangbali",
+   "bajrang bali",
+   "maruti",
+   "anjaneya",
+   "pavanputra",
+   "balaji",
+   "sankat mochan",
+   "बजरंगबली",
+   "मारुति",
+   "पवनपुत्र",
+   "संकटमोचन",
+   "महावीर"
+  ],
+  "summary": [
+   "Strength in the service of love",
+   "प्रेम की सेवा में लगी शक्ति"
+  ],
+  "body": [
+   [
+    "Hanuman, son of Anjani and the wind god, leapt across the ocean to find Sita, set Lanka alight, and carried a mountain through the night to save Lakshmana. For all this he asked nothing. When asked who he was, he gave one answer: Rama's servant.",
+    "He is called on in times of fear and in illness, before exams and before a match in the akhara. The Hanuman Chalisa is recited in his honour on Tuesdays and Saturdays."
+   ],
+   [
+    "अंजनी और पवनदेव के पुत्र हनुमान ने सीता की खोज में समुद्र लाँघा, लंका जलाई और लक्ष्मण को बचाने के लिए रातोंरात पर्वत उठा लाए। इस सबके बदले उन्होंने कुछ नहीं माँगा। परिचय पूछने पर उनका एक ही उत्तर था, राम का सेवक।",
+    "भय और रोग में, परीक्षा से पहले और अखाड़े में उतरने से पहले लोग उन्हीं को पुकारते हैं। मंगलवार और शनिवार को उनके लिए हनुमान चालीसा का पाठ होता है।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Mace",
+     "गदा"
+    ],
+    "meaning": [
+     "Courage that protects",
+     "रक्षा करने वाला साहस"
+    ]
+   },
+   {
+    "name": [
+     "The mountain",
+     "संजीवनी पर्वत"
+    ],
+    "meaning": [
+     "When unsure, do more than was asked",
+     "दुविधा हो तो कहे से अधिक कर देना"
+    ]
+   },
+   {
+    "name": [
+     "Sindoor",
+     "सिंदूर"
+    ],
+    "meaning": [
+     "Devotion worn openly",
+     "खुलकर धारण की गई भक्ति"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "durga",
+  "title": [
+   "Durga",
+   "दुर्गा"
+  ],
+  "image": "d-durga",
+  "days": [
+   5
+  ],
+  "prayer": "durga-mantra",
+  "aliases": [
+   "amba",
+   "ambe",
+   "sherawali",
+   "bhavani",
+   "jagdamba",
+   "mata rani",
+   "vaishno devi",
+   "अम्बा",
+   "अम्बे",
+   "शेरावाली",
+   "भवानी",
+   "जगदंबा",
+   "माता रानी"
+  ],
+  "summary": [
+   "The mother who fights for her children",
+   "अपनी संतानों के लिए लड़ने वाली माँ"
+  ],
+  "body": [
+   [
+    "When no god alone could stop Mahishasura, the light of all the gods came together and became Durga. She rode out on a lion with a weapon in each hand and a calm face, and after nine nights of battle the demon was gone.",
+    "She is worshipped in nine forms during Navratri. To her devotees she is Shakti, the energy without which nothing moves, and also simply Maa."
+   ],
+   [
+    "जब महिषासुर को कोई देवता अकेले न रोक सका, तब सब देवताओं का तेज मिलकर दुर्गा बना। हर हाथ में शस्त्र और मुख पर शांति लिए वे सिंह पर सवार होकर निकलीं, और नौ रातों के युद्ध के बाद असुर का अंत हुआ।",
+    "नवरात्रि में उनके नौ रूपों की पूजा होती है। भक्तों के लिए वे शक्ति हैं, जिनके बिना कुछ नहीं चलता, और साथ ही बस माँ भी।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Lion",
+     "सिंह"
+    ],
+    "meaning": [
+     "Power that obeys what is right",
+     "वह बल जो धर्म के अधीन है"
+    ]
+   },
+   {
+    "name": [
+     "Many arms",
+     "अनेक भुजाएँ"
+    ],
+    "meaning": [
+     "Help from every direction",
+     "हर दिशा से मिलने वाली सहायता"
+    ]
+   },
+   {
+    "name": [
+     "Calm face",
+     "शांत मुख"
+    ],
+    "meaning": [
+     "Fighting without hatred",
+     "बिना घृणा के संघर्ष"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lakshmi",
+  "title": [
+   "Lakshmi",
+   "लक्ष्मी"
+  ],
+  "image": "d-lakshmi",
+  "days": [
+   5
+  ],
+  "prayer": "lakshmi-mantra",
+  "aliases": [
+   "laxmi",
+   "mahalakshmi",
+   "mahalaxmi",
+   "shri",
+   "padma",
+   "kamala",
+   "महालक्ष्मी",
+   "श्री",
+   "कमला",
+   "पद्मा"
+  ],
+  "summary": [
+   "Goddess of fortune, beauty and a well-kept home",
+   "सौभाग्य, सौंदर्य और सुव्यवस्थित घर की देवी"
+  ],
+  "body": [
+   [
+    "Lakshmi rose from the churning of the ocean, seated on a lotus, and chose Vishnu. She brings prosperity, and tradition gives the word a wide meaning: health, courage, children, learning and good conduct are all her gifts.",
+    "On Diwali night homes are cleaned, lamps are lit and doors are left open for her. It is said that she does not stay where there is laziness, quarrelling or disrespect."
+   ],
+   [
+    "लक्ष्मी समुद्र मंथन से कमल पर विराजमान प्रकट हुईं और विष्णु का वरण किया। वे समृद्धि देती हैं, और परंपरा में समृद्धि का अर्थ बहुत व्यापक है। स्वास्थ्य, साहस, संतान, विद्या और सदाचार, सब उन्हीं के वरदान हैं।",
+    "दीपावली की रात घर साफ़ किए जाते हैं, दीप जलते हैं और उनके लिए द्वार खुले रखे जाते हैं। कहा जाता है कि जहाँ आलस्य, कलह या अनादर हो, वहाँ वे नहीं ठहरतीं।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Lotus",
+     "कमल"
+    ],
+    "meaning": [
+     "Wealth without stain",
+     "निष्कलंक समृद्धि"
+    ]
+   },
+   {
+    "name": [
+     "Falling coins",
+     "स्वर्ण मुद्राएँ"
+    ],
+    "meaning": [
+     "Money that keeps moving and giving",
+     "धन जो बहता और बाँटा जाता रहे"
+    ]
+   },
+   {
+    "name": [
+     "Elephants",
+     "गज"
+    ],
+    "meaning": [
+     "Rain, plenty and quiet strength",
+     "वर्षा, समृद्धि और शांत बल"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "saraswati",
+  "title": [
+   "Saraswati",
+   "सरस्वती"
+  ],
+  "image": "d-saraswati",
+  "days": [
+   4
+  ],
+  "prayer": "saraswati-vandana",
+  "aliases": [
+   "sharda",
+   "sharada",
+   "vagdevi",
+   "saraswathi",
+   "शारदा",
+   "वाग्देवी",
+   "वीणावादिनी"
+  ],
+  "summary": [
+   "Goddess of learning, music and clear speech",
+   "विद्या, संगीत और निर्मल वाणी की देवी"
+  ],
+  "body": [
+   [
+    "Saraswati sits on a white lotus with a veena across her lap and a book in her hand. Students, singers, writers and teachers begin their work with her name.",
+    "On Vasant Panchami, when mustard fields turn yellow, books and instruments are placed before her, and in many families small children write their first letters."
+   ],
+   [
+    "सरस्वती श्वेत कमल पर विराजती हैं, गोद में वीणा और हाथ में पुस्तक है। विद्यार्थी, गायक, लेखक और शिक्षक अपने काम की शुरुआत उनके नाम से करते हैं।",
+    "वसंत पंचमी पर, जब सरसों के खेत पीले हो जाते हैं, पुस्तकें और वाद्य उनके सामने रखे जाते हैं, और अनेक परिवारों में नन्हे बच्चे अपना पहला अक्षर लिखते हैं।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Veena",
+     "वीणा"
+    ],
+    "meaning": [
+     "Harmony of mind and hand",
+     "मन और हाथ का सामंजस्य"
+    ]
+   },
+   {
+    "name": [
+     "Book",
+     "पुस्तक"
+    ],
+    "meaning": [
+     "Knowledge that can be shared",
+     "ज्ञान जो बाँटा जा सके"
+    ]
+   },
+   {
+    "name": [
+     "Swan",
+     "हंस"
+    ],
+    "meaning": [
+     "Telling the true from the false",
+     "सत्य और असत्य का विवेक"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "parvati",
+  "title": [
+   "Parvati",
+   "पार्वती"
+  ],
+  "image": "d-parvati",
+  "days": [
+   1
+  ],
+  "prayer": "durga-mantra",
+  "aliases": [
+   "gauri",
+   "uma",
+   "shailaputri",
+   "annapurna",
+   "gouri",
+   "गौरी",
+   "उमा",
+   "शैलपुत्री",
+   "अन्नपूर्णा"
+  ],
+  "summary": [
+   "Daughter of the mountain, whose patience moved Shiva",
+   "पर्वतराज की पुत्री, जिनकी तपस्या से शिव प्रसन्न हुए"
+  ],
+  "body": [
+   [
+    "Parvati is the daughter of Himavan, king of the mountains. She won Shiva by long and difficult tapas, and as mother of Ganesha and Kartikeya she made his ascetic's life into a home. As Annapurna she feeds the world.",
+    "Hartalika Teej, Gangaur and Gauri puja celebrate her. In the form of Ardhanarishvara she and Shiva share one body, neither complete without the other."
+   ],
+   [
+    "पार्वती पर्वतराज हिमवान की पुत्री हैं। उन्होंने लंबी और कठिन तपस्या से शिव को पाया, और गणेश तथा कार्तिकेय की माता बनकर एक तपस्वी के जीवन को घर बना दिया। अन्नपूर्णा रूप में वे संसार का पोषण करती हैं।",
+    "हरतालिका तीज, गणगौर और गौरी पूजा उन्हीं के पर्व हैं। अर्धनारीश्वर रूप में शिव और पार्वती एक ही शरीर में हैं, एक के बिना दूसरा अधूरा।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Tapas",
+     "तपस्या"
+    ],
+    "meaning": [
+     "Love that is willing to wait",
+     "प्रेम जो प्रतीक्षा कर सकता है"
+    ]
+   },
+   {
+    "name": [
+     "Food bowl",
+     "अन्नपात्र"
+    ],
+    "meaning": [
+     "Feeding others as worship",
+     "दूसरों को भोजन कराना ही पूजा है"
+    ]
+   },
+   {
+    "name": [
+     "Ardhanarishvara",
+     "अर्धनारीश्वर"
+    ],
+    "meaning": [
+     "Two equal halves of one truth",
+     "एक सत्य के दो समान आधे"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kali",
+  "title": [
+   "Kali",
+   "काली"
+  ],
+  "image": "d-kali",
+  "days": [
+   2,
+   6
+  ],
+  "prayer": "durga-mantra",
+  "aliases": [
+   "mahakali",
+   "kalika",
+   "shyama",
+   "महाकाली",
+   "कालिका",
+   "श्यामा"
+  ],
+  "summary": [
+   "Fierce to evil, tender to those who call her Maa",
+   "दुष्टों के लिए उग्र, माँ पुकारने वालों के लिए करुणामयी"
+  ],
+  "body": [
+   [
+    "Kali came from Durga's brow on the battlefield to finish what no one else could. Her dark skin takes in every colour, as night takes in every shape, and she stands beyond time, which her name also means.",
+    "Her form can startle at first. Devotees such as Ramprasad Sen and Sri Ramakrishna saw in it a mother with no pretence, who takes away fear by looking straight at it."
+   ],
+   [
+    "काली युद्धभूमि में दुर्गा के मस्तक से प्रकट हुईं और वह काम पूरा किया जो कोई और न कर सका। उनका श्याम वर्ण सब रंगों को अपने में समा लेता है, जैसे रात हर आकार को। वे काल से परे हैं, और यही उनके नाम का भी अर्थ है।",
+    "उनका रूप पहली दृष्टि में चौंका सकता है। पर रामप्रसाद सेन और श्री रामकृष्ण जैसे भक्तों ने उसमें एक निश्छल माँ को देखा, जो भय से आँख मिलाकर उसे मिटा देती हैं।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Sword",
+     "खड्ग"
+    ],
+    "meaning": [
+     "Cutting through ignorance",
+     "अज्ञान को काटने वाली शक्ति"
+    ]
+   },
+   {
+    "name": [
+     "Red hibiscus",
+     "लाल गुड़हल"
+    ],
+    "meaning": [
+     "The flower her devotees bring",
+     "भक्तों का प्रिय पुष्प-अर्पण"
+    ]
+   },
+   {
+    "name": [
+     "Raised open hand",
+     "अभय मुद्रा"
+    ],
+    "meaning": [
+     "Do not be afraid",
+     "डरो मत"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kartikeya",
+  "title": [
+   "Kartikeya",
+   "कार्तिकेय"
+  ],
+  "image": "d-kartikeya",
+  "days": [
+   2
+  ],
+  "prayer": null,
+  "aliases": [
+   "murugan",
+   "skanda",
+   "subramanya",
+   "subrahmanya",
+   "kumara",
+   "shanmukha",
+   "muruga",
+   "मुरुगन",
+   "स्कंद",
+   "सुब्रह्मण्य",
+   "षण्मुख"
+  ],
+  "summary": [
+   "Young commander of the gods, beloved in the south as Murugan",
+   "देवताओं के युवा सेनापति, दक्षिण में प्रिय मुरुगन"
+  ],
+  "body": [
+   [
+    "Kartikeya, son of Shiva and Parvati, was born to defeat the demon Taraka and led the armies of the gods while still a boy. He rides a peacock and carries the vel, a spear given to him by his mother.",
+    "In Tamil Nadu he is Murugan, lord of the hills, with six great abodes including Palani and Tiruchendur. Thai Pusam and Skanda Shashti are his major festivals."
+   ],
+   [
+    "शिव और पार्वती के पुत्र कार्तिकेय का जन्म तारकासुर के वध के लिए हुआ, और उन्होंने बाल अवस्था में ही देवसेना का नेतृत्व किया। वे मयूर पर सवार हैं और हाथ में वेल है, माता का दिया हुआ भाला।",
+    "तमिलनाडु में वे मुरुगन हैं, पहाड़ियों के स्वामी, जिनके छह प्रमुख धामों में पलनी और तिरुचेंदूर हैं। थाई पूसम और स्कंद षष्ठी उनके बड़े पर्व हैं।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Vel",
+     "वेल"
+    ],
+    "meaning": [
+     "Sharp, focused wisdom",
+     "तीक्ष्ण और एकाग्र बुद्धि"
+    ]
+   },
+   {
+    "name": [
+     "Peacock",
+     "मयूर"
+    ],
+    "meaning": [
+     "Pride, turned into grace",
+     "अभिमान, जो सौंदर्य में बदल गया"
+    ]
+   },
+   {
+    "name": [
+     "Six faces",
+     "छह मुख"
+    ],
+    "meaning": [
+     "Seeing in every direction",
+     "हर दिशा में दृष्टि"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "surya",
+  "title": [
+   "Surya",
+   "सूर्य"
+  ],
+  "image": "d-surya",
+  "days": [
+   0
+  ],
+  "prayer": "surya-mantra",
+  "aliases": [
+   "sun",
+   "aditya",
+   "suraj",
+   "savita",
+   "ravi",
+   "आदित्य",
+   "सविता",
+   "सूरज",
+   "रवि"
+  ],
+  "summary": [
+   "The god we can see every morning",
+   "वह देवता जिनके दर्शन हर सुबह होते हैं"
+  ],
+  "body": [
+   [
+    "Surya crosses the sky in a chariot drawn by seven horses. He needs no temple to be seen, and offering him water at sunrise is one of the oldest acts of worship in India. The Gayatri Mantra is addressed to his light.",
+    "Chhath, Makar Sankranti and Ratha Saptami honour him. The great temple at Konark is itself built as his chariot."
+   ],
+   [
+    "सूर्य सात घोड़ों के रथ पर आकाश पार करते हैं। उनके दर्शन के लिए किसी मंदिर की आवश्यकता नहीं, और सूर्योदय पर उन्हें जल चढ़ाना भारत की सबसे प्राचीन उपासनाओं में है। गायत्री मंत्र उन्हीं के प्रकाश को समर्पित है।",
+    "छठ, मकर संक्रांति और रथ सप्तमी उनके पर्व हैं। कोणार्क का भव्य मंदिर स्वयं उनके रथ के रूप में बना है।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Seven horses",
+     "सात घोड़े"
+    ],
+    "meaning": [
+     "The days of the week",
+     "सप्ताह के सात दिन"
+    ]
+   },
+   {
+    "name": [
+     "Chariot",
+     "रथ"
+    ],
+    "meaning": [
+     "Time that never stops",
+     "समय, जो कभी नहीं रुकता"
+    ]
+   },
+   {
+    "name": [
+     "Lotus",
+     "कमल"
+    ],
+    "meaning": [
+     "The heart that opens to light",
+     "प्रकाश पाकर खिलने वाला हृदय"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "radha",
+  "title": [
+   "Radha",
+   "राधा"
+  ],
+  "image": "d-radha",
+  "days": [],
+  "prayer": "hare-krishna",
+  "aliases": [
+   "radharani",
+   "radhika",
+   "kishori",
+   "radhe",
+   "राधारानी",
+   "राधिका",
+   "किशोरी",
+   "राधे"
+  ],
+  "summary": [
+   "Love for God in its purest form",
+   "ईश्वर-प्रेम का सबसे निर्मल रूप"
+  ],
+  "body": [
+   [
+    "Radha of Barsana loved Krishna so completely that in Braj her name is said before his. People there greet each other with \"Radhe Radhe\". Poets from Jayadeva to Surdas sang of her longing, and teachers of bhakti saw in it the soul's own longing for God.",
+    "Radhashtami, about two weeks after Janmashtami, marks her birth."
+   ],
+   [
+    "बरसाना की राधा ने कृष्ण से ऐसा पूर्ण प्रेम किया कि ब्रज में उनका नाम कृष्ण से पहले लिया जाता है। वहाँ लोग \"राधे राधे\" कहकर अभिवादन करते हैं। जयदेव से सूरदास तक कवियों ने उनके विरह को गाया, और भक्ति के आचार्यों ने उसमें ईश्वर के लिए आत्मा की पुकार देखी।",
+    "जन्माष्टमी के लगभग दो सप्ताह बाद राधाष्टमी उनका जन्मोत्सव है।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Her name first",
+     "पहले राधा नाम"
+    ],
+    "meaning": [
+     "Love comes before power",
+     "सामर्थ्य से पहले प्रेम"
+    ]
+   },
+   {
+    "name": [
+     "Longing",
+     "विरह"
+    ],
+    "meaning": [
+     "Missing God is also a prayer",
+     "ईश्वर की याद में तड़पना भी प्रार्थना है"
+    ]
+   },
+   {
+    "name": [
+     "Braj",
+     "ब्रज"
+    ],
+    "meaning": [
+     "Ordinary places made holy by love",
+     "प्रेम से पावन हुई साधारण धरती"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sita",
+  "title": [
+   "Sita",
+   "सीता"
+  ],
+  "image": "d-sita",
+  "days": [],
+  "prayer": "ram-mantra",
+  "aliases": [
+   "janaki",
+   "vaidehi",
+   "siya",
+   "maithili",
+   "जानकी",
+   "वैदेही",
+   "सिया",
+   "मैथिली"
+  ],
+  "summary": [
+   "Courage that never raised its voice",
+   "वह साहस जिसने कभी स्वर ऊँचा नहीं किया"
+  ],
+  "body": [
+   [
+    "King Janaka of Mithila found Sita as a child in the furrow of a field, and she is called daughter of the earth. As a girl she moved Shiva's great bow with ease. She chose the forest over the palace, and as Ravana's prisoner in Lanka she refused every threat and offer.",
+    "She raised Luv and Kush on her own in Valmiki's ashram. Sita Navami celebrates her birth, and Janakpur and Sitamarhi keep her memory close."
+   ],
+   [
+    "मिथिला के राजा जनक को सीता खेत की हल-रेखा में शिशु रूप में मिलीं, इसलिए वे धरती की पुत्री कही जाती हैं। बचपन में उन्होंने शिव का विशाल धनुष सहज ही हटा दिया था। उन्होंने महल के बदले वन चुना, और लंका में रावण की बंदिनी रहकर भी हर धमकी और प्रलोभन को ठुकराया।",
+    "वाल्मीकि के आश्रम में उन्होंने लव और कुश को अकेले पाला। सीता नवमी उनका जन्मोत्सव है, और जनकपुर तथा सीतामढ़ी में उनकी स्मृति बसी है।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "The furrow",
+     "हल-रेखा"
+    ],
+    "meaning": [
+     "Born of the earth, and as patient",
+     "धरती की संतान और धरती सी धैर्यवान"
+    ]
+   },
+   {
+    "name": [
+     "Blade of grass",
+     "तिनका"
+    ],
+    "meaning": [
+     "She placed it between herself and Ravana",
+     "जिसे उन्होंने अपने और रावण के बीच रखा"
+    ]
+   },
+   {
+    "name": [
+     "Ashoka tree",
+     "अशोक वृक्ष"
+    ],
+    "meaning": [
+     "Hope kept alive in sorrow",
+     "शोक में भी जीवित आशा"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shani",
+  "title": [
+   "Shani",
+   "शनि"
+  ],
+  "image": "d-shani",
+  "days": [
+   6
+  ],
+  "prayer": "shani-mantra",
+  "aliases": [
+   "shanidev",
+   "saturn",
+   "shanaishchara",
+   "शनिदेव",
+   "शनैश्चर"
+  ],
+  "summary": [
+   "The slow, fair teacher",
+   "धीमी चाल वाले न्यायप्रिय शिक्षक"
+  ],
+  "body": [
+   [
+    "Shani is the son of Surya and Chhaya and moves slowly through the sky as the planet Saturn. He is often feared, but tradition describes him first as a judge who gives each person the fruit of their own actions, without favour.",
+    "Devotees light a sesame or mustard oil lamp on Saturdays, and give food, black sesame or blankets to those in need. Honesty and hard work are said to please him most."
+   ],
+   [
+    "शनि सूर्य और छाया के पुत्र हैं और आकाश में शनि ग्रह के रूप में धीरे-धीरे चलते हैं। लोग प्रायः उनसे डरते हैं, पर परंपरा उन्हें सबसे पहले न्यायाधीश मानती है, जो बिना पक्षपात के हर किसी को उसके कर्म का फल देते हैं।",
+    "शनिवार को भक्त तिल या सरसों के तेल का दीपक जलाते हैं और ज़रूरतमंदों को भोजन, काले तिल या कंबल देते हैं। माना जाता है कि ईमानदारी और परिश्रम से वे सबसे अधिक प्रसन्न होते हैं।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Slow pace",
+     "मंद गति"
+    ],
+    "meaning": [
+     "Lasting change takes time",
+     "स्थायी परिवर्तन में समय लगता है"
+    ]
+   },
+   {
+    "name": [
+     "Oil lamp",
+     "तेल का दीपक"
+    ],
+    "meaning": [
+     "Steady light in a hard season",
+     "कठिन समय में स्थिर प्रकाश"
+    ]
+   },
+   {
+    "name": [
+     "Crow",
+     "कौआ"
+    ],
+    "meaning": [
+     "His vehicle, seeing what others miss",
+     "उनका वाहन, जो वह देखता है जो औरों से छूट जाए"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brahma",
+  "title": [
+   "Brahma",
+   "ब्रह्मा"
+  ],
+  "image": "d-brahma",
+  "days": [],
+  "prayer": null,
+  "aliases": [
+   "prajapati",
+   "vidhata",
+   "pitamah",
+   "प्रजापति",
+   "विधाता",
+   "पितामह"
+  ],
+  "summary": [
+   "The creator, whose four faces speak the Vedas",
+   "सृष्टिकर्ता, जिनके चार मुखों से वेद प्रकट हुए"
+  ],
+  "body": [
+   [
+    "Brahma was born from the lotus that grew from Vishnu's navel, and he shapes the world at the start of each age. His four faces look in all directions, and Saraswati, goddess of knowledge, is his consort.",
+    "Very few temples are dedicated to him. The best known is at Pushkar in Rajasthan, where a great fair is held at Kartik Purnima."
+   ],
+   [
+    "ब्रह्मा विष्णु की नाभि से निकले कमल पर प्रकट हुए और हर कल्प के आरंभ में सृष्टि रचते हैं। उनके चार मुख चारों दिशाओं में देखते हैं, और विद्या की देवी सरस्वती उनकी अर्धांगिनी हैं।",
+    "उनके मंदिर बहुत कम हैं। सबसे प्रसिद्ध राजस्थान के पुष्कर में है, जहाँ कार्तिक पूर्णिमा पर बड़ा मेला लगता है।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Four faces",
+     "चार मुख"
+    ],
+    "meaning": [
+     "The four Vedas",
+     "चार वेद"
+    ]
+   },
+   {
+    "name": [
+     "Water pot",
+     "कमंडल"
+    ],
+    "meaning": [
+     "The water from which life begins",
+     "वह जल जिससे जीवन आरंभ होता है"
+    ]
+   },
+   {
+    "name": [
+     "Swan",
+     "हंस"
+    ],
+    "meaning": [
+     "Creation guided by wisdom",
+     "विवेक से निर्देशित सृजन"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ayyappa",
+  "title": [
+   "Ayyappa",
+   "अयप्पा"
+  ],
+  "image": "d-ayyappa",
+  "days": [
+   6
+  ],
+  "prayer": null,
+  "aliases": [
+   "ayyappan",
+   "manikandan",
+   "sasta",
+   "swami ayyappa",
+   "अयप्पन",
+   "मणिकंदन",
+   "शास्ता"
+  ],
+  "summary": [
+   "Son of Shiva and Mohini, lord of Sabarimala",
+   "शिव और मोहिनी के पुत्र, सबरीमाला के स्वामी"
+  ],
+  "body": [
+   [
+    "Ayyappa is revered in Kerala and across the south as the son of Shiva and of Vishnu in the form of Mohini. Found as a baby by the king of Pandalam, he grew up as Manikandan, and after defeating the demoness Mahishi he chose the forest hill of Sabarimala as his home.",
+    "Pilgrims keep a vow of forty-one days, live simply, and call each other Swami, seeing God in every fellow traveller."
+   ],
+   [
+    "केरल और पूरे दक्षिण में अयप्पा की पूजा शिव और मोहिनी रूप विष्णु के पुत्र के रूप में होती है। पंदलम के राजा को वे शिशु रूप में मिले, मणिकंदन नाम से बड़े हुए, और महिषी का वध करने के बाद सबरीमाला की वन-पहाड़ी को अपना धाम चुना।",
+    "तीर्थयात्री इकतालीस दिन का व्रत रखते हैं, सादा जीवन जीते हैं और एक-दूसरे को \"स्वामी\" कहते हैं, हर सहयात्री में ईश्वर को देखते हुए।"
+   ]
+  ],
+  "symbols": [
+   {
+    "name": [
+     "Eighteen steps",
+     "अठारह सीढ़ियाँ"
+    ],
+    "meaning": [
+     "The climb beyond the senses",
+     "इंद्रियों से ऊपर उठने का मार्ग"
+    ]
+   },
+   {
+    "name": [
+     "Irumudi",
+     "इरुमुडी"
+    ],
+    "meaning": [
+     "The simple bundle a pilgrim carries",
+     "यात्री की सादी पोटली"
+    ]
+   },
+   {
+    "name": [
+     "Bell",
+     "मणि"
+    ],
+    "meaning": [
+     "The bell at his neck that gave him his name",
+     "गले की मणि, जिससे मणिकंदन नाम पड़ा"
+    ]
+   }
+  ]
+ }
+]

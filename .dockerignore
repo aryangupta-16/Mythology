@@ -1,0 +1,6 @@
+frontend
+**/.venv
+**/.env
+**/.cache
+**/node_modules
+.git

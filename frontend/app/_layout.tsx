@@ -1,118 +1,101 @@
-import { useEffect, useState } from 'react';
-import { ApolloProvider } from '@apollo/client';
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { Stack } from 'expo-router';
+import { AnekDevanagari_400Regular } from '@expo-google-fonts/anek-devanagari/400Regular';
+import { AnekDevanagari_600SemiBold } from '@expo-google-fonts/anek-devanagari/600SemiBold';
+import { AnekDevanagari_700Bold } from '@expo-google-fonts/anek-devanagari/700Bold';
+import { Outfit_400Regular } from '@expo-google-fonts/outfit/400Regular';
+import { Outfit_600SemiBold } from '@expo-google-fonts/outfit/600SemiBold';
+import { Outfit_700Bold } from '@expo-google-fonts/outfit/700Bold';
+import { useFonts } from 'expo-font';
+import * as Notifications from 'expo-notifications';
+import { router, Stack } from 'expo-router';
+import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import AsyncStorage from '@react-native-async-storage/async-storage';
-import {
-  PlayfairDisplay_400Regular,
-  PlayfairDisplay_400Regular_Italic,
-  PlayfairDisplay_500Medium,
-  PlayfairDisplay_600SemiBold,
-  PlayfairDisplay_700Bold,
-  useFonts,
-} from '@expo-google-fonts/playfair-display';
+import { useEffect } from 'react';
+import { Platform, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import { colors } from '@/constants/theme';
-import { apolloClient } from '@/graphql/client';
-import AppErrorBoundary from '@/components/AppErrorBoundary';
+import { ErrorBoundary } from '@/components/ErrorBoundary';
+import { SideNav } from '@/components/Nav';
+import { Onboarding } from '@/components/Onboarding';
+import { syncReminders } from '@/lib/reminders';
+import { AppProvider, useApp } from '@/lib/store';
+import { useLayout, useTheme } from '@/lib/theme';
 
-const ONBOARDED_KEY = 'scripture.companion/onboarded';
+void SplashScreen.preventAutoHideAsync();
 
-const queryClient = new QueryClient({
-  defaultOptions: {
-    queries: { retry: 1, refetchOnWindowFocus: false },
-  },
-});
-
-export default function RootLayout() {
-  const [fontsLoaded, fontError] = useFonts({
-    PlayfairDisplay_400Regular,
-    PlayfairDisplay_400Regular_Italic,
-    PlayfairDisplay_500Medium,
-    PlayfairDisplay_600SemiBold,
-    PlayfairDisplay_700Bold,
+if (Platform.OS !== 'web') {
+  Notifications.setNotificationHandler({
+    handleNotification: async () => ({ shouldShowBanner: true, shouldShowList: true, shouldPlaySound: false, shouldSetBadge: false }),
   });
-  const [onboarded, setOnboarded] = useState<boolean | null>(null);
+}
+
+/** Opens the verse or festival a tapped notification is about. */
+function useNotificationLinks(ready: boolean) {
+  useEffect(() => {
+    if (!ready || Platform.OS === 'web') return;
+    const open = (n?: Notifications.Notification) => {
+      const url = n?.request.content.data?.url;
+      if (typeof url === 'string' && /^\/(verse|festival)\/[\w-]+$/.test(url)) router.push(url as '/');
+    };
+    open(Notifications.getLastNotificationResponse()?.notification);
+    Notifications.clearLastNotificationResponse();
+    const sub = Notifications.addNotificationResponseReceivedListener((r) => open(r.notification));
+    return () => sub.remove();
+  }, [ready]);
+}
+
+function Shell() {
+  const { state, ready } = useApp();
+  const { wide } = useLayout();
+  const c = useTheme();
+  const [fontsLoaded, fontError] = useFonts({
+    Outfit_400Regular,
+    Outfit_600SemiBold,
+    Outfit_700Bold,
+    AnekDevanagari_400Regular,
+    AnekDevanagari_600SemiBold,
+    AnekDevanagari_700Bold,
+  });
+  const loaded = ready && (fontsLoaded || !!fontError);
+  const { lang, remind, onboarded } = state;
 
   useEffect(() => {
-    let cancelled = false;
-    (async () => {
-      let done = false;
-      try {
-        done = (await AsyncStorage.getItem(ONBOARDED_KEY)) === '1';
-      } catch {
-        // assume fresh install
-      }
-      if (!cancelled) setOnboarded(done);
-    })();
-    return () => {
-      cancelled = true;
-    };
-  }, []);
+    if (loaded) SplashScreen.hide();
+  }, [loaded]);
 
-  if ((!fontsLoaded && !fontError) || onboarded === null) {
-    return null;
+  // The plan covers the next few weeks, so it is refreshed each time the app opens.
+  useEffect(() => {
+    if (loaded && onboarded) void syncReminders({ lang, remind });
+  }, [loaded, onboarded, lang, remind]);
+
+  useNotificationLinks(loaded && onboarded);
+
+  if (!loaded) return null;
+  if (!onboarded) {
+    return (
+      <>
+        <StatusBar style="light" />
+        <Onboarding />
+      </>
+    );
   }
-
   return (
-    <ApolloProvider client={apolloClient}>
-      <QueryClientProvider client={queryClient}>
-        <SafeAreaProvider>
-          <AppErrorBoundary>
-            <StatusBar style="light" />
-            <Stack
-              screenOptions={{ headerShown: false }}
-              initialRouteName={onboarded ? '(tabs)' : 'onboarding'}
-            >
-              <Stack.Screen name="onboarding" />
-            <Stack.Screen name="(tabs)" />
-            <Stack.Screen
-              name="node/[slug]"
-              options={{
-                headerShown: true,
-                title: '',
-                headerStyle: { backgroundColor: colors.background },
-                headerTintColor: colors.primary,
-                headerShadowVisible: false,
-              }}
-            />
-            <Stack.Screen
-              name="story/[slug]"
-              options={{
-                headerShown: true,
-                title: '',
-                headerStyle: { backgroundColor: colors.background },
-                headerTintColor: colors.primary,
-                headerShadowVisible: false,
-              }}
-            />
-            <Stack.Screen name="browse/[type]" options={{ headerShown: true, title: '', headerShadowVisible: false }} />
-            <Stack.Screen
-              name="chat/history"
-              options={{
-                presentation: 'modal',
-                headerShown: true,
-                title: '',
-                headerStyle: { backgroundColor: colors.background },
-                headerShadowVisible: false,
-              }}
-            />
-            <Stack.Screen
-              name="settings"
-              options={{
-                presentation: 'modal',
-                headerShown: true,
-                title: 'Settings',
-                headerStyle: { backgroundColor: colors.background },
-                headerTintColor: colors.primary,
-                headerShadowVisible: false,
-              }}
-            />
-          </Stack>
-          </AppErrorBoundary>
-        </SafeAreaProvider>
-      </QueryClientProvider>
-    </ApolloProvider>
+    <View style={{ flex: 1, flexDirection: 'row', backgroundColor: c.ground }}>
+      <StatusBar style={c.dark ? 'light' : 'dark'} />
+      {wide ? <SideNav /> : null}
+      <View style={{ flex: 1 }}>
+        <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: c.ground } }} />
+      </View>
+    </View>
+  );
+}
+
+export default function RootLayout() {
+  return (
+    <SafeAreaProvider>
+      <AppProvider>
+        <ErrorBoundary>
+          <Shell />
+        </ErrorBoundary>
+      </AppProvider>
+    </SafeAreaProvider>
   );
 }

@@ -1,0 +1,535 @@
+[
+ {
+  "id": "bg-1-1",
+  "ref": [
+   "Bhagavad Gita 1.1",
+   "भगवद्गीता 1.1"
+  ],
+  "text": "धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय॥",
+  "meaning": [
+   "On the field of dharma, at Kurukshetra, my sons and the sons of Pandu gathered, eager to fight. What did they do, Sanjaya?",
+   "धर्म की भूमि कुरुक्षेत्र में युद्ध की इच्छा से एकत्र हुए मेरे और पांडु के पुत्रों ने क्या किया, संजय?"
+  ],
+  "mood": null
+ },
+ {
+  "id": "bg-2-14",
+  "ref": [
+   "Bhagavad Gita 2.14",
+   "भगवद्गीता 2.14"
+  ],
+  "text": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः। आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत॥",
+  "meaning": [
+   "Heat and cold, joy and pain come from contact with the world. They arrive and they leave. Bear them patiently.",
+   "सर्दी-गर्मी, सुख-दुख संसार के स्पर्श से आते हैं। ये आते-जाते रहते हैं, इन्हें धैर्य से सहो।"
+  ],
+  "mood": "courage"
+ },
+ {
+  "id": "bg-2-22",
+  "ref": [
+   "Bhagavad Gita 2.22",
+   "भगवद्गीता 2.22"
+  ],
+  "text": "वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि। तथा शरीराणि विहाय जीर्णान्यन्यानि संयाति नवानि देही॥",
+  "meaning": [
+   "As a person puts away worn clothes and takes new ones, so the self leaves worn bodies and enters new ones.",
+   "जैसे मनुष्य पुराने वस्त्र छोड़कर नए पहनता है, वैसे ही आत्मा पुराने शरीर छोड़कर नए धारण करती है।"
+  ],
+  "mood": "grief"
+ },
+ {
+  "id": "bg-2-47",
+  "ref": [
+   "Bhagavad Gita 2.47",
+   "भगवद्गीता 2.47"
+  ],
+  "text": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥",
+  "meaning": [
+   "You have a right to your work, never to its fruits. Do not work only for reward, and do not hold on to doing nothing.",
+   "तुम्हारा अधिकार केवल कर्म में है, उसके फल में कभी नहीं। न फल की इच्छा से कर्म करो, न कर्म छोड़ने में आसक्ति रखो।"
+  ],
+  "mood": "work"
+ },
+ {
+  "id": "bg-2-48",
+  "ref": [
+   "Bhagavad Gita 2.48",
+   "भगवद्गीता 2.48"
+  ],
+  "text": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय। सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥",
+  "meaning": [
+   "Steady within, do your work and let go of attachment. Be the same in success and failure. That evenness is called yoga.",
+   "योग में स्थित होकर, आसक्ति छोड़कर कर्म करो। सफलता और असफलता में समान रहो, यही समता योग है।"
+  ],
+  "mood": "work"
+ },
+ {
+  "id": "bg-3-21",
+  "ref": [
+   "Bhagavad Gita 3.21",
+   "भगवद्गीता 3.21"
+  ],
+  "text": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः। स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते॥",
+  "meaning": [
+   "Whatever a respected person does, others do too. The example they set, the world follows.",
+   "श्रेष्ठ व्यक्ति जैसा आचरण करता है, लोग वैसा ही करते हैं। वह जो आदर्श रखता है, संसार उसी पर चलता है।"
+  ],
+  "mood": "work"
+ },
+ {
+  "id": "bg-3-35",
+  "ref": [
+   "Bhagavad Gita 3.35",
+   "भगवद्गीता 3.35"
+  ],
+  "text": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्। स्वधर्मे निधनं श्रेयः परधर्मो भयावहः॥",
+  "meaning": [
+   "Your own path, walked imperfectly, is better than another's walked well.",
+   "दूसरे के भली-भाँति निभाए धर्म से अपना धर्म, अपूर्ण होकर भी, श्रेष्ठ है।"
+  ],
+  "mood": "courage"
+ },
+ {
+  "id": "bg-4-7",
+  "ref": [
+   "Bhagavad Gita 4.7",
+   "भगवद्गीता 4.7"
+  ],
+  "text": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥",
+  "meaning": [
+   "Whenever dharma declines and wrong rises, I bring myself forth.",
+   "जब-जब धर्म की हानि और अधर्म की वृद्धि होती है, तब-तब मैं स्वयं को प्रकट करता हूँ।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-4-8",
+  "ref": [
+   "Bhagavad Gita 4.8",
+   "भगवद्गीता 4.8"
+  ],
+  "text": "परित्राणाय साधूनां विनाशाय च दुष्कृताम्। धर्मसंस्थापनार्थाय सम्भवामि युगे युगे॥",
+  "meaning": [
+   "To protect the good, to end wrongdoing and to restore dharma, I come in age after age.",
+   "सज्जनों की रक्षा, दुष्कर्म के नाश और धर्म की स्थापना के लिए मैं युग-युग में प्रकट होता हूँ।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-4-38",
+  "ref": [
+   "Bhagavad Gita 4.38",
+   "भगवद्गीता 4.38"
+  ],
+  "text": "न हि ज्ञानेन सदृशं पवित्रमिह विद्यते। तत्स्वयं योगसंसिद्धः कालेनात्मनि विन्दति॥",
+  "meaning": [
+   "Nothing in this world purifies like knowledge. One who practises finds it within, in time.",
+   "इस संसार में ज्ञान के समान पवित्र कुछ नहीं। साधक समय आने पर उसे अपने भीतर ही पा लेता है।"
+  ],
+  "mood": "learning"
+ },
+ {
+  "id": "bg-4-39",
+  "ref": [
+   "Bhagavad Gita 4.39",
+   "भगवद्गीता 4.39"
+  ],
+  "text": "श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः। ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति॥",
+  "meaning": [
+   "One with faith, focus and self-control gains knowledge, and with it, soon, the deepest peace.",
+   "श्रद्धावान, एकाग्र और संयमी मनुष्य ज्ञान पाता है, और ज्ञान पाकर शीघ्र ही परम शांति।"
+  ],
+  "mood": "learning"
+ },
+ {
+  "id": "bg-5-18",
+  "ref": [
+   "Bhagavad Gita 5.18",
+   "भगवद्गीता 5.18"
+  ],
+  "text": "विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि। शुनि चैव श्वपाके च पण्डिताः समदर्शिनः॥",
+  "meaning": [
+   "The wise see the same presence in a learned and humble brahmin, a cow, an elephant, a dog and an outcast.",
+   "ज्ञानी जन विद्वान विनम्र ब्राह्मण, गाय, हाथी, कुत्ते और चांडाल में एक ही सत्ता देखते हैं।"
+  ],
+  "mood": "kindness"
+ },
+ {
+  "id": "bg-6-5",
+  "ref": [
+   "Bhagavad Gita 6.5",
+   "भगवद्गीता 6.5"
+  ],
+  "text": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत्। आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥",
+  "meaning": [
+   "Lift yourself by yourself, and do not let yourself sink. You are your own friend, and your own enemy.",
+   "स्वयं अपना उद्धार करो, अपने को गिरने मत दो। मनुष्य स्वयं अपना मित्र है और स्वयं अपना शत्रु।"
+  ],
+  "mood": "courage"
+ },
+ {
+  "id": "bg-6-35",
+  "ref": [
+   "Bhagavad Gita 6.35",
+   "भगवद्गीता 6.35"
+  ],
+  "text": "असंशयं महाबाहो मनो दुर्निग्रहं चलम्। अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते॥",
+  "meaning": [
+   "The mind is restless and hard to hold, no doubt. But practice and letting go can steady it.",
+   "निस्संदेह मन चंचल है और कठिनाई से वश में आता है, पर अभ्यास और वैराग्य से उसे साधा जा सकता है।"
+  ],
+  "mood": "peace"
+ },
+ {
+  "id": "bg-7-7",
+  "ref": [
+   "Bhagavad Gita 7.7",
+   "भगवद्गीता 7.7"
+  ],
+  "text": "मत्तः परतरं नान्यत्किञ्चिदस्ति धनञ्जय। मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव॥",
+  "meaning": [
+   "There is nothing higher than me. All this is strung on me like pearls on a thread.",
+   "मुझसे परे कुछ भी नहीं है। यह सब मुझमें धागे में पिरोए मोतियों की तरह गुँथा है।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-8-7",
+  "ref": [
+   "Bhagavad Gita 8.7",
+   "भगवद्गीता 8.7"
+  ],
+  "text": "तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च। मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम्॥",
+  "meaning": [
+   "So remember me at all times, and do what you must. With mind and heart given to me, you will surely come to me.",
+   "इसलिए हर समय मेरा स्मरण करो और अपना कर्तव्य निभाओ। मन और बुद्धि मुझे अर्पित करके तुम निश्चय ही मुझे पाओगे।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-9-22",
+  "ref": [
+   "Bhagavad Gita 9.22",
+   "भगवद्गीता 9.22"
+  ],
+  "text": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते। तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥",
+  "meaning": [
+   "For those who think of me with a single mind, I bring what they lack and protect what they have.",
+   "जो अनन्य भाव से मेरा चिंतन करते हैं, उनके योग और क्षेम का भार मैं स्वयं उठाता हूँ।"
+  ],
+  "mood": "peace"
+ },
+ {
+  "id": "bg-9-26",
+  "ref": [
+   "Bhagavad Gita 9.26",
+   "भगवद्गीता 9.26"
+  ],
+  "text": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति। तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः॥",
+  "meaning": [
+   "A leaf, a flower, a fruit, a little water: whatever is offered to me with love, I accept.",
+   "जो प्रेम से मुझे पत्ता, फूल, फल या जल अर्पित करता है, उस शुद्ध मन की भेंट मैं स्वीकार करता हूँ।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-10-20",
+  "ref": [
+   "Bhagavad Gita 10.20",
+   "भगवद्गीता 10.20"
+  ],
+  "text": "अहमात्मा गुडाकेश सर्वभूताशयस्थितः। अहमादिश्च मध्यं च भूतानामन्त एव च॥",
+  "meaning": [
+   "I am the self seated in the heart of every being. I am their beginning, their middle and their end.",
+   "मैं सब प्राणियों के हृदय में स्थित आत्मा हूँ। मैं ही उनका आदि, मध्य और अंत हूँ।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-11-55",
+  "ref": [
+   "Bhagavad Gita 11.55",
+   "भगवद्गीता 11.55"
+  ],
+  "text": "मत्कर्मकृन्मत्परमो मद्भक्तः सङ्गवर्जितः। निर्वैरः सर्वभूतेषु यः स मामेति पाण्डव॥",
+  "meaning": [
+   "One who works for me, loves me, lets go of attachment and bears no ill will to any being comes to me.",
+   "जो मेरे लिए कर्म करता है, मेरा भक्त है, आसक्ति से मुक्त है और किसी से वैर नहीं रखता, वह मुझे पाता है।"
+  ],
+  "mood": "kindness"
+ },
+ {
+  "id": "bg-12-13",
+  "ref": [
+   "Bhagavad Gita 12.13",
+   "भगवद्गीता 12.13"
+  ],
+  "text": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च। निर्ममो निरहङ्कारः समदुःखसुखः क्षमी॥",
+  "meaning": [
+   "Hating no being, friendly and kind, free of \"mine\" and \"I\", even in pain and joy, forgiving: such a person is dear to me.",
+   "जो किसी से द्वेष न करे, सबका मित्र और दयालु हो, ममता और अहंकार से रहित, सुख-दुख में समान और क्षमाशील हो, वह मुझे प्रिय है।"
+  ],
+  "mood": "kindness"
+ },
+ {
+  "id": "bg-12-15",
+  "ref": [
+   "Bhagavad Gita 12.15",
+   "भगवद्गीता 12.15"
+  ],
+  "text": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः। हर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः॥",
+  "meaning": [
+   "One who troubles no one and is troubled by no one, free of elation, anger, fear and anxiety, is dear to me.",
+   "जिससे किसी को कष्ट न हो और जो किसी से विचलित न हो, जो हर्ष, क्रोध, भय और चिंता से मुक्त हो, वह मुझे प्रिय है।"
+  ],
+  "mood": "peace"
+ },
+ {
+  "id": "bg-13-28",
+  "ref": [
+   "Bhagavad Gita 13.28",
+   "भगवद्गीता 13.28"
+  ],
+  "text": "समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम्। विनश्यत्स्वविनश्यन्तं यः पश्यति स पश्यति॥",
+  "meaning": [
+   "One who sees the same Lord in all beings, the undying within the dying, truly sees.",
+   "जो नश्वर प्राणियों में समान रूप से स्थित अविनाशी परमेश्वर को देखता है, वही वास्तव में देखता है।"
+  ],
+  "mood": "kindness"
+ },
+ {
+  "id": "bg-14-26",
+  "ref": [
+   "Bhagavad Gita 14.26",
+   "भगवद्गीता 14.26"
+  ],
+  "text": "मां च योऽव्यभिचारेण भक्तियोगेन सेवते। स गुणान्समतीत्यैतान्ब्रह्मभूयाय कल्पते॥",
+  "meaning": [
+   "One who serves me with unwavering love rises above the three gunas and becomes ready for Brahman.",
+   "जो अटल भक्ति से मेरी सेवा करता है, वह तीनों गुणों से परे जाकर ब्रह्म को पाने योग्य हो जाता है।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-15-15",
+  "ref": [
+   "Bhagavad Gita 15.15",
+   "भगवद्गीता 15.15"
+  ],
+  "text": "सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च। वेदैश्च सर्वैरहमेव वेद्यो वेदान्तकृद्वेदविदेव चाहम्॥",
+  "meaning": [
+   "I am seated in every heart. From me come memory, knowledge and their loss. I am what all the Vedas seek to know.",
+   "मैं सबके हृदय में स्थित हूँ। मुझसे ही स्मृति, ज्ञान और उनका लोप होता है। सब वेदों से जानने योग्य मैं ही हूँ।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-16-21",
+  "ref": [
+   "Bhagavad Gita 16.21",
+   "भगवद्गीता 16.21"
+  ],
+  "text": "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः। कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत्॥",
+  "meaning": [
+   "Three gates lead to ruin: lust, anger and greed. So let go of these three.",
+   "काम, क्रोध और लोभ, ये पतन के तीन द्वार हैं जो आत्मा का नाश करते हैं। इसलिए इन तीनों को त्याग दो।"
+  ],
+  "mood": "anger"
+ },
+ {
+  "id": "bg-17-15",
+  "ref": [
+   "Bhagavad Gita 17.15",
+   "भगवद्गीता 17.15"
+  ],
+  "text": "अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्। स्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते॥",
+  "meaning": [
+   "Words that cause no distress, that are true, kind and helpful, and the study of scripture: this is discipline of speech.",
+   "जो वाणी किसी को उद्विग्न न करे, सत्य, प्रिय और हितकारी हो, तथा स्वाध्याय, यही वाणी का तप है।"
+  ],
+  "mood": "anger"
+ },
+ {
+  "id": "bg-18-66",
+  "ref": [
+   "Bhagavad Gita 18.66",
+   "भगवद्गीता 18.66"
+  ],
+  "text": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज। अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥",
+  "meaning": [
+   "Leave everything and take refuge in me alone. I will free you from all sins. Do not grieve.",
+   "सब धर्मों को छोड़कर केवल मेरी शरण में आओ। मैं तुम्हें सब पापों से मुक्त कर दूँगा, शोक मत करो।"
+  ],
+  "mood": "grief"
+ },
+ {
+  "id": "bg-18-78",
+  "ref": [
+   "Bhagavad Gita 18.78",
+   "भगवद्गीता 18.78"
+  ],
+  "text": "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः। तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥",
+  "meaning": [
+   "Where there is Krishna, lord of yoga, and Arjuna with his bow, there will be fortune, victory, well-being and right conduct.",
+   "जहाँ योगेश्वर कृष्ण और धनुर्धर अर्जुन हैं, वहीं श्री, विजय, समृद्धि और अटल नीति है।"
+  ],
+  "mood": "courage"
+ },
+ {
+  "id": "isha-1",
+  "ref": [
+   "Isha Upanishad 1",
+   "ईशोपनिषद् 1"
+  ],
+  "text": "ईशा वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्। तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्॥",
+  "meaning": [
+   "All that moves in this moving world is filled with the Lord. Enjoy it by letting go, and do not covet what belongs to another.",
+   "इस जगत में जो कुछ भी है, सब ईश्वर से व्याप्त है। त्याग भाव से उसका उपभोग करो, किसी के धन का लोभ मत करो।"
+  ],
+  "mood": "peace"
+ },
+ {
+  "id": "asato-ma",
+  "ref": [
+   "Brihadaranyaka Upanishad 1.3.28",
+   "बृहदारण्यक उपनिषद् 1.3.28"
+  ],
+  "text": "असतो मा सद्गमय। तमसो मा ज्योतिर्गमय। मृत्योर्मा अमृतं गमय॥",
+  "meaning": [
+   "Lead me from the unreal to the real, from darkness to light, from death to what does not die.",
+   "मुझे असत्य से सत्य की ओर, अंधकार से प्रकाश की ओर, मृत्यु से अमरता की ओर ले चलो।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "satyameva",
+  "ref": [
+   "Mundaka Upanishad 3.1.6",
+   "मुण्डक उपनिषद् 3.1.6"
+  ],
+  "text": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः।",
+  "meaning": [
+   "Truth alone wins, not falsehood. By truth the divine path is laid out.",
+   "सत्य की ही जीत होती है, असत्य की नहीं। सत्य से ही दिव्य मार्ग प्रशस्त होता है।"
+  ],
+  "mood": "courage"
+ },
+ {
+  "id": "uttishthata",
+  "ref": [
+   "Katha Upanishad 1.3.14",
+   "कठोपनिषद् 1.3.14"
+  ],
+  "text": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत।",
+  "meaning": [
+   "Arise, awake, and learn from those who know.",
+   "उठो, जागो और श्रेष्ठ जनों के पास जाकर ज्ञान पाओ।"
+  ],
+  "mood": "learning"
+ },
+ {
+  "id": "matru-devo",
+  "ref": [
+   "Taittiriya Upanishad 1.11.2",
+   "तैत्तिरीय उपनिषद् 1.11.2"
+  ],
+  "text": "मातृदेवो भव। पितृदेवो भव। आचार्यदेवो भव। अतिथिदेवो भव।",
+  "meaning": [
+   "Honour your mother as God, your father as God, your teacher as God, your guest as God.",
+   "माता को देवता मानो, पिता को देवता मानो, आचार्य को देवता मानो, अतिथि को देवता मानो।"
+  ],
+  "mood": "kindness"
+ },
+ {
+  "id": "vasudhaiva",
+  "ref": [
+   "Maha Upanishad 6.71",
+   "महोपनिषद् 6.71"
+  ],
+  "text": "अयं बन्धुरयं नेति गणना लघुचेतसाम्। उदारचरितानां तु वसुधैव कुटुम्बकम्॥",
+  "meaning": [
+   "\"This one is family, that one is not\" is how small minds count. For the large-hearted, the whole earth is one family.",
+   "यह अपना है, वह पराया है, ऐसी गिनती छोटे मन वाले करते हैं। उदार लोगों के लिए पूरी पृथ्वी ही परिवार है।"
+  ],
+  "mood": "kindness"
+ },
+ {
+  "id": "aa-no-bhadra",
+  "ref": [
+   "Rigveda 1.89.1",
+   "ऋग्वेद 1.89.1"
+  ],
+  "text": "आ नो भद्राः क्रतवो यन्तु विश्वतः।",
+  "meaning": [
+   "Let good thoughts come to us from every side.",
+   "हमारे पास सभी दिशाओं से शुभ विचार आएँ।"
+  ],
+  "mood": "learning"
+ },
+ {
+  "id": "ekam-sat",
+  "ref": [
+   "Rigveda 1.164.46",
+   "ऋग्वेद 1.164.46"
+  ],
+  "text": "एकं सद्विप्रा बहुधा वदन्ति।",
+  "meaning": [
+   "Truth is one. The wise speak of it in many ways.",
+   "सत्य एक है, ज्ञानी उसे अनेक नामों से पुकारते हैं।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "sarve-bhavantu",
+  "ref": [
+   "Traditional peace prayer",
+   "पारंपरिक शांति प्रार्थना"
+  ],
+  "text": "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः। सर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत्॥",
+  "meaning": [
+   "May all be happy. May all be free from illness. May all see what is good. May no one suffer.",
+   "सब सुखी हों, सब नीरोग हों, सब शुभ देखें, किसी को दुख न हो।"
+  ],
+  "mood": "kindness"
+ },
+ {
+  "id": "vidya-dadati",
+  "ref": [
+   "Hitopadesha",
+   "हितोपदेश"
+  ],
+  "text": "विद्या ददाति विनयं विनयाद्याति पात्रताम्। पात्रत्वाद्धनमाप्नोति धनाद्धर्मं ततः सुखम्॥",
+  "meaning": [
+   "Learning gives humility, humility gives worth, worth brings wealth, wealth allows good work, and from that comes happiness.",
+   "विद्या विनय देती है, विनय से योग्यता आती है, योग्यता से धन, धन से धर्म और धर्म से सुख मिलता है।"
+  ],
+  "mood": "learning"
+ },
+ {
+  "id": "udyamena",
+  "ref": [
+   "Hitopadesha",
+   "हितोपदेश"
+  ],
+  "text": "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः। न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः॥",
+  "meaning": [
+   "Work gets done by effort, not by wishing. Deer do not walk into the mouth of a sleeping lion.",
+   "काम परिश्रम से पूरे होते हैं, केवल इच्छा से नहीं। सोते हुए सिंह के मुख में हिरण स्वयं नहीं आते।"
+  ],
+  "mood": "work"
+ },
+ {
+  "id": "parhit",
+  "ref": [
+   "Ramcharitmanas, Uttar Kand",
+   "रामचरितमानस, उत्तरकांड"
+  ],
+  "text": "परहित सरिस धर्म नहिं भाई। पर पीड़ा सम नहिं अधमाई॥",
+  "meaning": [
+   "There is no dharma like doing good to others, and nothing as low as causing them pain.",
+   "दूसरों की भलाई के समान कोई धर्म नहीं, और दूसरों को पीड़ा देने के समान कोई पाप नहीं।"
+  ],
+  "mood": "kindness"
+ }
+]
