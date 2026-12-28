@@ -1,6 +1,7 @@
 import { Image, type ImageContentPosition } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useRouter, type Href } from 'expo-router';
+import { useIsFocused, useRouter, type Href } from 'expo-router';
+import { StatusBar } from 'expo-status-bar';
 import { createContext, memo, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View, type NativeScrollEvent, type NativeSyntheticEvent, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -43,7 +44,8 @@ export function T({ v = 'body', color, weight, size, center, style, children, ..
   const flat = Array.isArray(children) ? children.join('') : String(children ?? '');
   const hindi = DEVANAGARI.test(flat);
   const fontSize = size ?? base.size;
-  const lineHeight = Math.round(fontSize * (base.line / base.size) * (hindi ? 1.13 : 1));
+  // iPhones cut off anything above the line box, and Hindi vowel marks reach high. Anek needs its full height.
+  const lineHeight = Math.ceil(fontSize * (hindi ? 1.71 : base.line / base.size));
   return (
     <Text
       maxFontSizeMultiplier={1.5}
@@ -159,6 +161,11 @@ export function TopBar({ actions, onImage = false }: { actions?: ReactNode; onIm
   );
 }
 
+/** White clock and battery while a dark picture is behind them. */
+export function LightStatusBar() {
+  return useIsFocused() ? <StatusBar style="light" /> : null;
+}
+
 /** A picture-led page: tall image, title over it, then content. */
 export function HeroScreen({
   image,
@@ -189,10 +196,21 @@ export function HeroScreen({
   const max = (reading ? MAX_READING : MAX_CONTENT) + gutter * 2;
   const tall = tablet ? Math.min(460, height * 0.56) : Math.min(480, height * 0.58);
   const boxed = wide || content > max;
+  const [onPicture, setOnPicture] = useState(true);
+  const onFraction = fractionHandler(onScrollFraction);
   return (
     <View style={{ flex: 1 }}>
       <Ground />
-      <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingBottom: insets.bottom + 48 }} scrollEventThrottle={200} onScroll={fractionHandler(onScrollFraction)}>
+      {!boxed && onPicture ? <LightStatusBar /> : null}
+      <ScrollView
+        showsVerticalScrollIndicator={false}
+        contentContainerStyle={{ paddingBottom: insets.bottom + 48 }}
+        scrollEventThrottle={100}
+        onScroll={(e) => {
+          setOnPicture(e.nativeEvent.contentOffset.y < tall - insets.top);
+          onFraction?.(e);
+        }}
+      >
         <View
           style={[
             { height: tall, justifyContent: 'flex-end', overflow: 'hidden', width: '100%', alignSelf: 'center' },

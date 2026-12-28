@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { useState } from 'react';
 import { Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { Photo, Ring, T, Tap, TopBar, Button } from '@/components/ui';
+import { Button, LightStatusBar, Photo, Ring, T, Tap, TopBar } from '@/components/ui';
 import { getPrayer, prayers } from '@/lib/content';
 import { dayKey } from '@/lib/dates';
 import { useApp, useMarkDone, useText } from '@/lib/store';
@@ -42,6 +42,7 @@ export default function Japa() {
 
   return (
     <View style={{ flex: 1, backgroundColor: '#1C1238' }}>
+      <LightStatusBar />
       <Photo name={mantra.image} style={[StyleSheet.absoluteFill, { opacity: 0.34 }]} />
       <LinearGradient colors={['rgba(28,18,56,0.72)', 'rgba(52,22,74,0.70)', 'rgba(20,12,44,0.98)']} style={StyleSheet.absoluteFill} />
       <ScrollView contentContainerStyle={{ flexGrow: 1, alignItems: 'center', justifyContent: 'center', gap: 26, paddingTop: insets.top + 72, paddingBottom: insets.bottom + 28, paddingHorizontal: gutter }}>
