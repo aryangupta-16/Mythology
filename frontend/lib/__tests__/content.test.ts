@@ -1,5 +1,6 @@
 import * as c from '../content';
 import { images } from '../images';
+import { MOODS, versesFor } from '../moods';
 import { getPanchang } from '../panchang';
 import { parseDay } from '../dates';
 
@@ -37,6 +38,10 @@ test('every page has clean text in both languages', () => {
       }
     }
   }
+  for (const x of [...c.deities, ...c.temples]) {
+    if (x.facts.length < 4) out.push(`${x.id}: too few facts`);
+    for (const pair of [...Object.values(x.more), ...x.facts]) if (hindi.test(pair[0]) || !hindi.test(pair[1])) out.push(`${x.id}: detail scripts swapped`);
+  }
   for (const v of c.verses) if (!hindi.test(v.text) || hindi.test(v.meaning[0]) || !hindi.test(v.meaning[1])) out.push(`verse/${v.id}: scripts swapped`);
   expect(out).toEqual([]);
 });
@@ -49,6 +54,15 @@ test('every link between pages leads somewhere', () => {
   for (const s of c.stories) need(c.getSeries(s.series)?.stories.includes(s.id), `story ${s.id} is not in its series`);
   for (const p of c.prayers) need(!p.deity || c.getDeity(p.deity), `prayer ${p.id} -> ${p.deity}`);
   for (const d of c.deities) need(!d.prayer || c.getPrayer(d.prayer), `deity ${d.id} -> ${d.prayer}`);
+  for (const f of c.festivals) {
+    for (const id of f.stories) need(c.getStory(id), `festival ${f.id} -> story ${id}`);
+    for (const id of f.prayers) need(c.getPrayer(id), `festival ${f.id} -> prayer ${id}`);
+  }
+  for (const m of MOODS) {
+    need(c.getStory(m.story), `mood ${m.id} -> story ${m.story}`);
+    need(c.getPrayer(m.prayer), `mood ${m.id} -> prayer ${m.prayer}`);
+    need(versesFor(m.id).length > 4, `mood ${m.id} has too few verses`);
+  }
   for (const g of c.gita) need(c.getVerse(g.verse), `gita ${g.n} -> ${g.verse}`);
   expect(missing).toEqual([]);
   expect(c.gita.map((g) => g.n)).toEqual([...Array(18)].map((_, i) => i + 1));
@@ -78,6 +92,7 @@ const LUNAR: Record<string, [month: string, tithis: number[]]> = {
   'raksha-bandhan': ['Shravana', [15]], janmashtami: ['Bhadrapada', [23, 22]], 'ganesh-chaturthi': ['Bhadrapada', [4, 3]], navratri: ['Ashwin', [1, 30]],
   dussehra: ['Ashwin', [10, 9]], 'karwa-chauth': ['Kartik', [18, 19]], dhanteras: ['Kartik', [27, 28]], diwali: ['Kartik', [29, 30]], 'govardhan-puja': ['Kartik', [1, 30]],
   'bhai-dooj': ['Kartik', [2]], chhath: ['Kartik', [6, 5]], 'tulsi-vivah': ['Kartik', [12, 11]], 'gita-jayanti': ['Margashirsha', [11]],
+  'nag-panchami': ['Shravana', [5]], 'hartalika-teej': ['Bhadrapada', [3, 2]], 'pitru-paksha': ['Ashwin', [16, 15]], 'sharad-purnima': ['Ashwin', [15, 14]],
 };
 
 test('festival dates agree with the calculated calendar', () => {
@@ -99,5 +114,15 @@ test('there is always a verse, story and prayer for the day, and festivals ahead
   }
   const next = c.upcoming(new Date(2026, 11, 28));
   expect(next).toHaveLength(c.festivals.length);
-  expect(next[0]).toMatchObject({ date: '2027-01-15', days: 18 });
+  expect(next[0]).toMatchObject({ date: '2027-01-14', days: 17 });
+});
+
+test('every story gets its day before any repeats, and a festival brings its own', () => {
+  const told = c.series.filter((s) => s.id !== c.VRAT).flatMap((s) => s.stories);
+  const ordinary = [...Array(told.length)].map((_, i) => new Date(2027, 5, 1 + i)).filter((d) => !c.festivalOfDay(d));
+  const seen = ordinary.map((d) => c.storyOfDay(d).id);
+  expect(new Set(seen).size).toBe(seen.length);
+  for (const [day, story] of Object.entries({ '2027-03-22': 'vishnu-prahlada', '2027-09-12': 'vishnu-vamana', '2027-10-29': 'ram-return', '2027-10-30': 'krishna-govardhan', '2027-12-09': 'mb-gita' })) {
+    expect(c.storyOfDay(parseDay(day)).id).toBe(story);
+  }
 });

@@ -1,10 +1,17 @@
 [
  {
+  "image": "aarti",
+  "title": "A young Pandit holding the lamp of fire",
+  "by": "Chandrasen Yadav (Chacky yen)",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_young_Pandit_holding_the_lamp_of_fire.jpg"
+ },
+ {
   "image": "amarnath",
-  "title": "Cave Temple of Lord Amarnath",
+  "title": "Lord Amarnath",
   "by": "Gktambe at English Wikipedia",
   "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Cave_Temple_of_Lord_Amarnath.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Lord_Amarnath.jpg"
  },
  {
   "image": "ayodhya",
@@ -29,10 +36,10 @@
  },
  {
   "image": "bhimashankar",
-  "title": "Bhimashankar",
-  "by": "SaurabhJain at English Wikipedia",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Bhimashankar.jpg"
+  "title": "Temple kalash",
+  "by": "Mechatron00",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_kalash.jpg"
  },
  {
   "image": "boats",
@@ -64,129 +71,143 @@
  },
  {
   "image": "d-ayyappa",
-  "title": "Ayyappa Swamy bazaar art, c.1950's",
-  "by": "Unknown artist",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Ayyappa_Swamy_bazaar_art,_c.1950%27s.jpg"
+  "title": "d-ayyappa",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-brahma",
-  "title": "Brahma, dal soffitto del tempio di huchchappaiyya gudi, aihole (balgakot), karnataka, VII secolo (cropped)",
-  "by": "Sailko",
-  "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Brahma,_dal_soffitto_del_tempio_di_huchchappaiyya_gudi,_aihole_(balgakot),_karnataka,_VII_secolo_(cropped).jpg"
+  "title": "A side view of Brahma deity Erawan Shrine Bangkok Thailand",
+  "by": "Shubert Ciencia from Nueva Ecija, Philippines",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_side_view_of_Brahma_deity_Erawan_Shrine_Bangkok_Thailand.jpg"
  },
  {
   "image": "d-durga",
-  "title": "IMG 1697 Durga Temple",
-  "by": "Shivajidesai29",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:IMG_1697_Durga_Temple.jpg"
+  "title": "Maa Durga Pratima of Chinsurah Sarbojonin",
+  "by": "Chinsurah Sarbojonin Durgotsab Samity, Kamarpara",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maa_Durga_Pratima_of_Chinsurah_Sarbojonin.jpg"
  },
  {
   "image": "d-ganesha",
-  "title": "Ganesha Basohli miniature circa 1730 Dubost p73",
-  "by": "anonymous",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Ganesha_Basohli_miniature_circa_1730_Dubost_p73.jpg"
+  "title": "d-ganesha",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-hanuman",
-  "title": "Hanuman Statue at Sidhheshwar Temple, Chhindwara, MP",
-  "by": "Kaushlendrapathe",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Hanuman_Statue_at_Sidhheshwar_Temple,_Chhindwara,_MP.jpg"
+  "title": "d-hanuman",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-kali",
-  "title": "Kali by Raja Ravi Varma",
-  "by": "Raja Ravi Varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Kali_by_Raja_Ravi_Varma.jpg"
+  "title": "d-kali",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-kartikeya",
-  "title": "Batu Caves, Lord Murugan Statue. 2019-12-01 10-49-22",
-  "by": "Shesmax",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Batu_Caves,_Lord_Murugan_Statue._2019-12-01_10-49-22.jpg"
+  "title": "d-kartikeya",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-krishna",
-  "title": "Krishna Holds Up Mount Govardhan (MET 70694) cropped",
-  "by": "Miskin",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Krishna_Holds_Up_Mount_Govardhan_(MET_70694)_cropped.png"
+  "title": "Sree Krishna statue 2",
+  "by": "JVN5871",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sree_Krishna_statue_2.jpg"
  },
  {
   "image": "d-lakshmi",
-  "title": "Raja Ravi Varma, Goddess Lakshmi, 1896",
-  "by": "Raja Ravi Varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Goddess_Lakshmi,_1896.jpg"
+  "title": "Lakshmi Puja Odisha India MB02",
+  "by": "Marajozkee",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lakshmi_Puja_Odisha_India_MB02.jpg"
  },
  {
   "image": "d-parvati",
-  "title": "Goddess Parvati and her son Ganesha",
-  "by": "Unknown artist",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Goddess_Parvati_and_her_son_Ganesha.jpg"
+  "title": "d-parvati",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-radha",
-  "title": "Radharani 10",
-  "by": "Niraj Suryawanshi",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Radharani_10.JPG"
+  "title": "d-radha",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-rama",
-  "title": "Rama in Adhyatma Ramayana",
-  "by": "Gita Press Gorakhpur",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rama_in_Adhyatma_Ramayana.jpg"
+  "title": "d-rama",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-saraswati",
-  "title": "Saraswati",
-  "by": "Raja Ravi Varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Saraswati.jpg"
+  "title": "d-saraswati",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-shani",
-  "title": "Bennanje Sri Shaneeswara 23 feet Statue Udupi (cropped)",
-  "by": "Vaikoovery",
-  "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bennanje_Sri_Shaneeswara_23_feet_Statue_Udupi_(cropped).JPG"
+  "title": "d-shani",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-shiva",
-  "title": "Bangalore Shiva",
-  "by": "Indianhilbilly",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bangalore_Shiva.jpg"
+  "title": "d-shiva",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-sita",
-  "title": "Sita in exile",
-  "by": "Ravi Varma Press",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Sita_in_exile.jpg"
+  "title": "d-sita",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-surya",
-  "title": "Surya with Adityas and attendants",
-  "by": "Unknown artist",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Surya_with_Adityas_and_attendants.jpg"
+  "title": "d-surya",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "d-vishnu",
-  "title": "Vishnu from Gita Govinda",
-  "by": "Manaku of Guler",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Vishnu_from_Gita_Govinda.jpg"
+  "title": "d-vishnu",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "dakshineswar",
@@ -211,10 +232,11 @@
  },
  {
   "image": "durga",
-  "title": "Durga Puja Festival - Kolkata October 2025",
-  "by": "Pramanikshreya",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Durga_Puja_Festival_-_Kolkata_October_2025.jpg"
+  "title": "durga",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "dwarka",
@@ -224,25 +246,39 @@
   "page": "https://commons.wikimedia.org/wiki/File:Dwarakadheesh_Temple,_2014.jpg"
  },
  {
-  "image": "f-bhaidooj",
-  "title": "Newari traditional painting about Kijapuja",
-  "by": "Ramkaji",
+  "image": "ekadashi",
+  "title": "Malayappa in kalpavriksham vahanam",
+  "by": "Unknown author",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Malayappa_in_kalpavriksham_vahanam.jpg"
+ },
+ {
+  "image": "f-baisakhi",
+  "title": "Golden Temple, Amritsar 02",
+  "by": "Bernard Gagnon",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Newari_traditional_painting_about_Kijapuja.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Golden_Temple,_Amritsar_02.jpg"
+ },
+ {
+  "image": "f-bhaidooj",
+  "title": "Bhai Tika, Bhai Tika",
+  "by": "Toshiro lama",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhai_Tika,_Bhai_Tika.jpg"
  },
  {
   "image": "f-chhath",
-  "title": "JanakpurChhathParvaFestival",
-  "by": "Steffen Gauger",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:JanakpurChhathParvaFestival.jpg"
+  "title": "SGCAM 20241108 064830419 06",
+  "by": "Nikhil-vg56",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SGCAM_20241108_064830419_06.jpg"
  },
  {
   "image": "f-dhanteras",
-  "title": "Dhanwantari Pujan",
-  "by": "Haripurkar",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Dhanwantari_Pujan.jpg"
+  "title": "Godofayurveda",
+  "by": "The original uploader was F16 at Hebrew Wikipedia.",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Godofayurveda.jpg"
  },
  {
   "image": "f-diwali",
@@ -260,10 +296,11 @@
  },
  {
   "image": "f-ganesh",
-  "title": "KhetwadiGaneshotsav2026 04",
-  "by": "Dharmadhyaksha",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:KhetwadiGaneshotsav2026_04.jpg"
+  "title": "f-ganesh",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "f-govardhan",
@@ -274,10 +311,10 @@
  },
  {
   "image": "f-guru",
-  "title": "The sage Vyasa and the king Janamejaya.",
-  "by": "Paithan Style",
+  "title": "Kr̥ṣṇadvaipāyana vyāsa",
+  "by": "Unknown author",
   "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:The_sage_Vyasa_and_the_king_Janamejaya..jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Kr%CC%A5%E1%B9%A3%E1%B9%87advaip%C4%81yana_vy%C4%81sa.png"
  },
  {
   "image": "f-holi",
@@ -287,18 +324,25 @@
   "page": "https://commons.wikimedia.org/wiki/File:Color_of_festival.jpg"
  },
  {
-  "image": "f-janmashtami",
-  "title": "Yesoda-krishna",
-  "by": "Raja Ravi Varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Yesoda-krishna.jpg"
+  "image": "f-karwa",
+  "title": "Karva Chouth pooja 2",
+  "by": "Suyash.dwivedi",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Karva_Chouth_pooja_2.jpg"
  },
  {
-  "image": "f-navratri",
-  "title": "Shardiya Navratri Festival in Pune 2020",
-  "by": "आर्या जोशी",
+  "image": "f-lohri",
+  "title": "Lohri Bonfire",
+  "by": "Ramneek3085",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Shardiya_Navratri_Festival_in_Pune_2020.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Lohri_Bonfire.jpg"
+ },
+ {
+  "image": "f-nagpanchami",
+  "title": "Krishna dancing on the head of Kaliya A bazaar art view, c.1950's",
+  "by": "Unknown author",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Krishna_dancing_on_the_head_of_Kaliya_A_bazaar_art_view,_c.1950%27s.jpg"
  },
  {
   "image": "f-onam",
@@ -308,18 +352,25 @@
   "page": "https://commons.wikimedia.org/wiki/File:Onapookkalam.jpg"
  },
  {
+  "image": "f-pongal",
+  "title": "Office Pongal celebration",
+  "by": "sowrirajan s",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Office_Pongal_celebration.jpg"
+ },
+ {
   "image": "f-rakhi",
-  "title": "Rakhi 1",
-  "by": "ସରୋଜ କୁମାର ବେହେରା",
+  "title": "Rakhi Paurnima",
+  "by": "Mandar Nitin Pawar",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rakhi_1.JPG"
+  "page": "https://commons.wikimedia.org/wiki/File:Rakhi_Paurnima.jpg"
  },
  {
   "image": "f-rathyatra",
-  "title": "Rath Yatra Puri 07-11027",
-  "by": "G.-U. Tolkiehn",
-  "licence": "CC BY 2.5",
-  "page": "https://commons.wikimedia.org/wiki/File:Rath_Yatra_Puri_07-11027.jpg"
+  "title": "Reflection of three Chariots on 2022 Bahuda Yatra",
+  "by": "Government of Odisha",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Reflection_of_three_Chariots_on_2022_Bahuda_Yatra.jpg"
  },
  {
   "image": "f-sankranti",
@@ -329,11 +380,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:Photo_of_makar_sankranti_devootees.jpg"
  },
  {
-  "image": "f-shivaratri",
-  "title": "02 Mahashivratree festival",
-  "by": "Navneesh Ramessur",
+  "image": "f-sharad",
+  "title": "Vallabhacharya temple cloth for Sharad Purnima festival - W. India -19th c. - 1927",
+  "by": "Dosseman",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:02_Mahashivratree_festival.JPG"
+  "page": "https://commons.wikimedia.org/wiki/File:Vallabhacharya_temple_cloth_for_Sharad_Purnima_festival_-_W._India_-19th_c._-_1927.jpg"
+ },
+ {
+  "image": "f-teej",
+  "title": "Popular print, album (BM 2003,1022,0.29)",
+  "by": "Unknown author",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Popular_print,_album_(BM_2003,1022,0.29).jpg"
  },
  {
   "image": "f-ugadi",
@@ -343,25 +401,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:A_Happy_Ugadi_puja_tray_Telugu_Hindu_New_Year_Vaisakhi.jpg"
  },
  {
-  "image": "f-vasant",
-  "title": "Raja Ravi Varma, Goddess Saraswati",
-  "by": "Raja Ravi Varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Goddess_Saraswati.jpg"
+  "image": "f-vishu",
+  "title": "Vishukkani 1",
+  "by": "Girish Mohan P K",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vishukkani_1.jpg"
  },
  {
   "image": "flute",
-  "title": "WLA haa Krishna Playing the Flute Chola",
-  "by": "Hiart",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:WLA_haa_Krishna_Playing_the_Flute_Chola.jpg"
- },
- {
-  "image": "ganesha-writing",
-  "title": "Ganesa writing the Mahabharat",
-  "by": "Indian from Mewar, Rajasthan, Northern India",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Ganesa_writing_the_Mahabharat.jpeg"
+  "title": "SriKrishnaMurti SivanandaAshramQC 20070805",
+  "by": "Niranjan Arminius",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SriKrishnaMurti_SivanandaAshramQC_20070805.jpg"
  },
  {
   "image": "ghats",
@@ -372,10 +423,10 @@
  },
  {
   "image": "govardhan",
-  "title": "India, Pahari Hills, Kangra School, 18th century - Krishna Lifting Mt. Govardhana - 2001.45 - Cleveland Museum of Art",
-  "by": "anonymous",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:India,_Pahari_Hills,_Kangra_School,_18th_century_-_Krishna_Lifting_Mt._Govardhana_-_2001.45_-_Cleveland_Museum_of_Art.jpg"
+  "title": "Govardhan Leela - Prem Mandir - Vrindaban 2013-02-22 4818",
+  "by": "Biswarup Ganguly",
+  "licence": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Govardhan_Leela_-_Prem_Mandir_-_Vrindaban_2013-02-22_4818.JPG"
  },
  {
   "image": "grishneshwar",
@@ -393,31 +444,40 @@
  },
  {
   "image": "hampi",
-  "title": "Complex of Virupaksha Temple, Hampi (04)",
-  "by": "iMahesh",
+  "title": "Hampi Stone Chariot with Sky",
+  "by": "Raghaven97",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Complex_of_Virupaksha_Temple,_Hampi_(04).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Hampi_Stone_Chariot_with_Sky.jpg"
+ },
+ {
+  "image": "hanuman",
+  "title": "Dainis Matisons, Hanuman Statue at Shri Hanogi Mata Temple",
+  "by": "Dainis Matisons",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dainis_Matisons,_Hanuman_Statue_at_Shri_Hanogi_Mata_Temple.jpg"
  },
  {
   "image": "hanuman-leap",
-  "title": "Lanka Dahan",
-  "by": "Raja ravi varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Lanka_Dahan.jpg"
+  "title": "hanuman-leap",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "hanuman-mountain",
-  "title": "Hanuman fetches the herb-bearing mountain, in a print from the Ravi Varma Press, 1910's",
-  "by": "Unknown artist",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Hanuman_fetches_the_herb-bearing_mountain,_in_a_print_from_the_Ravi_Varma_Press,_1910%27s.jpg"
+  "title": "hanuman-mountain",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "hanuman-sun",
-  "title": "Hanuman with the sun in his tail carrying the Mountain of He Wellcome V0044940",
-  "by": "Unknown artist",
+  "title": "Hanuman Idol at Triund Top",
+  "by": "Tanvi.sharmaaa",
   "licence": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Hanuman_with_the_sun_in_his_tail_carrying_the_Mountain_of_He_Wellcome_V0044940.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Hanuman_Idol_at_Triund_Top.jpg"
  },
  {
   "image": "janmabhoomi",
@@ -428,10 +488,10 @@
  },
  {
   "image": "kalighat",
-  "title": "Kalighat Kali Temple after renovation",
-  "by": "Ku423winz1",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Kalighat_Kali_Temple_after_renovation.jpg"
+  "title": "Kalighat Temple Kolkata (38325614401)",
+  "by": "Ankur P from Pune, India",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kalighat_Temple_Kolkata_(38325614401).jpg"
  },
  {
   "image": "kamakhya",
@@ -456,10 +516,10 @@
  },
  {
   "image": "khatu",
-  "title": "Khatu Shyam Ji - panoramio",
-  "by": "Indrapal Jangid",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Khatu_Shyam_Ji_-_panoramio.jpg"
+  "title": "Khatushyamji Pad Yatra from Kota",
+  "by": "Myself",
+  "licence": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Khatushyamji_Pad_Yatra_from_Kota.JPG"
  },
  {
   "image": "konark",
@@ -470,17 +530,17 @@
  },
  {
   "image": "krishna",
-  "title": "The Hindu deity Krishna playing the flute",
-  "by": "वीरा",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Hindu_deity_Krishna_playing_the_flute.jpg"
+  "title": "Beautiful image of lord krishna crafted in vibrant artistic way",
+  "by": "Krishnapics",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Beautiful_image_of_lord_krishna_crafted_in_vibrant_artistic_way.png"
  },
  {
   "image": "lakshmi",
-  "title": "Lakshmi, by Raja Ravi Varma, 1930s, edit",
-  "by": "Raja Ravi Varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Lakshmi,_by_Raja_Ravi_Varma,_1930s,_edit.jpg"
+  "title": "Lakshmi",
+  "by": "justfluff",
+  "licence": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/75398626@N08/6775791519"
  },
  {
   "image": "lanka-burning",
@@ -488,6 +548,13 @@
   "by": "K. Venkatappa",
   "licence": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Burning_of_Lanka.jpg"
+ },
+ {
+  "image": "lingam",
+  "title": "02 - Lingam containing water",
+  "by": "Sashank.bhogu",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:02_-_Lingam_containing_water.JPG"
  },
  {
   "image": "lotus",
@@ -498,10 +565,10 @@
  },
  {
   "image": "mahakaleshwar",
-  "title": "Mahakaleshwar Temple, Ujjain",
-  "by": "Ashverse",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Mahakaleshwar_Temple,_Ujjain.jpg"
+  "title": "Shri Mahakaleshwar Temple Ujjain - panoramio (4)",
+  "by": "Gyanendra_Singh_Chau…",
+  "licence": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shri_Mahakaleshwar_Temple_Ujjain_-_panoramio_(4).jpg"
  },
  {
   "image": "mahalakshmi",
@@ -519,38 +586,39 @@
  },
  {
   "image": "omkareshwar",
-  "title": "Omkareswar Jyotirlinga",
-  "by": "Deveshc92",
-  "licence": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Omkareswar_Jyotirlinga.jpg"
+  "title": "18-Omkareshwar-0010011-ShreeOmkarMandhata",
+  "by": "YashiWong",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:18-Omkareshwar-0010011-ShreeOmkarMandhata.jpg"
  },
  {
   "image": "padmanabha",
-  "title": "Padmanabhaswamy Temple in Trivandrum India",
-  "by": "arijitdas.x",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Padmanabhaswamy_Temple_in_Trivandrum_India.jpg"
+  "title": "Padmanabhaswamy Temple, Thiruvananthapuram, Kerala",
+  "by": "SpeakingArch",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Padmanabhaswamy_Temple,_Thiruvananthapuram,_Kerala.jpg"
  },
  {
   "image": "puri",
-  "title": "Shri Jagannath temple",
-  "by": "Prachites",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Shri_Jagannath_temple.jpg"
+  "title": "Lord Jagannath temple at night",
+  "by": "Kalyanpuranand",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lord_Jagannath_temple_at_night.jpg"
  },
  {
   "image": "ram",
-  "title": "Ramapanchayan, Raja Ravi Varma (Lithograph)",
-  "by": "Raja Ravi Varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Ramapanchayan,_Raja_Ravi_Varma_(Lithograph).jpg"
+  "title": "ram",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "rameswaram",
-  "title": "Ramanathaswamy temple7",
-  "by": "Ssriram mt",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ramanathaswamy_temple7.JPG"
+  "title": "Ramanathaswamy temple corridor",
+  "by": "Vensatry",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ramanathaswamy_temple_corridor.JPG"
  },
  {
   "image": "river",
@@ -561,150 +629,233 @@
  },
  {
   "image": "s-abhimanyu",
-  "title": "Abhimanyu - Pratap Mullick",
-  "by": "Pratap Mullick",
+  "title": "s-abhimanyu",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
+ },
+ {
+  "image": "s-ayyappa",
+  "title": "Paintings of Ayyappan at Shree Dharmashasthagiri Ayyappa Swamy Temple, Huskuru (4) (30370)",
+  "by": "Kaartic",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Abhimanyu_-_Pratap_Mullick.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Paintings_of_Ayyappan_at_Shree_Dharmashasthagiri_Ayyappa_Swamy_Temple,_Huskuru_(4)_(30370).jpg"
+ },
+ {
+  "image": "s-balganesha",
+  "title": "s-balganesha",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
+ },
+ {
+  "image": "s-baraat",
+  "title": "Dhurandhar ShivasProcession",
+  "by": "M. V. Dhurandhar",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Dhurandhar_ShivasProcession.jpg"
  },
  {
   "image": "s-bhishma",
-  "title": "Statue of Bhishma",
-  "by": "Richard Friederisk",
-  "licence": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Bhishma.jpg"
- },
- {
-  "image": "s-dhruva",
-  "title": "Dhruva as star from Bhagavata purana series by manaku",
-  "by": "Manaku",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Dhruva_as_star_from_Bhagavata_purana_series_by_manaku.jpg"
+  "title": "s-bhishma",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-draupadi",
-  "title": "Draupadi, Raja Ravi Varma",
-  "by": "Raja Ravi Varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Draupadi,_Raja_Ravi_Varma.jpg"
+  "title": "s-draupadi",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-eklavya",
-  "title": "Myths of the Hindus & Buddhists - Ekalavya",
-  "by": "Author Sister Nivedita and Ananda Kentish Coomaraswamy\n\nIllustrator  Nandalal Bose",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Myths_of_the_Hindus_%26_Buddhists_-_Ekalavya.jpg"
+  "title": "s-eklavya",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
+ },
+ {
+  "image": "s-exile",
+  "title": "s-exile",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-gajendra",
-  "title": "Brooklyn Museum - Vishnu Saving the Elephant (Gajendra Moksha)",
-  "by": "Unknown artist",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Vishnu_Saving_the_Elephant_(Gajendra_Moksha).jpg"
+  "title": "Gajendra Moksham picture at Narayana Tirumala (Srikakulam)",
+  "by": "K.Venkataramana",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gajendra_Moksham_picture_at_Narayana_Tirumala_(Srikakulam).jpg"
+ },
+ {
+  "image": "s-ganesha3",
+  "title": "The idol of Lord Ganesha at pandals in the Paltan Bazar area of Dibrugarh during the Ganesh Chaturthi celebrations in 2024 16",
+  "by": "AjayDas",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_idol_of_Lord_Ganesha_at_pandals_in_the_Paltan_Bazar_area_of_Dibrugarh_during_the_Ganesh_Chaturthi_celebrations_in_2024_16.jpg"
  },
  {
   "image": "s-ganga2",
-  "title": "17th to 18th-century goddess Ganga sculpture, Musée Rodin, Paris",
-  "by": "Jean-Pierre Dalbéra from Paris, France",
-  "licence": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:17th_to_18th-century_goddess_Ganga_sculpture,_Mus%C3%A9e_Rodin,_Paris.jpg"
+  "title": "Gangavataran 0",
+  "by": "Paper Jewels",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gangavataran_0.jpg"
+ },
+ {
+  "image": "s-garuda",
+  "title": "s-garuda",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-gita",
-  "title": "BhagavadGita-19th-century-Illustrated-Sanskrit-Chapter 1.20.21",
-  "by": "Unknown artistUnknown artist",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:BhagavadGita-19th-century-Illustrated-Sanskrit-Chapter_1.20.21.jpg"
+  "title": "s-gita",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-halahala",
-  "title": "Myths of the Hindus & Buddhists - Shiva drinking the World-Poison",
-  "by": "Author Sister Nivedita and Ananda Kentish Coomaraswamy \n\nIllustrator Nandalal Bose",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Myths_of_the_Hindus_%26_Buddhists_-_Shiva_drinking_the_World-Poison.jpg"
+  "title": "s-halahala",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-jatayu",
-  "title": "Jatayu Attacks Ravana to Save Sita and Shatters his Chariot - early 18th-century",
-  "by": "anonymous",
+  "title": "Raja Ravi Varma, Jatayu vadha, 1906",
+  "by": "Raja Ravi Varma",
   "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Jatayu_Attacks_Ravana_to_Save_Sita_and_Shatters_his_Chariot_-_early_18th-century.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Jatayu_vadha,_1906.jpg"
+ },
+ {
+  "image": "s-jyoti",
+  "title": "s-jyoti",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
+ },
+ {
+  "image": "s-kailash",
+  "title": "Shiva, Parvati and Ganesha enthroned on Mount Kailas with Na Wellcome V0045136",
+  "by": "Unknown author",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shiva,_Parvati_and_Ganesha_enthroned_on_Mount_Kailas_with_Na_Wellcome_V0045136.jpg"
+ },
+ {
+  "image": "s-kali",
+  "title": "s-kali",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-kaliya",
-  "title": "Indischer Maler um 1640 001",
-  "by": "Indischer Maler um 1640",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Indischer_Maler_um_1640_001.jpg"
+  "title": "s-kaliya",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-karna",
-  "title": "Karna in Kurukshetra",
-  "by": "Arjuna_and_His_Charioteer_Krishna_Confront_Karna.jpg: Artist/maker unknown, India, Himacha",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Karna_in_Kurukshetra.jpg"
+  "title": "s-karna",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
-  "image": "s-kurukshetra",
-  "title": "The Pandava and Kaurava armies face each other",
-  "by": "Unknown artist",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Pandava_and_Kaurava_armies_face_each_other.JPG"
+  "image": "s-lake",
+  "title": "s-lake",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-mahishasura",
-  "title": "Unknown (Indian) - Durga in Combat with the Bull, Mahishasura - 69.428 - Detroit Institute of Arts",
-  "by": "anonymous",
+  "title": "Durga Mahishasura-mardini, the slayer of the buffalo demon",
+  "by": "Anant Shivaji Desai, Ravi Varma Press",
   "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Unknown_(Indian)_-_Durga_in_Combat_with_the_Bull,_Mahishasura_-_69.428_-_Detroit_Institute_of_Arts.jpg"
- },
- {
-  "image": "s-manthan",
-  "title": "Samudra-Manthan-The-Churning-of-the-Ocean-of-Milk",
-  "by": "Unknown artist",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Samudra-Manthan-The-Churning-of-the-Ocean-of-Milk.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Durga_Mahishasura-mardini,_the_slayer_of_the_buffalo_demon.jpg"
  },
  {
   "image": "s-narasimha",
-  "title": "South India, late Chola Period - Yoga Narashimha, Vishnu in his Man-Lion Avatar - 1973.187 - Cleveland Museum of Art",
-  "by": "Unknown artist",
-  "licence": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:South_India,_late_Chola_Period_-_Yoga_Narashimha,_Vishnu_in_his_Man-Lion_Avatar_-_1973.187_-_Cleveland_Museum_of_Art.tif"
+  "title": "s-narasimha",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
+ },
+ {
+  "image": "s-ramrajya",
+  "title": "s-ramrajya",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-ravana",
-  "title": "Ravana water painting",
-  "by": "19thC(early)",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Ravana_water_painting.jpg"
+  "title": "The Ravana effigy in flames, at the Dussehra celebrations, at Red Fort Ground on the auspicious occasion of Vijay Dashmi, in Delhi on October 17, 2010",
+  "by": "Ministry of Culture",
+  "licence": "GODL-India",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Ravana_effigy_in_flames,_at_the_Dussehra_celebrations,_at_Red_Fort_Ground_on_the_auspicious_occasion_of_Vijay_Dashmi,_in_Delhi_on_October_17,_2010.jpg"
  },
  {
   "image": "s-savitri",
-  "title": "Savitri's defeat of the god of death, Yama",
-  "by": "The Calcutta Art Studio",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Savitri%27s_defeat_of_the_god_of_death,_Yama.jpg"
+  "title": "Savitrī pleading with Yama for her husband, Satya Wellcome V0045106",
+  "by": "Unknown author",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Savitr%C4%AB_pleading_with_Yama_for_her_husband,_Satya_Wellcome_V0045106.jpg"
  },
  {
   "image": "s-setu",
-  "title": "Adams Bridge aerial",
-  "by": "This Image was created by User:PlaneMad.\nIf you are using the image under the creative com",
-  "licence": "CC BY-SA 2.5",
-  "page": "https://commons.wikimedia.org/wiki/File:Adams_Bridge_aerial.jpg"
+  "title": "s-setu",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-shabari",
-  "title": "The Shabari episode, from an early-20th-century print",
-  "by": "Unknown artist",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Shabari_episode,_from_an_early-20th-century_print.jpg"
+  "title": "s-shabari",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-sudama",
-  "title": "Sudama bows at the glimpse of Krishna's golden palace in Dwarka. ca 1775-1790 painting",
-  "by": "AnonymousUnknown artist",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Sudama_bows_at_the_glimpse_of_Krishna%27s_golden_palace_in_Dwarka._ca_1775-1790_painting.jpg"
+  "title": "s-sudama",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
+ },
+ {
+  "image": "s-swarga",
+  "title": "s-swarga",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "s-tulsi",
@@ -715,10 +866,19 @@
  },
  {
   "image": "s-vamana",
-  "title": "Vaman",
-  "by": "Raja Ravi Varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Vaman.jpg"
+  "title": "s-vamana",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
+ },
+ {
+  "image": "s-vasudeva",
+  "title": "s-vasudeva",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  },
  {
   "image": "sabarimala",
@@ -729,10 +889,17 @@
  },
  {
   "image": "saraswati",
-  "title": "Saraswati by Raja Ravi Varma",
-  "by": "Raja Ravi Varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Saraswati_by_Raja_Ravi_Varma.jpg"
+  "title": "Saraswati Idol in Howrah",
+  "by": "Sumasa",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Saraswati_Idol_in_Howrah.jpg"
+ },
+ {
+  "image": "satyanarayan",
+  "title": "Interior View of Lakshmi Narayan Temple, Saraswati Kund, Mathura",
+  "by": "News Shivam90",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_View_of_Lakshmi_Narayan_Temple,_Saraswati_Kund,_Mathura.jpg"
  },
  {
   "image": "shirdi",
@@ -750,10 +917,10 @@
  },
  {
   "image": "siddhivinayak",
-  "title": "Shree Siddhivinayak Temple Mumbai",
-  "by": "Darwininan",
-  "licence": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Shree_Siddhivinayak_Temple_Mumbai.jpg"
+  "title": "Siddhivinayak temple",
+  "by": "Redtigerxyz",
+  "licence": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Siddhivinayak_temple.jpg"
  },
  {
   "image": "somnath",
@@ -777,13 +944,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:2025_West_Gopuram_behind_Bhramaramba_temple_in_Srisailam.jpg"
  },
  {
-  "image": "temple",
-  "title": "Hampi virupaksha temple sunrise",
-  "by": "Vijaybhaskar.s",
-  "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Hampi_virupaksha_temple_sunrise.jpg"
- },
- {
   "image": "templedusk",
   "title": "Virupaksha temple sunset",
   "by": "Akash.nakka",
@@ -791,11 +951,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:Virupaksha_temple_sunset.jpg"
  },
  {
+  "image": "thali",
+  "title": "Decorated Thali in Our Pooja Place",
+  "by": "Swaminathan",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Decorated_Thali_in_Our_Pooja_Place.jpg"
+ },
+ {
   "image": "tirupati",
-  "title": "Tirumala 090615",
-  "by": "Nikhilb239",
+  "title": "Tirumala Anand nilayam 34534",
+  "by": "Phanidharvaranasi",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Tirumala_090615.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Tirumala_Anand_nilayam_34534.jpg"
  },
  {
   "image": "trimbakeshwar",
@@ -820,10 +987,10 @@
  },
  {
   "image": "vaishno",
-  "title": "Snowfall in Vaishno Devi",
-  "by": "Yatin. 123",
+  "title": "Vaishno devi katra",
+  "by": "Rajneesh kumar Thakur",
   "licence": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Snowfall_in_Vaishno_Devi.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Vaishno_devi_katra.jpg"
  },
  {
   "image": "wheel",
@@ -834,9 +1001,10 @@
  },
  {
   "image": "yashoda",
-  "title": "Yashoda with Krishna, Raja Ravi Varma",
-  "by": "Raja Ravi Varma",
-  "licence": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Yashoda_with_Krishna,_Raja_Ravi_Varma.jpg"
+  "title": "yashoda",
+  "by": "Made for Punyakatha",
+  "licence": "AI artwork, Z-Image Turbo (Apache 2.0)",
+  "page": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "made": true
  }
 ]

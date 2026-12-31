@@ -12,6 +12,9 @@ export type Citation = { type: string; id: string; title: Pair };
 export type ChatMessage = { id: string; role: 'user' | 'assistant'; text: string; sources?: Citation[] };
 export type Chat = { id: string; updated: number; messages: ChatMessage[] };
 
+/** So many malas a day for so many days. `met` lists the days on which it was done. */
+export type Goal = { malas: number; days: number; met: string[] };
+
 export type AppState = {
   lang: Lang;
   theme: 'system' | 'light' | 'dark';
@@ -25,8 +28,11 @@ export type AppState = {
   /** Story ids, most recently opened first. */
   recent: string[];
   days: Record<string, Partial<Record<Task, boolean>>>;
-  japa: { mantra: string; day: string; count: number; totals: Record<string, number> };
-  remind: { daily: boolean; hour: number; festivals: boolean };
+  /** `counts` holds today's repetitions for each mantra, `totals` all of them. */
+  japa: { mantra: string; day: string; counts: Record<string, number>; totals: Record<string, number>; goal: Goal | null };
+  remind: { daily: boolean; hour: number; festivals: boolean; ekadashi: boolean; diya: boolean };
+  /** The reader has answered the offer of reminders, so it is not made again. */
+  remindAsked: boolean;
   chats: Chat[];
 };
 
@@ -40,8 +46,9 @@ export const initialState: AppState = {
   progress: {},
   recent: [],
   days: {},
-  japa: { mantra: 'om-namah-shivaya', day: '', count: 0, totals: {} },
-  remind: { daily: false, hour: 7, festivals: false },
+  japa: { mantra: 'om-namah-shivaya', day: '', counts: {}, totals: {}, goal: null },
+  remind: { daily: false, hour: 7, festivals: false, ekadashi: false, diya: false },
+  remindAsked: false,
   chats: [],
 };
 
@@ -62,6 +69,39 @@ const AppContext = createContext<Ctx>({
   reset: async () => {},
 });
 
+export const MALA = 108;
+
+/** Today's count for one mantra. Yesterday's counts are ignored. */
+export const countToday = (s: Pick<AppState, 'japa'>, mantra = s.japa.mantra, now = new Date()): number =>
+  s.japa.day === dayKey(now) ? (s.japa.counts[mantra] ?? 0) : 0;
+
+/** Adds or takes away one repetition, and notes the day when it completes the goal. */
+export function countJapa(japa: AppState['japa'], by: 1 | -1, now = new Date()): AppState['japa'] {
+  const today = dayKey(now);
+  const counts = japa.day === today ? japa.counts : {};
+  const count = (counts[japa.mantra] ?? 0) + by;
+  if (count < 0) return japa;
+  const next = { ...counts, [japa.mantra]: count };
+  const totals = { ...japa.totals, [japa.mantra]: Math.max(0, (japa.totals[japa.mantra] ?? 0) + by) };
+  return setGoal({ ...japa, day: today, counts: next, totals }, japa.goal, now);
+}
+
+/** Sets the goal, counting today if its malas are already done. */
+export function setGoal(japa: AppState['japa'], goal: Goal | null, now = new Date()): AppState['japa'] {
+  const today = dayKey(now);
+  const sum = japa.day === today ? Object.values(japa.counts).reduce((a, b) => a + b, 0) : 0;
+  if (!goal) return { ...japa, goal };
+  const others = goal.met.filter((d) => d !== today);
+  return { ...japa, goal: { ...goal, met: sum >= goal.malas * MALA ? [...others, today] : others } };
+}
+
+/** Earlier versions kept a single count for the chosen mantra. */
+function japaFrom(old?: Partial<AppState['japa']> & { count?: number }): AppState['japa'] {
+  const { count, ...rest } = old ?? {};
+  const japa = { ...initialState.japa, ...rest };
+  return count && !rest.counts ? { ...japa, counts: { [japa.mantra]: count } } : japa;
+}
+
 /** Merges stored data over the defaults, so a missing or damaged field never breaks the app. */
 export function hydrate(raw: string | null, deviceLang: Lang): AppState {
   const base = { ...initialState, lang: deviceLang };
@@ -72,7 +112,7 @@ export function hydrate(raw: string | null, deviceLang: Lang): AppState {
     return {
       ...base,
       ...s,
-      japa: { ...base.japa, ...s.japa },
+      japa: japaFrom(s.japa),
       remind: { ...base.remind, ...s.remind },
       saved: Array.isArray(s.saved) ? s.saved : [],
       recent: Array.isArray(s.recent) ? s.recent : [],

@@ -2,6 +2,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
+import { More } from '@/components/More';
 import { NotFound } from '@/components/NotFound';
 import { Button, Card, Paragraphs, Photo, Row, Rows, SaveButton, Screen, T, Tabs, Tap } from '@/components/ui';
 import { festivals, getDeity, getPrayer, minutes, prayers, stories, temples, type Deity } from '@/lib/content';
@@ -91,6 +92,14 @@ function DeityView({ deity }: { deity: Deity }) {
               </View>
             ))}
           </Card>
+          <More
+            parts={[
+              [t('Origin and family', 'उत्पत्ति और परिवार'), deity.more.family],
+              [t('Names and forms', 'नाम और रूप'), deity.more.forms],
+              [t('Worship at home', 'घर पर पूजा'), deity.more.worship],
+            ]}
+            facts={deity.facts}
+          />
           <Button kind="quiet" label={t(`Ask about ${deity.title[0]}`, `${deity.title[1]} के बारे में पूछें`)} href={{ pathname: '/ask', params: { q: t(`Who is ${deity.title[0]} and how is ${deity.title[0]} worshipped?`, `${deity.title[1]} कौन हैं और उनकी पूजा कैसे होती है?`) } }} />
         </View>
       ) : (

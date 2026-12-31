@@ -1,9 +1,65 @@
 [
  {
+  "id": "lohri",
+  "title": [
+   "Lohri",
+   "लोहड़ी"
+  ],
+  "image": "f-lohri",
+  "deities": [],
+  "dates": [
+   "2027-01-14",
+   "2028-01-14"
+  ],
+  "aliases": [
+   "lohdi",
+   "लोहड़ी",
+   "maghi",
+   "माघी"
+  ],
+  "summary": [
+   "A winter bonfire, songs and the first sweets of the harvest",
+   "सर्दी की आग, गीत और फसल की पहली मिठास"
+  ],
+  "body": [
+   [
+    "On the evening before Makar Sankranti, families in Punjab, Haryana, Himachal and Delhi light a bonfire and walk around it. They offer sesame, peanuts, popcorn and jaggery to the fire, thank the sun for coming back, and pray for a good crop of wheat.",
+    "The songs remember Dulla Bhatti, a folk hero from the time of Akbar who rescued girls from being sold and arranged their weddings himself. The first Lohri after a wedding or a birth is celebrated with special joy."
+   ],
+   [
+    "मकर संक्रांति की पूर्व संध्या पर पंजाब, हरियाणा, हिमाचल और दिल्ली में परिवार अलाव जलाकर उसकी परिक्रमा करते हैं। अग्नि को तिल, मूँगफली, रेवड़ी और गुड़ अर्पित करते हैं, लौटते सूर्य को धन्यवाद देते हैं और गेहूँ की अच्छी फसल की प्रार्थना करते हैं।",
+    "लोहड़ी के गीतों में दुल्ला भट्टी को याद किया जाता है। अकबर के समय के इस लोकनायक ने बेची जा रही कन्याओं को छुड़ाया और स्वयं उनके विवाह कराए। विवाह या संतान के जन्म के बाद की पहली लोहड़ी विशेष उत्साह से मनाई जाती है।"
+   ]
+  ],
+  "observe": [
+   [
+    "Light a small fire outdoors and keep water close by.",
+    "खुले स्थान पर छोटी सी आग जलाएँ और पास में पानी रखें।"
+   ],
+   [
+    "Offer sesame, rewri, peanuts and popcorn to the fire.",
+    "अग्नि को तिल, रेवड़ी, मूँगफली और फुल्ले अर्पित करें।"
+   ],
+   [
+    "Share the sweets with neighbours and sing together.",
+    "पड़ोसियों में मिठाई बाँटें और साथ गाएँ।"
+   ]
+  ],
+  "stories": [],
+  "prayers": [
+   "gayatri-mantra"
+  ],
+  "greeting": [
+   "May the fire of Lohri bring warmth and plenty to your home.",
+   "लोहड़ी की अग्नि आपके घर में सुख और समृद्धि लाए।"
+  ],
+  "items": []
+ },
+ {
   "id": "makar-sankranti",
   "title": [
-   "Makar Sankranti and Pongal",
-   "मकर संक्रांति और पोंगल"
+   "Makar Sankranti",
+   "मकर संक्रांति"
   ],
   "image": "f-sankranti",
   "deities": [
@@ -15,13 +71,9 @@
   ],
   "aliases": [
    "uttarayan",
-   "lohri",
-   "pongal",
    "bihu",
    "khichdi",
    "उत्तरायण",
-   "लोहड़ी",
-   "पोंगल",
    "खिचड़ी"
   ],
   "summary": [
@@ -49,6 +101,130 @@
     "Give grain, sesame or blankets to someone in need.",
     "किसी ज़रूरतमंद को अन्न, तिल या कंबल दें।"
    ]
+  ],
+  "stories": [
+   "hanuman-sun",
+   "shiva-ganga"
+  ],
+  "prayers": [
+   "surya-mantra",
+   "gayatri-mantra"
+  ],
+  "greeting": [
+   "May your days grow longer and brighter, like the sun of Uttarayan.",
+   "उत्तरायण के सूर्य की तरह आपका जीवन उजला होता जाए।"
+  ],
+  "items": [
+   [
+    "Black and white sesame",
+    "काले और सफ़ेद तिल"
+   ],
+   [
+    "Jaggery",
+    "गुड़"
+   ],
+   [
+    "Khichdi of rice and urad",
+    "चावल और उड़द की खिचड़ी"
+   ],
+   [
+    "Copper pot for arghya",
+    "अर्घ्य के लिए ताँबे का लोटा"
+   ],
+   [
+    "Red flowers",
+    "लाल फूल"
+   ],
+   [
+    "Blanket or grain to give away",
+    "दान के लिए कंबल या अनाज"
+   ]
+  ]
+ },
+ {
+  "id": "pongal",
+  "title": [
+   "Pongal",
+   "पोंगल"
+  ],
+  "image": "f-pongal",
+  "deities": [
+   "surya"
+  ],
+  "dates": [
+   "2027-01-15",
+   "2028-01-15"
+  ],
+  "aliases": [
+   "thai pongal",
+   "mattu pongal",
+   "bhogi",
+   "पोंगल"
+  ],
+  "summary": [
+   "Rice boils over, and everyone calls out with joy",
+   "चावल उफनता है और सब हर्ष से पुकार उठते हैं"
+  ],
+  "body": [
+   [
+    "Pongal is the harvest festival of Tamil Nadu, kept over four days. On Thai Pongal, new rice, milk and jaggery are cooked in a pot outdoors, facing the sun. When the milk boils over, the family calls out \"Pongalo Pongal!\" and offers the first serving to Surya.",
+    "The day before is Bhogi, when old things are cleared away. The day after is Mattu Pongal, when cattle are bathed, garlanded and thanked for their work. On the last day families visit one another."
+   ],
+   [
+    "पोंगल तमिलनाडु का फसल पर्व है और चार दिन चलता है। थाई पोंगल के दिन खुले में, सूर्य की ओर मुख करके, नए चावल, दूध और गुड़ को बर्तन में पकाया जाता है। दूध उफनते ही परिवार \"पोंगलो पोंगल!\" पुकारता है और पहला भाग सूर्य को अर्पित करता है।",
+    "एक दिन पहले भोगी होता है, जब पुरानी वस्तुएँ हटाई जाती हैं। अगले दिन मट्टू पोंगल पर गाय-बैलों को नहलाकर माला पहनाई जाती है और उनके श्रम का आभार माना जाता है। अंतिम दिन परिवार एक-दूसरे से मिलने जाते हैं।"
+   ]
+  ],
+  "observe": [
+   [
+    "Draw a kolam at the entrance with rice flour.",
+    "द्वार पर चावल के आटे से कोलम बनाएँ।"
+   ],
+   [
+    "Cook sweet pongal and offer the first serving to the sun.",
+    "मीठा पोंगल बनाएँ और पहला भाग सूर्य को अर्पित करें।"
+   ],
+   [
+    "Thank the farmers and animals who bring your food.",
+    "उन किसानों और पशुओं का आभार मानें जिनसे भोजन मिलता है।"
+   ]
+  ],
+  "stories": [
+   "hanuman-sun"
+  ],
+  "prayers": [
+   "surya-mantra",
+   "gayatri-mantra"
+  ],
+  "greeting": [
+   "May joy boil over in your home this Pongal.",
+   "इस पोंगल पर आपके घर में खुशियाँ छलकें।"
+  ],
+  "items": [
+   [
+    "New rice and moong dal",
+    "नए चावल और मूँग दाल"
+   ],
+   [
+    "Milk",
+    "दूध"
+   ],
+   [
+    "Jaggery and ghee",
+    "गुड़ और घी"
+   ],
+   [
+    "Sugarcane",
+    "गन्ना"
+   ],
+   [
+    "Turmeric plant",
+    "हल्दी का पौधा"
+   ],
+   [
+    "Rice flour for kolam",
+    "कोलम के लिए चावल का आटा"
+   ]
   ]
  },
  {
@@ -57,7 +233,7 @@
    "Vasant Panchami",
    "वसंत पंचमी"
   ],
-  "image": "f-vasant",
+  "image": "d-saraswati",
   "deities": [
    "saraswati"
   ],
@@ -96,6 +272,43 @@
     "Begin learning something new today.",
     "आज कुछ नया सीखना शुरू करें।"
    ]
+  ],
+  "stories": [
+   "saraswati-boon"
+  ],
+  "prayers": [
+   "saraswati-aarti",
+   "saraswati-vandana"
+  ],
+  "greeting": [
+   "May Saraswati fill your year with learning and music.",
+   "माँ सरस्वती आपके वर्ष को विद्या और संगीत से भर दें।"
+  ],
+  "items": [
+   [
+    "Yellow flowers",
+    "पीले फूल"
+   ],
+   [
+    "Yellow cloth",
+    "पीला वस्त्र"
+   ],
+   [
+    "Books, pens or an instrument",
+    "पुस्तकें, कलम या वाद्य"
+   ],
+   [
+    "Kesar rice or boondi",
+    "केसरिया चावल या बूँदी"
+   ],
+   [
+    "White sandal paste",
+    "सफ़ेद चंदन"
+   ],
+   [
+    "Lamp and incense",
+    "दीप और धूप"
+   ]
   ]
  },
  {
@@ -104,7 +317,7 @@
    "Maha Shivaratri",
    "महाशिवरात्रि"
   ],
-  "image": "f-shivaratri",
+  "image": "d-shiva",
   "deities": [
    "shiva",
    "parvati"
@@ -142,6 +355,46 @@
    [
     "Repeat Om Namah Shivaya through the evening.",
     "संध्या से ॐ नमः शिवाय का जप करें।"
+   ]
+  ],
+  "stories": [
+   "shiva-parvati",
+   "shiva-halahala",
+   "shiva-jyotirlinga"
+  ],
+  "prayers": [
+   "shiva-aarti",
+   "om-namah-shivaya",
+   "mahamrityunjaya"
+  ],
+  "greeting": [
+   "May Shiva give you strength and a quiet mind.",
+   "भोलेनाथ आपको शक्ति और शांत मन दें।"
+  ],
+  "items": [
+   [
+    "Water and Ganga jal",
+    "जल और गंगाजल"
+   ],
+   [
+    "Milk, curd, honey, ghee and sugar",
+    "दूध, दही, शहद, घी और शक्कर"
+   ],
+   [
+    "Bel leaves",
+    "बेलपत्र"
+   ],
+   [
+    "White flowers and dhatura",
+    "सफ़ेद फूल और धतूरा"
+   ],
+   [
+    "Sandal paste and bhasma",
+    "चंदन और भस्म"
+   ],
+   [
+    "Lamp, incense and fruit",
+    "दीप, धूप और फल"
    ]
   ]
  },
@@ -195,7 +448,20 @@
     "Make peace with one person you have drifted from.",
     "किसी एक रूठे हुए से मेल कर लें।"
    ]
-  ]
+  ],
+  "stories": [
+   "vishnu-prahlada",
+   "krishna-butter"
+  ],
+  "prayers": [
+   "kunj-bihari-aarti",
+   "om-jai-jagdish"
+  ],
+  "greeting": [
+   "May your life be full of colour and free of grudges.",
+   "आपका जीवन रंगों से भरा और मनमुटाव से दूर रहे।"
+  ],
+  "items": []
  },
  {
   "id": "ugadi",
@@ -248,7 +514,105 @@
     "Listen to the new year's panchang with family.",
     "परिवार के साथ नए वर्ष का पंचांग सुनें।"
    ]
+  ],
+  "stories": [
+   "ram-return",
+   "devi-mahishasura"
+  ],
+  "prayers": [
+   "durga-aarti",
+   "ganesh-aarti"
+  ],
+  "greeting": [
+   "May the new year bring you new beginnings.",
+   "नववर्ष आपके लिए नई शुरुआत लाए।"
+  ],
+  "items": [
+   [
+    "Neem flowers and jaggery",
+    "नीम के फूल और गुड़"
+   ],
+   [
+    "Raw mango and tamarind",
+    "कच्चा आम और इमली"
+   ],
+   [
+    "Mango leaves for the door",
+    "द्वार के लिए आम के पत्ते"
+   ],
+   [
+    "Kalash and coconut",
+    "कलश और नारियल"
+   ],
+   [
+    "New clothes",
+    "नए वस्त्र"
+   ]
   ]
+ },
+ {
+  "id": "baisakhi",
+  "title": [
+   "Baisakhi",
+   "बैसाखी"
+  ],
+  "image": "f-baisakhi",
+  "deities": [
+   "surya"
+  ],
+  "dates": [
+   "2027-04-14",
+   "2028-04-13"
+  ],
+  "aliases": [
+   "vaisakhi",
+   "mesha sankranti",
+   "puthandu",
+   "bohag bihu",
+   "rongali bihu",
+   "वैशाखी",
+   "मेष संक्रांति"
+  ],
+  "summary": [
+   "The wheat is ready and the solar new year begins",
+   "गेहूँ पक गया है और सौर नववर्ष आरंभ होता है"
+  ],
+  "body": [
+   [
+    "Baisakhi falls when the sun enters Mesha, the first sign of the zodiac. Across Punjab and Haryana it is the festival of the wheat harvest, with fairs, dhol and bhangra. Many Hindus bathe in the Ganga on this day, which is remembered as the day the river came down to earth.",
+    "For Sikhs it is the day in 1699 when Guru Gobind Singh founded the Khalsa. The same days bring the new year to Assam, Bengal, Tamil Nadu and Odisha, each with its own name."
+   ],
+   [
+    "बैसाखी तब होती है जब सूर्य मेष राशि में प्रवेश करता है। पंजाब और हरियाणा में यह गेहूँ की फसल का पर्व है, जिसमें मेले लगते हैं, ढोल बजता है और भंगड़ा होता है। अनेक हिंदू इस दिन गंगा स्नान करते हैं, क्योंकि मान्यता है कि इसी दिन गंगा धरती पर उतरी थीं।",
+    "सिख परंपरा में यह 1699 का वह दिन है जब गुरु गोबिंद सिंह ने खालसा पंथ की स्थापना की। इन्हीं दिनों असम, बंगाल, तमिलनाडु और ओडिशा में भी अलग-अलग नामों से नववर्ष मनाया जाता है।"
+   ]
+  ],
+  "observe": [
+   [
+    "Bathe early and offer water to the rising sun.",
+    "प्रातः स्नान करके उगते सूर्य को अर्घ्य दें।"
+   ],
+   [
+    "Give water, sattu, a hand fan or grain to someone in need.",
+    "किसी ज़रूरतमंद को जल, सत्तू, पंखा या अनाज दें।"
+   ],
+   [
+    "Give thanks for the food on your plate.",
+    "थाली के अन्न के लिए आभार मानें।"
+   ]
+  ],
+  "stories": [
+   "shiva-ganga"
+  ],
+  "prayers": [
+   "gayatri-mantra",
+   "surya-mantra"
+  ],
+  "greeting": [
+   "May your hard work bring a golden harvest.",
+   "आपका परिश्रम सुनहरी फसल बनकर लौटे।"
+  ],
+  "items": []
  },
  {
   "id": "ram-navami",
@@ -294,6 +658,128 @@
     "Repeat Rama's name for a few quiet minutes.",
     "कुछ शांत मिनट राम नाम जपें।"
    ]
+  ],
+  "stories": [
+   "ram-swayamvar",
+   "ram-shabari",
+   "ram-return"
+  ],
+  "prayers": [
+   "ram-stuti",
+   "ram-mantra"
+  ],
+  "greeting": [
+   "May Rama's courage and kindness guide your home.",
+   "श्रीराम का साहस और करुणा आपके घर का मार्ग दिखाए।"
+  ],
+  "items": [
+   [
+    "Picture or murti of Rama",
+    "श्रीराम का चित्र या मूर्ति"
+   ],
+   [
+    "Tulsi leaves and flowers",
+    "तुलसी दल और फूल"
+   ],
+   [
+    "Panchamrit",
+    "पंचामृत"
+   ],
+   [
+    "Panjiri or a simple sweet",
+    "पंजीरी या सादी मिठाई"
+   ],
+   [
+    "Lamp, incense and camphor",
+    "दीप, धूप और कपूर"
+   ]
+  ]
+ },
+ {
+  "id": "vishu",
+  "title": [
+   "Vishu",
+   "विषु"
+  ],
+  "image": "f-vishu",
+  "deities": [
+   "krishna",
+   "vishnu"
+  ],
+  "dates": [
+   "2027-04-15",
+   "2028-04-14"
+  ],
+  "aliases": [
+   "vishukkani",
+   "vishu kani",
+   "विषु"
+  ],
+  "summary": [
+   "The first thing you see sets the tone for the year",
+   "जो सबसे पहले दिखे, वर्ष वैसा ही हो"
+  ],
+  "body": [
+   [
+    "Vishu is the new year of Kerala's farming calendar. The night before, the eldest woman of the house arranges the Vishukkani: rice, golden cucumber, coconut, yellow konna flowers, a mirror, coins, a new cloth, a holy book and a lit lamp before Krishna.",
+    "Before dawn everyone is led to it with closed eyes, so that the first sight of the year is one of light and plenty. Then elders give coins called Vishukkaineettam, and the family sits down to a sadya."
+   ],
+   [
+    "विषु केरल के कृषि वर्ष का नववर्ष है। पिछली रात घर की सबसे बड़ी महिला विषुक्कणी सजाती हैं। इसमें कृष्ण के सामने चावल, सुनहरा खीरा, नारियल, पीले कोन्ना फूल, दर्पण, सिक्के, नया वस्त्र, पवित्र ग्रंथ और जलता दीप रखे जाते हैं।",
+    "भोर से पहले सबको आँखें बंद कराकर वहाँ लाया जाता है, ताकि वर्ष का पहला दर्शन प्रकाश और समृद्धि का हो। फिर बड़े छोटों को विषुक्कैनीट्टम के सिक्के देते हैं और परिवार साथ बैठकर साद्या खाता है।"
+   ]
+  ],
+  "observe": [
+   [
+    "Arrange fruit, flowers, a lamp and a mirror before Krishna at night.",
+    "रात को कृष्ण के सामने फल, फूल, दीप और दर्पण सजाएँ।"
+   ],
+   [
+    "Open your eyes to it first thing in the morning.",
+    "सुबह सबसे पहले उसी के दर्शन करें।"
+   ],
+   [
+    "Give a small coin or gift to those younger than you.",
+    "अपने से छोटों को सिक्का या छोटा उपहार दें।"
+   ]
+  ],
+  "stories": [
+   "krishna-sudama",
+   "krishna-butter"
+  ],
+  "prayers": [
+   "kunj-bihari-aarti",
+   "vasudeva-mantra"
+  ],
+  "greeting": [
+   "May the first thing you see each day be good.",
+   "हर दिन आपका पहला दर्शन शुभ हो।"
+  ],
+  "items": [
+   [
+    "Rice in a brass vessel",
+    "पीतल के पात्र में चावल"
+   ],
+   [
+    "Golden cucumber and coconut",
+    "सुनहरा खीरा और नारियल"
+   ],
+   [
+    "Konna or other yellow flowers",
+    "कोन्ना या अन्य पीले फूल"
+   ],
+   [
+    "Mirror",
+    "दर्पण"
+   ],
+   [
+    "Coins and a new cloth",
+    "सिक्के और नया वस्त्र"
+   ],
+   [
+    "Lamp",
+    "दीप"
+   ]
   ]
  },
  {
@@ -338,6 +824,41 @@
    [
     "Do one piece of work for someone and tell no one.",
     "किसी का एक काम करें और किसी को न बताएँ।"
+   ]
+  ],
+  "stories": [
+   "hanuman-sun",
+   "ram-hanuman-leap",
+   "ram-sanjeevani"
+  ],
+  "prayers": [
+   "hanuman-chalisa",
+   "hanuman-aarti"
+  ],
+  "greeting": [
+   "May Hanuman give you courage and good health.",
+   "बजरंगबली आपको साहस और अच्छा स्वास्थ्य दें।"
+  ],
+  "items": [
+   [
+    "Sindoor and jasmine oil",
+    "सिंदूर और चमेली का तेल"
+   ],
+   [
+    "Red flowers",
+    "लाल फूल"
+   ],
+   [
+    "Boondi laddus",
+    "बूँदी के लड्डू"
+   ],
+   [
+    "Betel leaf",
+    "पान"
+   ],
+   [
+    "Lamp and incense",
+    "दीप और धूप"
    ]
   ]
  },
@@ -385,7 +906,20 @@
     "Begin one good habit you want to last.",
     "एक अच्छी आदत शुरू करें जिसे बनाए रखना चाहते हैं।"
    ]
-  ]
+  ],
+  "stories": [
+   "krishna-sudama",
+   "shiva-ganga"
+  ],
+  "prayers": [
+   "lakshmi-aarti",
+   "om-jai-jagdish"
+  ],
+  "greeting": [
+   "May every good thing you begin today keep growing.",
+   "आज शुरू किया हर शुभ कार्य बढ़ता रहे।"
+  ],
+  "items": []
  },
  {
   "id": "rath-yatra",
@@ -433,7 +967,20 @@
     "Share prasad with everyone, without distinction.",
     "बिना भेदभाव सबको प्रसाद बाँटें।"
    ]
-  ]
+  ],
+  "stories": [
+   "radha-dust",
+   "krishna-sudama"
+  ],
+  "prayers": [
+   "kunj-bihari-aarti",
+   "hare-krishna"
+  ],
+  "greeting": [
+   "May Lord Jagannath come out to meet you wherever you are.",
+   "आप जहाँ भी हों, प्रभु जगन्नाथ आपसे मिलने आएँ।"
+  ],
+  "items": []
  },
  {
   "id": "guru-purnima",
@@ -477,6 +1024,101 @@
    [
     "Teach someone one thing you know.",
     "जो आप जानते हैं, उसमें से एक बात किसी को सिखाएँ।"
+   ]
+  ],
+  "stories": [
+   "ganesha-tusk",
+   "mb-ekalavya"
+  ],
+  "prayers": [
+   "shanti-mantra",
+   "morning-prayer"
+  ],
+  "greeting": [
+   "With gratitude to everyone who taught me.",
+   "उन सबको प्रणाम जिन्होंने मुझे सिखाया।"
+  ],
+  "items": []
+ },
+ {
+  "id": "nag-panchami",
+  "title": [
+   "Nag Panchami",
+   "नाग पंचमी"
+  ],
+  "image": "f-nagpanchami",
+  "deities": [
+   "shiva"
+  ],
+  "dates": [
+   "2027-08-06",
+   "2028-07-26"
+  ],
+  "aliases": [
+   "naag panchami",
+   "nagula chavithi",
+   "नागपंचमी"
+  ],
+  "summary": [
+   "A day to honour serpents and leave them in peace",
+   "नागों का सम्मान करने और उन्हें शांति देने का दिन"
+  ],
+  "body": [
+   [
+    "On the fifth day of the bright half of Shravana people honour the Nagas: Shesha on whom Vishnu rests, Vasuki at the neck of Shiva, and the snakes who protect our fields. Images of serpents are drawn on walls and doors, and offered flowers and milk.",
+    "Many farmers do not plough or dig on this day, so that no creature in the soil is hurt. Living snakes should not be caught or fed. They cannot digest milk, and it is against the law to keep them."
+   ],
+   [
+    "श्रावण शुक्ल पंचमी को नागों का सम्मान किया जाता है, जैसे शेषनाग जिन पर विष्णु विश्राम करते हैं, वासुकि जो शिव के गले में हैं, और वे साँप जो खेतों की रक्षा करते हैं। दीवारों और द्वारों पर नागों के चित्र बनाकर फूल और दूध चढ़ाए जाते हैं।",
+    "अनेक किसान इस दिन हल नहीं चलाते और धरती नहीं खोदते, ताकि मिट्टी के किसी जीव को चोट न लगे। जीवित साँपों को पकड़ना या दूध पिलाना उचित नहीं। वे दूध पचा नहीं सकते और उन्हें पकड़कर रखना कानून के विरुद्ध है।"
+   ]
+  ],
+  "observe": [
+   [
+    "Draw a serpent on the door or worship an image of one.",
+    "द्वार पर नाग का चित्र बनाएँ या नाग प्रतिमा की पूजा करें।"
+   ],
+   [
+    "Offer milk and flowers at a shrine or to the Shivalinga.",
+    "मंदिर में या शिवलिंग पर दूध और फूल चढ़ाएँ।"
+   ],
+   [
+    "Do not pay anyone who shows captive snakes.",
+    "बंदी साँप दिखाने वालों को पैसे न दें।"
+   ]
+  ],
+  "stories": [
+   "vrat-nag-panchami",
+   "krishna-kaliya"
+  ],
+  "prayers": [
+   "shiva-aarti",
+   "om-namah-shivaya"
+  ],
+  "greeting": [
+   "May you live in peace with every living being.",
+   "आप हर जीव के साथ शांति से रहें।"
+  ],
+  "items": [
+   [
+    "Picture or clay figure of a naga",
+    "नाग देवता का चित्र या मिट्टी की मूर्ति"
+   ],
+   [
+    "Turmeric, roli and rice",
+    "हल्दी, रोली और अक्षत"
+   ],
+   [
+    "Flowers and durva grass",
+    "फूल और दूर्वा"
+   ],
+   [
+    "Milk and kheer for the offering",
+    "भोग के लिए दूध और खीर"
+   ],
+   [
+    "Diya and incense",
+    "दीप और धूप"
    ]
   ]
  },
@@ -524,6 +1166,39 @@
     "Call someone you cannot meet today.",
     "जिनसे मिल न सकें, उन्हें फ़ोन करें।"
    ]
+  ],
+  "stories": [
+   "vishnu-vamana",
+   "mb-dice"
+  ],
+  "prayers": [
+   "shanti-mantra"
+  ],
+  "greeting": [
+   "May the thread between us never grow weak.",
+   "हमारे स्नेह का यह धागा सदा मज़बूत रहे।"
+  ],
+  "items": [
+   [
+    "Rakhi",
+    "राखी"
+   ],
+   [
+    "Roli and rice",
+    "रोली और अक्षत"
+   ],
+   [
+    "Lamp",
+    "दीप"
+   ],
+   [
+    "Sweets",
+    "मिठाई"
+   ],
+   [
+    "Coconut",
+    "नारियल"
+   ]
   ]
  },
  {
@@ -532,7 +1207,7 @@
    "Krishna Janmashtami",
    "श्रीकृष्ण जन्माष्टमी"
   ],
-  "image": "f-janmashtami",
+  "image": "s-vasudeva",
   "deities": [
    "krishna"
   ],
@@ -571,6 +1246,134 @@
    [
     "Read the story of Krishna's birth at night.",
     "रात को कृष्ण जन्म की कथा पढ़ें।"
+   ]
+  ],
+  "stories": [
+   "krishna-birth",
+   "krishna-butter",
+   "krishna-kaliya"
+  ],
+  "prayers": [
+   "kunj-bihari-aarti",
+   "hare-krishna"
+  ],
+  "greeting": [
+   "May the flute of Krishna bring joy to your home.",
+   "कान्हा की बंसी आपके घर में आनंद भर दे।"
+  ],
+  "items": [
+   [
+    "Small murti of Bal Gopal",
+    "बाल गोपाल की छोटी मूर्ति"
+   ],
+   [
+    "Cradle and new clothes for him",
+    "पालना और उनके नए वस्त्र"
+   ],
+   [
+    "Peacock feather and flute",
+    "मोरपंख और बाँसुरी"
+   ],
+   [
+    "Butter and mishri",
+    "माखन और मिश्री"
+   ],
+   [
+    "Panchamrit and tulsi",
+    "पंचामृत और तुलसी"
+   ],
+   [
+    "Dhaniya panjiri",
+    "धनिया पंजीरी"
+   ],
+   [
+    "Lamp, incense and flowers",
+    "दीप, धूप और फूल"
+   ]
+  ]
+ },
+ {
+  "id": "hartalika-teej",
+  "title": [
+   "Hartalika Teej",
+   "हरतालिका तीज"
+  ],
+  "image": "f-teej",
+  "deities": [
+   "parvati",
+   "shiva"
+  ],
+  "dates": [
+   "2027-09-03",
+   "2028-08-22"
+  ],
+  "aliases": [
+   "teej",
+   "gowri habba",
+   "hartalika",
+   "तीज",
+   "गौरी हब्बा"
+  ],
+  "summary": [
+   "A fast in memory of Parvati and her loyal friend",
+   "पार्वती और उनकी सच्ची सखी की याद में व्रत"
+  ],
+  "body": [
+   [
+    "On the third day of the bright half of Bhadrapada, a day before Ganesh Chaturthi, women in north India, Maharashtra and Nepal fast as Parvati did for Shiva. Married women pray for their families, and unmarried women for a good partner.",
+    "Friends gather in the evening, make Shiva and Parvati from clay or sand, listen to the story and sing through the night. In Karnataka and parts of the south it is kept as Gowri Habba."
+   ],
+   [
+    "भाद्रपद शुक्ल तृतीया को, गणेश चतुर्थी से एक दिन पहले, उत्तर भारत, महाराष्ट्र और नेपाल की स्त्रियाँ वैसे ही व्रत रखती हैं जैसे पार्वती ने शिव के लिए रखा था। विवाहित स्त्रियाँ परिवार के लिए और अविवाहित कन्याएँ अच्छे जीवनसाथी के लिए प्रार्थना करती हैं।",
+    "संध्या को सखियाँ इकट्ठी होकर मिट्टी या रेत से शिव-पार्वती बनाती हैं, कथा सुनती हैं और रात भर भजन गाती हैं। कर्नाटक और दक्षिण के कुछ भागों में इसे गौरी हब्बा के रूप में मनाया जाता है।"
+   ]
+  ],
+  "observe": [
+   [
+    "Shape Shiva and Parvati from clay and offer flowers and bel leaves.",
+    "मिट्टी से शिव-पार्वती बनाकर फूल और बेलपत्र चढ़ाएँ।"
+   ],
+   [
+    "Listen to the Hartalika story with friends.",
+    "सखियों के साथ हरतालिका की कथा सुनें।"
+   ],
+   [
+    "A fast without water is hard. If you are unwell or expecting, ask your doctor and take fruit and water.",
+    "निर्जला व्रत कठिन है। अस्वस्थ या गर्भवती हों तो डॉक्टर से पूछें और फल-जल लें।"
+   ]
+  ],
+  "stories": [
+   "vrat-hartalika",
+   "shiva-parvati"
+  ],
+  "prayers": [
+   "shiva-aarti",
+   "durga-mantra"
+  ],
+  "greeting": [
+   "May Shiva and Parvati bless your home with love.",
+   "शिव-पार्वती आपके घर को प्रेम का आशीर्वाद दें।"
+  ],
+  "items": [
+   [
+    "Clay or sand for the murti",
+    "मूर्ति के लिए मिट्टी या रेत"
+   ],
+   [
+    "Bel leaves and wild flowers",
+    "बेलपत्र और वन के फूल"
+   ],
+   [
+    "Suhag items for Parvati",
+    "पार्वती के लिए सुहाग सामग्री"
+   ],
+   [
+    "Fruit and coconut",
+    "फल और नारियल"
+   ],
+   [
+    "Lamp, incense and camphor",
+    "दीप, धूप और कपूर"
    ]
   ]
  },
@@ -621,6 +1424,53 @@
     "Immerse at home in a bucket and give the water to plants.",
     "घर पर ही पात्र में विसर्जन करें और जल पौधों को दें।"
    ]
+  ],
+  "stories": [
+   "ganesha-birth",
+   "ganesha-moon",
+   "ganesha-race"
+  ],
+  "prayers": [
+   "ganesh-aarti",
+   "vakratunda"
+  ],
+  "greeting": [
+   "May Ganpati clear every obstacle from your path.",
+   "गणपति आपके मार्ग के सब विघ्न दूर करें।"
+  ],
+  "items": [
+   [
+    "Clay murti of Ganesha",
+    "गणेश की मिट्टी की मूर्ति"
+   ],
+   [
+    "Wooden seat and red cloth",
+    "चौकी और लाल कपड़ा"
+   ],
+   [
+    "21 blades of durva grass",
+    "21 दूर्वा"
+   ],
+   [
+    "Red hibiscus",
+    "लाल गुड़हल"
+   ],
+   [
+    "Modak or laddus",
+    "मोदक या लड्डू"
+   ],
+   [
+    "Kalash, coconut and mango leaves",
+    "कलश, नारियल और आम के पत्ते"
+   ],
+   [
+    "Roli, rice and sindoor",
+    "रोली, अक्षत और सिंदूर"
+   ],
+   [
+    "Lamp, incense and camphor",
+    "दीप, धूप और कपूर"
+   ]
   ]
  },
  {
@@ -670,6 +1520,103 @@
     "Read the story of Vamana and Bali.",
     "वामन और बलि की कथा पढ़ें।"
    ]
+  ],
+  "stories": [
+   "vishnu-vamana"
+  ],
+  "prayers": [
+   "vasudeva-mantra",
+   "om-jai-jagdish"
+  ],
+  "greeting": [
+   "May every day be as happy as the days of Mahabali.",
+   "हर दिन महाबली के दिनों जैसा सुखी हो।"
+  ],
+  "items": []
+ },
+ {
+  "id": "pitru-paksha",
+  "title": [
+   "Pitru Paksha",
+   "पितृ पक्ष"
+  ],
+  "image": "ghats",
+  "deities": [],
+  "dates": [
+   "2027-09-16",
+   "2028-09-04"
+  ],
+  "aliases": [
+   "shraddh",
+   "shradh",
+   "mahalaya",
+   "sarva pitru amavasya",
+   "श्राद्ध",
+   "महालय",
+   "पितृपक्ष"
+  ],
+  "summary": [
+   "A fortnight to remember those who came before us",
+   "उन्हें याद करने का पखवाड़ा जो हमसे पहले थे"
+  ],
+  "body": [
+   [
+    "For the fifteen days of the dark half of Ashwin, families remember their ancestors with water, sesame and food. Shraddha is usually done on the lunar day on which the person died. The last day, Sarva Pitru Amavasya, is for everyone, including those whose day is not known.",
+    "It is said that when Karna reached heaven he was served gold instead of food, for he had given away gold all his life but never offered food to his ancestors. He was allowed to return for a fortnight to do so. It is a quiet time, and most families put off weddings and big purchases."
+   ],
+   [
+    "आश्विन के कृष्ण पक्ष के पंद्रह दिनों में परिवार जल, तिल और भोजन से अपने पूर्वजों को याद करते हैं। श्राद्ध प्रायः उसी तिथि को होता है जिस तिथि को व्यक्ति का निधन हुआ था। अंतिम दिन, सर्वपितृ अमावस्या, सबके लिए है, उनके लिए भी जिनकी तिथि ज्ञात नहीं।",
+    "कहा जाता है कि स्वर्ग में कर्ण को भोजन के बदले सोना परोसा गया, क्योंकि उन्होंने जीवन भर सोना दान किया पर पितरों को अन्न नहीं दिया था। तब उन्हें एक पखवाड़े के लिए लौटकर यह करने का अवसर मिला। यह शांत समय है और अधिकतर परिवार इसमें विवाह या बड़ी खरीदारी नहीं करते।"
+   ]
+  ],
+  "observe": [
+   [
+    "Offer water with sesame while saying the names of your elders.",
+    "अपने बड़ों का नाम लेकर तिल मिला जल अर्पित करें।"
+   ],
+   [
+    "Cook a meal they loved, and give the first share to someone hungry, and to birds and cows.",
+    "उनका प्रिय भोजन बनाएँ और पहला भाग किसी भूखे को, पक्षियों और गाय को दें।"
+   ],
+   [
+    "Tell the children a story about them.",
+    "बच्चों को उनके जीवन की कोई बात सुनाएँ।"
+   ]
+  ],
+  "stories": [
+   "mb-karna",
+   "shiva-ganga"
+  ],
+  "prayers": [
+   "mahamrityunjaya",
+   "shanti-mantra"
+  ],
+  "greeting": null,
+  "items": [
+   [
+    "Black sesame",
+    "काले तिल"
+   ],
+   [
+    "Barley and rice",
+    "जौ और चावल"
+   ],
+   [
+    "Kusha grass",
+    "कुश"
+   ],
+   [
+    "Water in a copper pot",
+    "ताँबे के लोटे में जल"
+   ],
+   [
+    "White flowers",
+    "सफ़ेद फूल"
+   ],
+   [
+    "Kheer and simple food",
+    "खीर और सादा भोजन"
+   ]
   ]
  },
  {
@@ -678,7 +1625,7 @@
    "Sharad Navratri",
    "शारदीय नवरात्रि"
   ],
-  "image": "f-navratri",
+  "image": "durga",
   "deities": [
    "durga",
    "parvati",
@@ -721,6 +1668,48 @@
    [
     "Honour young girls on Ashtami or Navami.",
     "अष्टमी या नवमी को कन्या पूजन करें।"
+   ]
+  ],
+  "stories": [
+   "devi-mahishasura",
+   "devi-kali"
+  ],
+  "prayers": [
+   "durga-aarti",
+   "durga-mantra"
+  ],
+  "greeting": [
+   "May the Goddess fill these nine nights with strength.",
+   "माँ इन नौ रातों को शक्ति से भर दें।"
+  ],
+  "items": [
+   [
+    "Picture or murti of Durga",
+    "दुर्गा का चित्र या मूर्ति"
+   ],
+   [
+    "Kalash, coconut and mango leaves",
+    "कलश, नारियल और आम के पत्ते"
+   ],
+   [
+    "Barley seeds and clean soil",
+    "जौ और साफ़ मिट्टी"
+   ],
+   [
+    "Red chunari and flowers",
+    "लाल चुनरी और फूल"
+   ],
+   [
+    "Sindoor, roli and rice",
+    "सिंदूर, रोली और अक्षत"
+   ],
+   [
+    "Lamp and ghee for nine nights",
+    "नौ रातों के लिए दीप और घी"
+   ],
+   [
+    "Fruit and fasting food",
+    "फल और व्रत का आहार"
    ]
   ]
  },
@@ -771,7 +1760,20 @@
     "Share bhog.",
     "भोग बाँटें।"
    ]
-  ]
+  ],
+  "stories": [
+   "devi-mahishasura",
+   "devi-kali"
+  ],
+  "prayers": [
+   "durga-aarti",
+   "durga-mantra"
+  ],
+  "greeting": [
+   "May Maa Durga come home to you with joy.",
+   "माँ दुर्गा आपके घर आनंद लेकर आएँ।"
+  ],
+  "items": []
  },
  {
   "id": "dussehra",
@@ -820,7 +1822,86 @@
     "Touch the feet of your elders.",
     "बड़ों के चरण छूकर आशीर्वाद लें।"
    ]
-  ]
+  ],
+  "stories": [
+   "ram-return",
+   "devi-mahishasura",
+   "ram-lanka-burns"
+  ],
+  "prayers": [
+   "ram-stuti",
+   "durga-aarti"
+  ],
+  "greeting": [
+   "May what is right win, within you and around you.",
+   "आपके भीतर और बाहर, सदा सत्य की जीत हो।"
+  ],
+  "items": []
+ },
+ {
+  "id": "sharad-purnima",
+  "title": [
+   "Sharad Purnima",
+   "शरद पूर्णिमा"
+  ],
+  "image": "f-sharad",
+  "deities": [
+   "krishna",
+   "lakshmi"
+  ],
+  "dates": [
+   "2027-10-14",
+   "2028-10-02"
+  ],
+  "aliases": [
+   "kojagari",
+   "kojagiri",
+   "raas purnima",
+   "kaumudi",
+   "कोजागरी",
+   "रास पूर्णिमा"
+  ],
+  "summary": [
+   "Kheer in the moonlight of the brightest night",
+   "सबसे उजली रात की चाँदनी में खीर"
+  ],
+  "body": [
+   [
+    "On the full moon of Ashwin the rains are over and the sky is clear. Families cook kheer and leave it under the moonlight, then share it late at night. In Braj it is remembered as the night when Krishna played his flute and danced the Maha Raas.",
+    "In Bengal, Odisha and Maharashtra Lakshmi is worshipped tonight as Kojagari. She is said to walk the earth asking \"Ko jagarti?\", \"Who is awake?\", and to bless those who are."
+   ],
+   [
+    "आश्विन की पूर्णिमा तक वर्षा बीत जाती है और आकाश निर्मल होता है। परिवार खीर बनाकर चाँदनी में रखते हैं और देर रात मिलकर खाते हैं। ब्रज में इसे उस रात के रूप में याद किया जाता है जब कृष्ण ने वंशी बजाई और महारास रचाया।",
+    "बंगाल, ओडिशा और महाराष्ट्र में इस रात लक्ष्मी की कोजागरी पूजा होती है। मान्यता है कि वे पृथ्वी पर घूमकर पूछती हैं, \"को जागर्ति?\" यानी \"कौन जाग रहा है?\" और जागने वालों को आशीर्वाद देती हैं।"
+   ]
+  ],
+  "observe": [
+   [
+    "Set kheer under the moonlight with a thin cloth over it.",
+    "खीर को पतले कपड़े से ढककर चाँदनी में रखें।"
+   ],
+   [
+    "Light a lamp for Lakshmi and stay awake a little longer.",
+    "लक्ष्मी के लिए दीप जलाएँ और थोड़ी देर और जागें।"
+   ],
+   [
+    "Sit outside with your family and look at the moon.",
+    "परिवार के साथ बाहर बैठकर चाँद देखें।"
+   ]
+  ],
+  "stories": [
+   "radha-dust",
+   "devi-lakshmi"
+  ],
+  "prayers": [
+   "kunj-bihari-aarti",
+   "lakshmi-aarti"
+  ],
+  "greeting": [
+   "May your nights be as calm as the Sharad moon.",
+   "आपकी रातें शरद के चाँद जैसी शीतल हों।"
+  ],
+  "items": []
  },
  {
   "id": "karwa-chauth",
@@ -828,7 +1909,7 @@
    "Karwa Chauth",
    "करवा चौथ"
   ],
-  "image": "s-savitri",
+  "image": "f-karwa",
   "deities": [
    "parvati",
    "shiva"
@@ -865,6 +1946,49 @@
    [
     "If you are unwell or expecting, ask your doctor before fasting.",
     "अस्वस्थ या गर्भवती हों तो व्रत से पहले डॉक्टर से पूछें।"
+   ]
+  ],
+  "stories": [
+   "vrat-karwa-chauth",
+   "devi-savitri",
+   "shiva-parvati"
+  ],
+  "prayers": [
+   "ganesh-aarti",
+   "shiva-aarti"
+  ],
+  "greeting": [
+   "May your bond grow deeper with every moon.",
+   "हर चाँद के साथ आपका साथ और गहरा हो।"
+  ],
+  "items": [
+   [
+    "Karwa with lid",
+    "ढक्कन वाला करवा"
+   ],
+   [
+    "Sieve",
+    "छलनी"
+   ],
+   [
+    "Water for arghya",
+    "अर्घ्य के लिए जल"
+   ],
+   [
+    "Roli, rice and sindoor",
+    "रोली, अक्षत और सिंदूर"
+   ],
+   [
+    "Lamp",
+    "दीप"
+   ],
+   [
+    "Mehndi and bangles",
+    "मेहंदी और चूड़ियाँ"
+   ],
+   [
+    "Sweets and fruit",
+    "मिठाई और फल"
    ]
   ]
  },
@@ -912,6 +2036,39 @@
    [
     "Pray for good health.",
     "अच्छे स्वास्थ्य की प्रार्थना करें।"
+   ]
+  ],
+  "stories": [
+   "devi-lakshmi"
+  ],
+  "prayers": [
+   "lakshmi-aarti",
+   "lakshmi-mantra"
+  ],
+  "greeting": [
+   "May you be rich in health first, and in all else after.",
+   "पहला सुख आपको अच्छे स्वास्थ्य का मिले, फिर सब कुछ।"
+  ],
+  "items": [
+   [
+    "Lamp for the main door",
+    "मुख्य द्वार के लिए दीप"
+   ],
+   [
+    "A new vessel",
+    "नया बर्तन"
+   ],
+   [
+    "Coriander seeds",
+    "साबुत धनिया"
+   ],
+   [
+    "Flowers and roli",
+    "फूल और रोली"
+   ],
+   [
+    "Sweets",
+    "मिठाई"
    ]
   ]
  },
@@ -963,6 +2120,57 @@
     "Light a lamp for someone who has none.",
     "एक दीप उनके लिए जलाएँ जिनके पास दीप नहीं।"
    ]
+  ],
+  "stories": [
+   "ram-return",
+   "devi-lakshmi",
+   "ganesha-birth"
+  ],
+  "prayers": [
+   "lakshmi-aarti",
+   "ganesh-aarti"
+  ],
+  "greeting": [
+   "May light fill your home and your heart.",
+   "आपका घर और मन दोनों प्रकाश से भर जाएँ।"
+  ],
+  "items": [
+   [
+    "Lakshmi and Ganesha murti",
+    "लक्ष्मी-गणेश की मूर्ति"
+   ],
+   [
+    "Red cloth and wooden seat",
+    "लाल कपड़ा और चौकी"
+   ],
+   [
+    "Diyas, wicks, oil and ghee",
+    "दीये, बाती, तेल और घी"
+   ],
+   [
+    "Kheel and batashe",
+    "खील और बताशे"
+   ],
+   [
+    "Lotus or marigold flowers",
+    "कमल या गेंदे के फूल"
+   ],
+   [
+    "Roli, rice and kalava",
+    "रोली, अक्षत और कलावा"
+   ],
+   [
+    "Coins and account book",
+    "सिक्के और बही"
+   ],
+   [
+    "Rangoli colours",
+    "रंगोली के रंग"
+   ],
+   [
+    "Sweets and fruit",
+    "मिठाई और फल"
+   ]
   ]
  },
  {
@@ -1010,6 +2218,43 @@
    [
     "Cook together and share the meal.",
     "साथ मिलकर भोजन बनाएँ और बाँटें।"
+   ]
+  ],
+  "stories": [
+   "krishna-govardhan"
+  ],
+  "prayers": [
+   "kunj-bihari-aarti",
+   "hare-krishna"
+  ],
+  "greeting": [
+   "May Krishna shelter you as he sheltered Braj.",
+   "जैसे कान्हा ने ब्रज को बचाया, वैसे आपकी रक्षा करें।"
+  ],
+  "items": [
+   [
+    "Cow dung or clay to shape the hill",
+    "पर्वत बनाने के लिए गोबर या मिट्टी"
+   ],
+   [
+    "Flowers and a diya",
+    "फूल और दीप"
+   ],
+   [
+    "Roli and rice",
+    "रोली और अक्षत"
+   ],
+   [
+    "Milk, curd and honey",
+    "दूध, दही और शहद"
+   ],
+   [
+    "Kheel and batashe",
+    "खील और बताशे"
+   ],
+   [
+    "Annakut of many vegetables and grains",
+    "कई सब्ज़ियों और अन्न का अन्नकूट"
    ]
   ]
  },
@@ -1060,6 +2305,42 @@
     "Remember brothers and sisters who live far away.",
     "दूर रहने वाले भाई-बहनों को याद करें।"
    ]
+  ],
+  "stories": [
+   "devi-savitri"
+  ],
+  "prayers": [
+   "shanti-mantra"
+  ],
+  "greeting": [
+   "Distance cannot come between brothers and sisters.",
+   "भाई-बहन के बीच दूरी कभी नहीं आ सकती।"
+  ],
+  "items": [
+   [
+    "Roli and rice",
+    "रोली और अक्षत"
+   ],
+   [
+    "Coconut",
+    "नारियल"
+   ],
+   [
+    "Betel leaf and nut",
+    "पान और सुपारी"
+   ],
+   [
+    "Kalava",
+    "कलावा"
+   ],
+   [
+    "Sweets",
+    "मिठाई"
+   ],
+   [
+    "Lamp",
+    "दीप"
+   ]
   ]
  },
  {
@@ -1107,6 +2388,48 @@
    [
     "Keep the ghat clean, before and after.",
     "घाट को पहले भी और बाद में भी स्वच्छ रखें।"
+   ]
+  ],
+  "stories": [
+   "mb-karna",
+   "hanuman-sun"
+  ],
+  "prayers": [
+   "surya-mantra",
+   "gayatri-mantra"
+  ],
+  "greeting": [
+   "May Surya and Chhathi Maiya keep your family well.",
+   "सूर्यदेव और छठी मैया आपके परिवार को सुखी रखें।"
+  ],
+  "items": [
+   [
+    "Bamboo soop and daura",
+    "बाँस का सूप और दउरा"
+   ],
+   [
+    "Thekua",
+    "ठेकुआ"
+   ],
+   [
+    "Sugarcane with leaves",
+    "पत्तों वाला गन्ना"
+   ],
+   [
+    "Coconut, banana and seasonal fruit",
+    "नारियल, केला और मौसमी फल"
+   ],
+   [
+    "Turmeric and ginger plants",
+    "हल्दी और अदरक के पौधे"
+   ],
+   [
+    "Milk and water for arghya",
+    "अर्घ्य के लिए दूध और जल"
+   ],
+   [
+    "Lamp and sindoor",
+    "दीप और सिंदूर"
    ]
   ]
  },
@@ -1156,6 +2479,44 @@
     "Plant a new Tulsi and give one away.",
     "एक नई तुलसी लगाएँ और एक किसी को दें।"
    ]
+  ],
+  "stories": [
+   "vrat-ekadashi",
+   "devi-lakshmi"
+  ],
+  "prayers": [
+   "om-jai-jagdish",
+   "vasudeva-mantra"
+  ],
+  "greeting": [
+   "May Tulsi bring calm and good health to your home.",
+   "तुलसी मैया आपके घर में शांति और स्वास्थ्य लाएँ।"
+  ],
+  "items": [
+   [
+    "Tulsi plant",
+    "तुलसी का पौधा"
+   ],
+   [
+    "Shaligram or picture of Vishnu",
+    "शालिग्राम या विष्णु का चित्र"
+   ],
+   [
+    "Sugarcane for the canopy",
+    "मंडप के लिए गन्ना"
+   ],
+   [
+    "Red chunari and bangles",
+    "लाल चुनरी और चूड़ियाँ"
+   ],
+   [
+    "Amla, ber and seasonal fruit",
+    "आँवला, बेर और मौसमी फल"
+   ],
+   [
+    "Lamp and rangoli",
+    "दीप और रंगोली"
+   ]
   ]
  },
  {
@@ -1164,7 +2525,7 @@
    "Gita Jayanti",
    "गीता जयंती"
   ],
-  "image": "s-kurukshetra",
+  "image": "s-gita",
   "deities": [
    "krishna"
   ],
@@ -1203,6 +2564,19 @@
     "Share a copy of the Gita.",
     "गीता की एक प्रति किसी को भेंट करें।"
    ]
-  ]
+  ],
+  "stories": [
+   "mb-gita",
+   "vrat-ekadashi"
+  ],
+  "prayers": [
+   "vasudeva-mantra",
+   "hare-krishna"
+  ],
+  "greeting": [
+   "May the Gita light your way, one verse at a time.",
+   "गीता एक-एक श्लोक से आपका मार्ग प्रकाशित करे।"
+  ],
+  "items": []
  }
 ]

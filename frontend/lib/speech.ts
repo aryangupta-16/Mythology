@@ -7,19 +7,20 @@ export type Line = { text: string; lang: 'en' | 'hi' };
  * Reads a list of lines aloud with the phone's own voice, one at a time, so the
  * screen can follow along. Leaving the screen always stops the reading.
  */
-export function useReader(lines: Line[], { rate = 0.9, onEnd }: { rate?: number; onEnd?: () => void } = {}) {
+export function useReader(lines: Line[], { rate = 0.9, repeat = false, onEnd }: { rate?: number; repeat?: boolean; onEnd?: () => void } = {}) {
   const [index, setIndex] = useState(-1);
   // Each start gets a number. Callbacks from an older run are ignored.
   const run = useRef(0);
   const at = useRef(0);
-  const latest = useRef({ lines, rate, onEnd });
-  latest.current = { lines, rate, onEnd };
+  const latest = useRef({ lines, rate, repeat, onEnd });
+  latest.current = { lines, rate, repeat, onEnd };
 
   const speak = useCallback((i: number, id: number) => {
     if (id !== run.current) return;
     const line = latest.current.lines[i];
     if (!line) {
       at.current = 0;
+      if (latest.current.repeat && i > 0) return speak(0, id);
       setIndex(-1);
       latest.current.onEnd?.();
       return;

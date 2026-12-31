@@ -4,12 +4,14 @@ import { useIsFocused, useRouter, type Href } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { createContext, memo, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View, type NativeScrollEvent, type NativeSyntheticEvent, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from 'react-native';
+import Animated, { cancelAnimation, Easing, useAnimatedProps, useAnimatedRef, useAnimatedStyle, useReducedMotion, useScrollOffset, useSharedValue, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Circle, Defs, LinearGradient as SvgGradient, RadialGradient, Rect, Stop } from 'react-native-svg';
 import { images, type ImageKey } from '@/lib/images';
 import { useSaved, useText, type SavedKind } from '@/lib/store';
 import { gradients, MAX_CONTENT, MAX_READING, radius, space, useLayout, useTheme } from '@/lib/theme';
 import { Icon, type IconName } from './Icon';
+import { Rise } from './motion';
 
 /* ---------- Text ---------- */
 
@@ -178,6 +180,7 @@ export function HeroScreen({
   reading,
   tab,
   onScrollFraction,
+  overlay,
 }: {
   image: ImageKey;
   title: string;
@@ -190,6 +193,8 @@ export function HeroScreen({
   /** Used as a tab's first screen, so there is no back button. */
   tab?: boolean;
   onScrollFraction?: (f: number) => void;
+  /** Drawn over the picture, such as falling petals. Receives its height. */
+  overlay?: (height: number) => ReactNode;
 }) {
   const insets = useSafeAreaInsets();
   const { gutter, height, wide, tablet, content } = useLayout();
@@ -198,14 +203,30 @@ export function HeroScreen({
   const boxed = wide || content > max;
   const [onPicture, setOnPicture] = useState(true);
   const onFraction = fractionHandler(onScrollFraction);
+
+  // The picture drifts closer when the page opens, moves slower than the page, and stretches when pulled.
+  const scroller = useAnimatedRef<Animated.ScrollView>();
+  const offset = useScrollOffset(scroller);
+  const still = useReducedMotion();
+  const drift = useSharedValue(1);
+  useEffect(() => {
+    if (still) return;
+    drift.value = withTiming(1.08, { duration: 14_000, easing: Easing.out(Easing.quad) });
+    return () => cancelAnimation(drift);
+  }, [drift, still]);
+  const moving = useAnimatedStyle(() => {
+    const y = still ? 0 : offset.value;
+    return { transform: [{ translateY: y > 0 ? y * 0.35 : y / 2 }, { scale: drift.value * (y < 0 ? 1 - y / tall : 1) }] };
+  });
   return (
     <View style={{ flex: 1 }}>
       <Ground />
       {!boxed && onPicture ? <LightStatusBar /> : null}
-      <ScrollView
+      <Animated.ScrollView
+        ref={scroller}
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{ paddingBottom: insets.bottom + 48 }}
-        scrollEventThrottle={100}
+        scrollEventThrottle={16}
         onScroll={(e) => {
           setOnPicture(e.nativeEvent.contentOffset.y < tall - insets.top);
           onFraction?.(e);
@@ -217,13 +238,16 @@ export function HeroScreen({
             boxed && { width: Math.min(content, max) - gutter * 2, borderRadius: radius.l, marginTop: tab ? 28 : 76 },
           ]}
         >
-          <Photo name={image} style={StyleSheet.absoluteFill} priority />
+          <Animated.View style={[StyleSheet.absoluteFill, moving]}>
+            <Photo name={image} style={StyleSheet.absoluteFill} priority />
+          </Animated.View>
           <LinearGradient
             colors={['rgba(30,10,38,0.42)', 'rgba(30,10,38,0)', 'rgba(30,10,38,0.52)', 'rgba(30,10,38,0.92)']}
             locations={[0, 0.26, 0.56, 1]}
             style={StyleSheet.absoluteFill}
           />
-          <View style={{ padding: boxed ? 32 : gutter, paddingBottom: 26, gap: 6 }}>
+          {overlay?.(tall)}
+          <Rise style={{ padding: boxed ? 32 : gutter, paddingBottom: 26, gap: 6 }}>
             {above ? (
               <T v="strong" color="#FFD2A6">
                 {above}
@@ -238,10 +262,10 @@ export function HeroScreen({
               </T>
             ) : null}
             {buttons ? <View style={[styles.row, { marginTop: 14, flexWrap: 'wrap' }]}>{buttons}</View> : null}
-          </View>
+          </Rise>
         </View>
         <View style={{ width: '100%', maxWidth: max, alignSelf: 'center', paddingHorizontal: gutter, paddingTop: 24, gap: space.xxl }}>{children}</View>
-      </ScrollView>
+      </Animated.ScrollView>
       {tab ? null : <TopBar actions={actions} onImage={!boxed} />}
     </View>
   );
@@ -251,15 +275,17 @@ export function HeroScreen({
 
 // Where the subject sits in pictures that are taller than the space they are shown in.
 const FOCUS: Partial<Record<ImageKey, ImageContentPosition>> = {
-  ram: { top: '12%', left: '50%' },
   'd-shiva': { top: '10%', left: '50%' },
   shiva: { top: '30%', left: '50%' },
-  yashoda: { top: '35%', left: '30%' },
-  'ganesha-writing': { bottom: '10%', left: '30%' },
+  'lanka-burning': { top: 0, left: 0 },
+  's-ayyappa': { top: '50%', left: '92%' },
+  's-ganga2': { top: 0, left: '50%' },
+  omkareshwar: { top: '50%', left: '92%' },
+  aarti: { top: '50%', left: '100%' },
 };
 
 export function Photo({ name, style, priority }: { name: ImageKey; style?: StyleProp<ViewStyle>; priority?: boolean }) {
-  const portrait = /^(d-|s-|f-|hanuman|lanka|krishna|durga|lakshmi|saraswati|flute)/.test(name);
+  const portrait = /^(d-|s-|f-|ram$|yashoda|hanuman|lanka|krishna|durga|lakshmi|saraswati|flute)/.test(name);
   return (
     <View style={[{ overflow: 'hidden', backgroundColor: '#5A3B66' }, style]} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
       <Image
@@ -573,9 +599,16 @@ export function Bar({ value, style }: { value: number; style?: StyleProp<ViewSty
   );
 }
 
+const AnimatedCircle = Animated.createAnimatedComponent(Circle);
+
 export function Ring({ value, size, stroke, track, children }: { value: number; size: number; stroke: number; track: string; children?: ReactNode }) {
   const r = (size - stroke) / 2;
   const length = 2 * Math.PI * r;
+  const filled = useSharedValue(value);
+  useEffect(() => {
+    filled.value = withTiming(Math.min(1, value), { duration: 380, easing: Easing.out(Easing.quad) });
+  }, [filled, value]);
+  const arc = useAnimatedProps(() => ({ strokeDashoffset: length * (1 - filled.value) }));
   return (
     <View style={{ width: size, height: size, alignItems: 'center', justifyContent: 'center' }}>
       <Svg width={size} height={size} style={[StyleSheet.absoluteFill, { transform: [{ rotate: '-90deg' }] }]}>
@@ -587,7 +620,8 @@ export function Ring({ value, size, stroke, track, children }: { value: number; 
         </Defs>
         <Circle cx={size / 2} cy={size / 2} r={r} stroke={track} strokeWidth={stroke} fill="none" />
         {value > 0 ? (
-          <Circle
+          <AnimatedCircle
+            animatedProps={arc}
             cx={size / 2}
             cy={size / 2}
             r={r}
@@ -595,7 +629,6 @@ export function Ring({ value, size, stroke, track, children }: { value: number; 
             strokeWidth={stroke}
             strokeLinecap="round"
             strokeDasharray={`${length} ${length}`}
-            strokeDashoffset={length * (1 - Math.min(1, value))}
             fill="none"
           />
         ) : null}
@@ -613,6 +646,18 @@ export function Empty({ title, note, action }: { title: string; note: string; ac
       <T color={c.soft}>{note}</T>
       {action ? <View style={{ marginTop: 10 }}>{action}</View> : null}
     </Card>
+  );
+}
+
+/** A row of choices of which several can be on, or none. */
+export function Toggle({ label, on, onPress }: { label: string; on: boolean; onPress: () => void }) {
+  const c = useTheme();
+  return (
+    <Tap role="switch" checked={on} label={label} onPress={onPress} style={[styles.chip, { borderColor: on ? c.pill : c.line, backgroundColor: on ? c.pill : c.card }]}>
+      <T v="strong" color={on ? c.onPill : c.ink}>
+        {label}
+      </T>
+    </Tap>
   );
 }
 
@@ -636,5 +681,6 @@ const styles = StyleSheet.create({
   button: { minHeight: 48, paddingHorizontal: 22, paddingVertical: 11, borderRadius: radius.pill, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
   round: { width: 46, height: 46, borderRadius: 23, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
   tab: { minHeight: 44, paddingHorizontal: 16, borderRadius: radius.pill, borderWidth: 1, justifyContent: 'center' },
+  chip: { minHeight: 44, paddingHorizontal: 18, justifyContent: 'center', borderRadius: radius.pill, borderWidth: 1 },
   listRow: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 12, minHeight: 64 },
 });

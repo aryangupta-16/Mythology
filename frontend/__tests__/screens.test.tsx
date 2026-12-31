@@ -37,6 +37,11 @@ test.each([
   ['/gita', /Gita/],
   ['/gita/2', /Chapter 2/i],
   ['/japa', /108/],
+  ['/sing/ganesh-aarti', /जय गणेश/],
+  ['/greet/diwali', /Warm wishes on Diwali/],
+  ['/greet/pitru-paksha', /not/i],
+  ['/feel/courage', /Afraid/],
+  ['/story/vrat-karwa-chauth', /Veeravati/],
   ['/calendar', /January|December/],
   ['/settings', /Language/],
   ['/credits', /Photo/i],
@@ -53,4 +58,28 @@ test('searching with another spelling opens the right page', async () => {
   await fireEvent.changeText(await screen.findByLabelText(/Search/), 'laxmi');
   await fireEvent.press((await screen.findAllByText('Lakshmi'))[0]!);
   await see(getDeity('lakshmi')!.body[0][0]!);
+});
+
+test('changing the mantra keeps the first count, and a goal can be set', async () => {
+  await open('/japa');
+  await fireEvent.press(await screen.findByLabelText(/Count one/));
+  await fireEvent.press(screen.getByLabelText(/Count one/));
+  await fireEvent.press(screen.getByLabelText('Change mantra'));
+  await fireEvent.press(screen.getByLabelText('हरे कृष्ण महामंत्र'));
+  await screen.findByLabelText(/0 so far today/);
+  await fireEvent.press(screen.getByLabelText('Change mantra'));
+  await fireEvent.press(screen.getByLabelText('ॐ नमः शिवाय'));
+  await screen.findByLabelText(/2 so far today/);
+  await fireEvent.press(screen.getByLabelText('Set a goal'));
+  await fireEvent.press(screen.getByLabelText('Malas each day: 11'));
+  await fireEvent.press(screen.getByLabelText('For how many days: 40'));
+  await fireEvent.press(screen.getByLabelText('Begin'));
+  await see('11 malas a day, 0 of 40 days done');
+});
+
+test('reminders are offered after the first practice, and only once', async () => {
+  await open('/');
+  await fireEvent.press(await screen.findByLabelText('Light a diya, mark as done'));
+  await fireEvent.press(await screen.findByLabelText('Not now'));
+  await waitFor(() => expect(screen.queryByText('A good beginning')).toBeNull());
 });

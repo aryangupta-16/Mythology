@@ -1,14 +1,17 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { useRouter } from 'expo-router';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { AppState, StyleSheet, View } from 'react-native';
 import { Icon } from '@/components/Icon';
-import { Button, Card, Grid, HeroScreen, Poster, Ring, Row, RoundButton, Section, Shelf, T, Tap } from '@/components/ui';
+import { Flame, Petals, Rise } from '@/components/motion';
+import { ReminderOffer } from '@/components/ReminderOffer';
+import { Button, Card, Grid, Photo, HeroScreen, Poster, Ring, Row, RoundButton, Section, Shelf, T, Tap } from '@/components/ui';
 import { VerseCard } from '@/components/VerseCard';
-import { deityOfDay, getPrayer, getStory, minutes, prayerOfDay, series, storyOfDay, temples, upcoming, verseOfDay } from '@/lib/content';
+import { deities, deityOfDay, festivalOfDay, getPrayer, getSeries, getStory, minutes, prayerOfDay, series, storyOfDay, temples, upcoming, verseOfDay } from '@/lib/content';
 import { dayKey, formatDay, weekday } from '@/lib/dates';
-import { getPanchang } from '@/lib/panchang';
-import { useApp, useMarkDone, useText, type Task } from '@/lib/store';
+import { MOODS } from '@/lib/moods';
+import { getPanchang, sacredDays } from '@/lib/panchang';
+import { countToday, useApp, useMarkDone, useText, type Task } from '@/lib/store';
 import { gradients, radius, useLayout, useTheme } from '@/lib/theme';
 
 /** Today's date, refreshed when the app comes back to the front after midnight. */
@@ -33,8 +36,13 @@ export default function Today() {
   const { tablet } = useLayout();
   const router = useRouter();
   const c = useTheme();
-  const deity = deityOfDay(now);
+  const festival = festivalOfDay(now);
   const story = storyOfDay(now);
+  const part = getSeries(story.series)!;
+  const tithi = p(getPanchang(now).full);
+  const sacred = useMemo(() => sacredDays(now, 1)[0], [now]);
+  // "Kartik Amavasya" is already the tithi line, so it only needs its colour.
+  const same = !!sacred && p(sacred.title) === tithi;
   const verse = verseOfDay(now);
   const day = formatDay(now, lang);
   const reading = state.recent.flatMap((id) => {
@@ -46,28 +54,45 @@ export default function Today() {
   return (
     <HeroScreen
       tab
-      image={story.image}
-      above={t(`${weekday(now, 'en')} is ${deity.title[0]}'s day`, `${weekday(now, 'hi')}, ${deity.title[1]} का दिन`)}
-      title={p(story.title)}
-      note={p(story.summary)}
-      buttons={
+      image={(festival ?? story).image}
+      above={
+        festival
+          ? t('Today', 'आज का पर्व')
+          : t(`${part.title[0]}, part ${part.stories.indexOf(story.id) + 1} of ${part.stories.length}`, `${part.title[1]}, भाग ${part.stories.indexOf(story.id) + 1} / ${part.stories.length}`)
+      }
+      title={p((festival ?? story).title)}
+      note={p((festival ?? story).summary)}
+      overlay={festival?.greeting ? (height) => <Petals height={height} /> : undefined}
+      buttons={festival ? (
+        <>
+          <Button label={t('See the day', 'पर्व देखें')} href={`/festival/${festival.id}`} />
+          {festival.greeting ? <Button kind="light" icon="share" label={t('Send a greeting', 'शुभकामना भेजें')} href={`/greet/${festival.id}`} /> : null}
+        </>
+      ) : (
         <>
           <Button label={t('Read the story', 'कथा पढ़ें')} href={`/story/${story.id}`} />
           <T v="strong" color="rgba(255,255,255,0.9)">
             {t(`${minutes(story)} min`, `${minutes(story)} मिनट`)}
           </T>
         </>
-      }
+      )}
     >
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-        <Tap href="/calendar" label={`${day}. ${p(getPanchang(now).full)}. ${t('Open calendar', 'पंचांग खोलें')}`} style={{ flex: 1, gap: 2 }}>
+        <Tap href="/calendar" label={`${day}. ${tithi}. ${t('Open calendar', 'पंचांग खोलें')}`} style={{ flex: 1, gap: 2 }}>
           <T v="heading">{day}</T>
-          <T v="small" size={15} color={c.soft}>
-            {p(getPanchang(now).full)}
+          <T v={same ? 'strong' : 'small'} size={15} color={same ? c.accent : c.soft}>
+            {tithi}
           </T>
+          {sacred && !same ? (
+            <T v="strong" color={c.accent}>
+              {t(`Today is ${sacred.title[0]}`, `आज ${sacred.title[1]} है`)}
+            </T>
+          ) : null}
         </Tap>
         <RoundButton icon="search" label={t('Search', 'खोज')} onPress={() => router.push('/search')} />
       </View>
+
+      <ReminderOffer now={now} />
 
       {reading.length ? (
         <Section title={t('Continue', 'जारी रखें')}>
@@ -88,6 +113,18 @@ export default function Today() {
         </View>
       </View>
 
+      <Section title={t('How are you feeling?', 'आज मन कैसा है?')}>
+        <Shelf>
+          {MOODS.map((m) => (
+            <Tap key={m.id} href={`/feel/${m.id}`} label={p(m.title)} style={{ minHeight: 48, paddingHorizontal: 20, justifyContent: 'center', borderRadius: radius.pill, borderWidth: 1, borderColor: c.line, backgroundColor: c.card }}>
+              <T v="label">{p(m.title)}</T>
+            </Tap>
+          ))}
+        </Shelf>
+      </Section>
+
+      <Darshan now={now} />
+
       <Tiles now={now} />
 
       <Section title={t('Stories in parts', 'कड़ियों में कथाएँ')} href="/explore" more={t('See all', 'सभी देखें')}>
@@ -98,6 +135,36 @@ export default function Today() {
         </Shelf>
       </Section>
     </HeroScreen>
+  );
+}
+
+/** The deities, with today's first. */
+function Darshan({ now }: { now: Date }) {
+  const { t, p } = useText();
+  const c = useTheme();
+  const today = deityOfDay(now);
+  return (
+    <Section title={t('Deities', 'देव दर्शन')} href="/explore?tab=deities" more={t('See all', 'सभी देखें')}>
+      <Shelf>
+        {[today, ...deities.filter((d) => d.id !== today.id)].map((d) => (
+          <Tap key={d.id} href={`/deity/${d.id}`} label={d === today ? t(`${d.title[0]}, worshipped today`, `${d.title[1]}, आज का दिन`) : p(d.title)} style={{ alignItems: 'center', gap: 6, width: 96 }}>
+            <LinearGradient colors={d === today ? ['#FFB46B', ...gradients.brand] : [c.line, c.line]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ padding: 3, borderRadius: 48 }}>
+              <View style={{ padding: 2, borderRadius: 46, backgroundColor: c.solid }}>
+                <Photo name={d.image} style={{ width: 82, height: 82, borderRadius: 41 }} />
+              </View>
+            </LinearGradient>
+            <T v="strong" center numberOfLines={1}>
+              {p(d.title)}
+            </T>
+            {d === today ? (
+              <T v="small" size={13} color={c.accent} center>
+                {t(`${weekday(now, 'en')}`, weekday(now, 'hi'))}
+              </T>
+            ) : null}
+          </Tap>
+        ))}
+      </Shelf>
+    </Section>
   );
 }
 
@@ -117,8 +184,15 @@ function Practice({ now }: { now: Date }) {
     { key: 'story', title: t('Read a story', 'एक कथा पढ़ें'), note: p(story.title), href: `/story/${story.id}` },
   ];
   const n = tasks.filter((x) => done[x.key]).length;
+  // Petals fall when the last practice is ticked, not each time the page is opened on a finished day.
+  const before = useRef(n);
+  const [finished, setFinished] = useState(false);
+  useEffect(() => {
+    if (n !== before.current) setFinished(n === tasks.length);
+    before.current = n;
+  }, [n, tasks.length]);
   return (
-    <Card style={{ paddingVertical: 14 }}>
+    <Card style={{ paddingVertical: 14, overflow: 'hidden' }}>
       <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
         <View>
           <T v="heading" accessibilityRole="header">
@@ -145,7 +219,11 @@ function Practice({ now }: { now: Date }) {
               style={{ width: 48, height: 48, alignItems: 'center', justifyContent: 'center', marginRight: -8 }}
             >
               <View style={[styles.check, { borderColor: c.soft }, done[x.key] && { borderWidth: 0 }]}>
-                {done[x.key] ? (
+                {done[x.key] && x.key === 'diya' ? (
+                  <Rise style={styles.checkFill}>
+                    <Flame size={19} />
+                  </Rise>
+                ) : done[x.key] ? (
                   <LinearGradient colors={gradients.dawn} style={styles.checkFill}>
                     <Icon name="check" size={17} color="#2E1640" />
                   </LinearGradient>
@@ -155,6 +233,7 @@ function Practice({ now }: { now: Date }) {
           }
         />
       ))}
+      {finished ? <Petals height={330} /> : null}
     </Card>
   );
 }
@@ -166,7 +245,7 @@ function Tiles({ now }: { now: Date }) {
   const next = upcoming(now)[0];
   const prayer = prayerOfDay(now);
   const mantra = getPrayer(state.japa.mantra)!;
-  const count = state.japa.day === dayKey(now) ? state.japa.count : 0;
+  const count = countToday(state, state.japa.mantra, now);
   return (
     <Grid min={156}>
       {[

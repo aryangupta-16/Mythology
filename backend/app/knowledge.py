@@ -56,6 +56,9 @@ def load(folder: Path) -> list[Doc]:
         """English then Hindi. A side may be one string or a list of paragraphs."""
         return "\n".join(" ".join(side) if isinstance(side, list) else side for side in pair)
 
+    def more(x: dict) -> str:
+        return "\n".join(both(p) for p in [*x["more"].values(), *x["facts"]])
+
     docs: list[Doc] = []
 
     def add(kind: str, id: str, title: list[str], *parts: str, extra: str = "") -> None:
@@ -65,17 +68,18 @@ def load(folder: Path) -> list[Doc]:
     series = {s["id"]: s for s in read("series")}
     for x in read("stories"):
         s = series[x["series"]]
-        add("story", x["id"], x["title"], f"A story from {s['title'][0]}. Source: {s['source'][0]}.", both(x["body"]), both(x["lesson"]))
+        add("story", x["id"], x["title"], f"A story from {s['title'][0]}. Source: {x.get('source', s['source'])[0]}.", both(x["body"]), both(x["lesson"]))
     for x in read("deities"):
         symbols = "\n".join(f"{s['name'][0]}: {s['meaning'][0]}" for s in x["symbols"])
-        add("deity", x["id"], x["title"], both(x["summary"]), both(x["body"]), symbols, extra=" ".join(x["aliases"]))
+        add("deity", x["id"], x["title"], both(x["summary"]), both(x["body"]), symbols, more(x), extra=" ".join(x["aliases"]))
     for x in read("festivals"):
         steps = "\n".join(both(s) for s in x["observe"])
+        items = "Keep ready for the puja: " + ", ".join(i[0] for i in x["items"]) if x["items"] else ""
         dates = f"Dates in India: {', '.join(x['dates'])}. The day can differ by region."
-        add("festival", x["id"], x["title"], both(x["summary"]), dates, both(x["body"]), steps, extra=" ".join(x["aliases"]))
+        add("festival", x["id"], x["title"], both(x["summary"]), dates, both(x["body"]), steps, items, extra=" ".join(x["aliases"]))
     for x in read("temples"):
         facts = f"Place: {both(x['place'])}\nBest time: {x['season'][0]}\nGetting there: {x['reach'][0]}"
-        add("temple", x["id"], x["title"], both(x["summary"]), facts, both(x["body"]), extra=" ".join(x["groups"]))
+        add("temple", x["id"], x["title"], both(x["summary"]), facts, both(x["body"]), more(x), extra=" ".join(x["groups"]))
     for x in read("guides"):
         add("guide", x["id"], x["title"], both(x["summary"]), both(x["body"]), "\n".join(both(s) for s in x["steps"]))
     for x in read("prayers"):

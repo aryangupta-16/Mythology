@@ -5,7 +5,7 @@
   "dependencies": {
     "@expo-google-fonts/anek-devanagari": "^0.4.1",
     "@expo-google-fonts/outfit": "^0.4.3",
-    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-native-async-storage/async-storage": "2.2.0",
     "astronomy-engine": "^2.1.19",
     "expo": "~57.0.34",
     "expo-constants": "~57.0.25",
@@ -59,7 +59,8 @@
     "moduleNameMapper": {
       "^@content/(.*)$": "<rootDir>/../content/$1",
       "^@/(.*)$": "<rootDir>/$1"
-    }
+    },
+    "resolver": "react-native-worklets/jest/resolver"
   },
   "private": true
 }

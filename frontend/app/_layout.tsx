@@ -27,13 +27,13 @@ if (Platform.OS !== 'web') {
   });
 }
 
-/** Opens the verse or festival a tapped notification is about. */
+/** Opens the page a tapped notification is about. */
 function useNotificationLinks(ready: boolean) {
   useEffect(() => {
     if (!ready || Platform.OS === 'web') return;
     const open = (n?: Notifications.Notification) => {
       const url = n?.request.content.data?.url;
-      if (typeof url === 'string' && /^\/(verse|festival)\/[\w-]+$/.test(url)) router.push(url as '/');
+      if (typeof url === 'string' && /^\/(verse|festival|guide)\/[\w-]+$/.test(url)) router.push(url as '/');
     };
     open(Notifications.getLastNotificationResponse()?.notification);
     Notifications.clearLastNotificationResponse();

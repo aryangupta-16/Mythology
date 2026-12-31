@@ -13,6 +13,45 @@
   "mood": null
  },
  {
+  "id": "bg-2-3",
+  "ref": [
+   "Bhagavad Gita 2.3",
+   "भगवद्गीता 2.3"
+  ],
+  "text": "क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते। क्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप॥",
+  "meaning": [
+   "Do not give in to weakness, Arjuna. It does not suit you. Shake off this small faintness of heart and stand up.",
+   "अर्जुन, दुर्बलता के आगे मत झुको, यह तुम्हें शोभा नहीं देती। हृदय की इस तुच्छ कमज़ोरी को छोड़ो और उठ खड़े हो।"
+  ],
+  "mood": "courage"
+ },
+ {
+  "id": "bg-2-11",
+  "ref": [
+   "Bhagavad Gita 2.11",
+   "भगवद्गीता 2.11"
+  ],
+  "text": "अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे। गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः॥",
+  "meaning": [
+   "You grieve for those who need no grief, though your words sound wise. The wise do not mourn for the dead or for the living.",
+   "तुम उनके लिए शोक कर रहे हो जो शोक के योग्य नहीं, और बातें ज्ञानियों जैसी करते हो। ज्ञानी न मृतकों के लिए शोक करते हैं, न जीवितों के लिए।"
+  ],
+  "mood": "grief"
+ },
+ {
+  "id": "bg-2-13",
+  "ref": [
+   "Bhagavad Gita 2.13",
+   "भगवद्गीता 2.13"
+  ],
+  "text": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा। तथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति॥",
+  "meaning": [
+   "In this body the self passes through childhood, youth and old age. In the same way it passes on to another body. The steady are not shaken by this.",
+   "जैसे इस देह में आत्मा बचपन, जवानी और बुढ़ापे से गुज़रती है, वैसे ही वह दूसरी देह में जाती है। धीर मनुष्य इससे विचलित नहीं होता।"
+  ],
+  "mood": "grief"
+ },
+ {
   "id": "bg-2-14",
   "ref": [
    "Bhagavad Gita 2.14",
@@ -26,6 +65,19 @@
   "mood": "courage"
  },
  {
+  "id": "bg-2-20",
+  "ref": [
+   "Bhagavad Gita 2.20",
+   "भगवद्गीता 2.20"
+  ],
+  "text": "न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः। अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे॥",
+  "meaning": [
+   "The self is never born and never dies. It did not begin and will not end. Unborn, lasting and ancient, it is not killed when the body is killed.",
+   "आत्मा न कभी जन्म लेती है, न मरती है। वह अजन्मी, नित्य और पुरातन है। शरीर के मारे जाने पर भी वह नहीं मारी जाती।"
+  ],
+  "mood": "grief"
+ },
+ {
   "id": "bg-2-22",
   "ref": [
    "Bhagavad Gita 2.22",
@@ -37,6 +89,45 @@
    "जैसे मनुष्य पुराने वस्त्र छोड़कर नए पहनता है, वैसे ही आत्मा पुराने शरीर छोड़कर नए धारण करती है।"
   ],
   "mood": "grief"
+ },
+ {
+  "id": "bg-2-23",
+  "ref": [
+   "Bhagavad Gita 2.23",
+   "भगवद्गीता 2.23"
+  ],
+  "text": "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः। न चैनं क्लेदयन्त्यापो न शोषयति मारुतः॥",
+  "meaning": [
+   "Weapons do not cut the self. Fire does not burn it, water does not wet it, and wind does not dry it.",
+   "आत्मा को शस्त्र काट नहीं सकते, आग जला नहीं सकती, जल भिगो नहीं सकता और वायु सुखा नहीं सकती।"
+  ],
+  "mood": "grief"
+ },
+ {
+  "id": "bg-2-27",
+  "ref": [
+   "Bhagavad Gita 2.27",
+   "भगवद्गीता 2.27"
+  ],
+  "text": "जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च। तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि॥",
+  "meaning": [
+   "Death is certain for the born, and birth is certain for the dead. So do not grieve over what cannot be avoided.",
+   "जो जन्मा है उसकी मृत्यु निश्चित है, और जो मरा है उसका जन्म निश्चित है। इसलिए जो टल नहीं सकता, उस पर शोक मत करो।"
+  ],
+  "mood": "grief"
+ },
+ {
+  "id": "bg-2-38",
+  "ref": [
+   "Bhagavad Gita 2.38",
+   "भगवद्गीता 2.38"
+  ],
+  "text": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ। ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि॥",
+  "meaning": [
+   "Hold joy and sorrow, gain and loss, victory and defeat as equal, and then take up your struggle. This way you do no wrong.",
+   "सुख-दुख, लाभ-हानि और जय-पराजय को समान मानकर अपने संघर्ष में लगो। इस प्रकार तुम्हें पाप नहीं लगेगा।"
+  ],
+  "mood": "peace"
  },
  {
   "id": "bg-2-47",
@@ -61,6 +152,123 @@
   "meaning": [
    "Steady within, do your work and let go of attachment. Be the same in success and failure. That evenness is called yoga.",
    "योग में स्थित होकर, आसक्ति छोड़कर कर्म करो। सफलता और असफलता में समान रहो, यही समता योग है।"
+  ],
+  "mood": "work"
+ },
+ {
+  "id": "bg-2-50",
+  "ref": [
+   "Bhagavad Gita 2.50",
+   "भगवद्गीता 2.50"
+  ],
+  "text": "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते। तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्॥",
+  "meaning": [
+   "One who works with a steady mind leaves both good and bad results behind here. So practise yoga. Yoga is skill in action.",
+   "समबुद्धि से काम करने वाला पुण्य और पाप दोनों को यहीं छोड़ देता है। इसलिए योग में लगो। कर्मों में कुशलता ही योग है।"
+  ],
+  "mood": "work"
+ },
+ {
+  "id": "bg-2-56",
+  "ref": [
+   "Bhagavad Gita 2.56",
+   "भगवद्गीता 2.56"
+  ],
+  "text": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः। वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते॥",
+  "meaning": [
+   "A mind not shaken by sorrow, not hungry for pleasure, and free from attachment, fear and anger is called steady.",
+   "जिसका मन दुख में नहीं घबराता, सुख में नहीं ललचाता, और जो राग, भय तथा क्रोध से मुक्त है, वही स्थिर बुद्धि वाला है।"
+  ],
+  "mood": "peace"
+ },
+ {
+  "id": "bg-2-62",
+  "ref": [
+   "Bhagavad Gita 2.62",
+   "भगवद्गीता 2.62"
+  ],
+  "text": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते। सङ्गात् सञ्जायते कामः कामात्क्रोधोऽभिजायते॥",
+  "meaning": [
+   "Dwell on a thing and you grow attached to it. From attachment comes craving, and from craving comes anger.",
+   "किसी विषय का बार-बार चिंतन करने से उसमें आसक्ति होती है। आसक्ति से कामना और कामना से क्रोध जन्म लेता है।"
+  ],
+  "mood": "anger"
+ },
+ {
+  "id": "bg-2-63",
+  "ref": [
+   "Bhagavad Gita 2.63",
+   "भगवद्गीता 2.63"
+  ],
+  "text": "क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः। स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति॥",
+  "meaning": [
+   "Anger clouds the mind. A clouded mind forgets what it knows, judgement breaks, and with judgement gone a person is lost.",
+   "क्रोध से मोह होता है, मोह से स्मृति भटकती है, स्मृति के भटकने से बुद्धि नष्ट होती है, और बुद्धि के नष्ट होने से मनुष्य गिर जाता है।"
+  ],
+  "mood": "anger"
+ },
+ {
+  "id": "bg-2-66",
+  "ref": [
+   "Bhagavad Gita 2.66",
+   "भगवद्गीता 2.66"
+  ],
+  "text": "नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना। न चाभावयतः शान्तिरशान्तस्य कुतः सुखम्॥",
+  "meaning": [
+   "Without a steady mind there is no understanding and no reflection. Without reflection there is no peace, and without peace, where is happiness?",
+   "जिसका मन स्थिर नहीं, उसमें न विवेक होता है न चिंतन। चिंतन के बिना शांति नहीं, और अशांत को सुख कहाँ?"
+  ],
+  "mood": "peace"
+ },
+ {
+  "id": "bg-2-70",
+  "ref": [
+   "Bhagavad Gita 2.70",
+   "भगवद्गीता 2.70"
+  ],
+  "text": "आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत्। तद्वत्कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न कामकामी॥",
+  "meaning": [
+   "Rivers flow into the ocean, and it stays full and still. When desires enter a person like that, there is peace, but not for one who runs after them.",
+   "जैसे नदियाँ भरे हुए अचल समुद्र में समा जाती हैं और वह विचलित नहीं होता, वैसे ही कामनाएँ जिसमें समा जाएँ वही शांति पाता है, उनके पीछे भागने वाला नहीं।"
+  ],
+  "mood": "peace"
+ },
+ {
+  "id": "bg-2-71",
+  "ref": [
+   "Bhagavad Gita 2.71",
+   "भगवद्गीता 2.71"
+  ],
+  "text": "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः। निर्ममो निरहङ्कारः स शान्तिमधिगच्छति॥",
+  "meaning": [
+   "One who lets go of all craving and lives without longing, without \"mine\" and without pride finds peace.",
+   "जो सब कामनाएँ छोड़कर, बिना लालसा, ममता और अहंकार के जीता है, वही शांति पाता है।"
+  ],
+  "mood": "peace"
+ },
+ {
+  "id": "bg-3-8",
+  "ref": [
+   "Bhagavad Gita 3.8",
+   "भगवद्गीता 3.8"
+  ],
+  "text": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः। शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः॥",
+  "meaning": [
+   "Do the work that is yours to do. Action is better than inaction. Without work you could not even keep the body going.",
+   "अपना नियत कर्म करो, क्योंकि कर्म न करने से कर्म करना श्रेष्ठ है। बिना कर्म के शरीर का निर्वाह भी नहीं हो सकता।"
+  ],
+  "mood": "work"
+ },
+ {
+  "id": "bg-3-19",
+  "ref": [
+   "Bhagavad Gita 3.19",
+   "भगवद्गीता 3.19"
+  ],
+  "text": "तस्मादसक्तः सततं कार्यं कर्म समाचर। असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः॥",
+  "meaning": [
+   "So do always the work that must be done, without clinging to it. One who works without clinging reaches the highest.",
+   "इसलिए आसक्ति छोड़कर सदा अपना कर्तव्य कर्म करो। बिना आसक्ति के कर्म करने वाला परम पद पाता है।"
   ],
   "mood": "work"
  },
@@ -91,6 +299,19 @@
   "mood": "courage"
  },
  {
+  "id": "bg-3-37",
+  "ref": [
+   "Bhagavad Gita 3.37",
+   "भगवद्गीता 3.37"
+  ],
+  "text": "काम एष क्रोध एष रजोगुणसमुद्भवः। महाशनो महापाप्मा विद्ध्येनमिह वैरिणम्॥",
+  "meaning": [
+   "It is craving, it is anger, born of restlessness. It eats everything and does great harm. Know it as the enemy here.",
+   "यह कामना है, यही क्रोध है, जो रजोगुण से जन्मा है। यह कभी तृप्त नहीं होता और बड़ा पापी है। इसे ही अपना शत्रु जानो।"
+  ],
+  "mood": "anger"
+ },
+ {
   "id": "bg-4-7",
   "ref": [
    "Bhagavad Gita 4.7",
@@ -113,6 +334,32 @@
   "meaning": [
    "To protect the good, to end wrongdoing and to restore dharma, I come in age after age.",
    "सज्जनों की रक्षा, दुष्कर्म के नाश और धर्म की स्थापना के लिए मैं युग-युग में प्रकट होता हूँ।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-4-11",
+  "ref": [
+   "Bhagavad Gita 4.11",
+   "भगवद्गीता 4.11"
+  ],
+  "text": "ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्। मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः॥",
+  "meaning": [
+   "However people come to me, I receive them in that same way. All paths that people walk, Arjuna, are mine.",
+   "जो मुझे जिस भाव से भजते हैं, मैं उन्हें उसी भाव से अपनाता हूँ। अर्जुन, मनुष्य सब ओर से मेरे ही मार्ग पर चलते हैं।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-4-24",
+  "ref": [
+   "Bhagavad Gita 4.24",
+   "भगवद्गीता 4.24"
+  ],
+  "text": "ब्रह्मार्पणं ब्रह्महविर्ब्रह्माग्नौ ब्रह्मणा हुतम्। ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना॥",
+  "meaning": [
+   "The offering is Brahman, the gift is Brahman, given by Brahman into the fire that is Brahman. One who sees Brahman in every act reaches Brahman.",
+   "अर्पण ब्रह्म है, हवि ब्रह्म है, ब्रह्म रूपी अग्नि में ब्रह्म ही आहुति देता है। जो हर कर्म में ब्रह्म को देखता है, वह ब्रह्म को ही पाता है।"
   ],
   "mood": "faith"
  },
@@ -143,6 +390,19 @@
   "mood": "learning"
  },
  {
+  "id": "bg-5-10",
+  "ref": [
+   "Bhagavad Gita 5.10",
+   "भगवद्गीता 5.10"
+  ],
+  "text": "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः। लिप्यते न स पापेन पद्मपत्रमिवाम्भसा॥",
+  "meaning": [
+   "One who offers every act to God and lets go of clinging is not stained by wrong, as a lotus leaf is not wetted by water.",
+   "जो आसक्ति छोड़कर अपने कर्म ब्रह्म को अर्पित करता है, उसे पाप वैसे ही नहीं छूता जैसे कमल के पत्ते को जल।"
+  ],
+  "mood": "work"
+ },
+ {
   "id": "bg-5-18",
   "ref": [
    "Bhagavad Gita 5.18",
@@ -154,6 +414,32 @@
    "ज्ञानी जन विद्वान विनम्र ब्राह्मण, गाय, हाथी, कुत्ते और चांडाल में एक ही सत्ता देखते हैं।"
   ],
   "mood": "kindness"
+ },
+ {
+  "id": "bg-5-26",
+  "ref": [
+   "Bhagavad Gita 5.26",
+   "भगवद्गीता 5.26"
+  ],
+  "text": "कामक्रोधवियुक्तानां यतीनां यतचेतसाम्। अभितो ब्रह्मनिर्वाणं वर्तते विदितात्मनाम्॥",
+  "meaning": [
+   "Freedom is close on every side to those who have let go of craving and anger, who govern the mind and know the self.",
+   "जो काम और क्रोध से मुक्त हैं, जिन्होंने मन को साधा है और स्वयं को जाना है, उनके चारों ओर ब्रह्म की शांति है।"
+  ],
+  "mood": "anger"
+ },
+ {
+  "id": "bg-5-29",
+  "ref": [
+   "Bhagavad Gita 5.29",
+   "भगवद्गीता 5.29"
+  ],
+  "text": "भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम्। सुहृदं सर्वभूतानां ज्ञात्वा मां शान्तिमृच्छति॥",
+  "meaning": [
+   "Know me as the friend of all beings, the Lord of all worlds, who receives every offering and every effort, and you will find peace.",
+   "मुझे सब यज्ञों और तपों का भोक्ता, सब लोकों का स्वामी और सब प्राणियों का मित्र जानकर मनुष्य शांति पाता है।"
+  ],
+  "mood": "peace"
  },
  {
   "id": "bg-6-5",
@@ -169,6 +455,71 @@
   "mood": "courage"
  },
  {
+  "id": "bg-6-6",
+  "ref": [
+   "Bhagavad Gita 6.6",
+   "भगवद्गीता 6.6"
+  ],
+  "text": "बन्धुरात्माऽऽत्मनस्तस्य येनात्मैवात्मना जितः। अनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत्॥",
+  "meaning": [
+   "For one who has won over the mind, the mind is a friend. For one who has not, that same mind acts like an enemy.",
+   "जिसने अपने मन को जीत लिया, उसका मन उसका मित्र है। जिसने नहीं जीता, उसका मन ही शत्रु जैसा व्यवहार करता है।"
+  ],
+  "mood": "courage"
+ },
+ {
+  "id": "bg-6-17",
+  "ref": [
+   "Bhagavad Gita 6.17",
+   "भगवद्गीता 6.17"
+  ],
+  "text": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु। युक्तस्वप्नावबोधस्य योगो भवति दुःखहा॥",
+  "meaning": [
+   "Balance in food and rest, in work, in sleep and in waking. For such a person yoga ends sorrow.",
+   "जिसका आहार-विहार, काम, सोना और जागना संतुलित है, उसके लिए योग दुखों को मिटाने वाला होता है।"
+  ],
+  "mood": "peace"
+ },
+ {
+  "id": "bg-6-26",
+  "ref": [
+   "Bhagavad Gita 6.26",
+   "भगवद्गीता 6.26"
+  ],
+  "text": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्। ततस्ततो नियम्यैतदात्मन्येव वशं नयेत्॥",
+  "meaning": [
+   "Whenever the restless, unsteady mind wanders away, bring it back gently and let it rest in the self.",
+   "यह चंचल और अस्थिर मन जहाँ-जहाँ भटके, वहाँ-वहाँ से लौटाकर इसे आत्मा में ही टिकाना चाहिए।"
+  ],
+  "mood": "peace"
+ },
+ {
+  "id": "bg-6-30",
+  "ref": [
+   "Bhagavad Gita 6.30",
+   "भगवद्गीता 6.30"
+  ],
+  "text": "यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति। तस्याहं न प्रणश्यामि स च मे न प्रणश्यति॥",
+  "meaning": [
+   "One who sees me everywhere, and sees everything in me, never loses me, and I never lose them.",
+   "जो मुझे सब जगह देखता है और सब कुछ मुझमें देखता है, उसके लिए मैं कभी ओझल नहीं होता और वह मेरे लिए कभी ओझल नहीं होता।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-6-32",
+  "ref": [
+   "Bhagavad Gita 6.32",
+   "भगवद्गीता 6.32"
+  ],
+  "text": "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन। सुखं वा यदि वा दुःखं स योगी परमो मतः॥",
+  "meaning": [
+   "One who feels the joy and sorrow of all others as their own is the highest yogi, Arjuna.",
+   "अर्जुन, जो दूसरों के सुख-दुख को अपने ही समान समझता है, वही परम योगी माना गया है।"
+  ],
+  "mood": "kindness"
+ },
+ {
   "id": "bg-6-35",
   "ref": [
    "Bhagavad Gita 6.35",
@@ -180,6 +531,19 @@
    "निस्संदेह मन चंचल है और कठिनाई से वश में आता है, पर अभ्यास और वैराग्य से उसे साधा जा सकता है।"
   ],
   "mood": "peace"
+ },
+ {
+  "id": "bg-6-40",
+  "ref": [
+   "Bhagavad Gita 6.40",
+   "भगवद्गीता 6.40"
+  ],
+  "text": "पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते। न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति॥",
+  "meaning": [
+   "Such a person is not lost, Arjuna, in this world or the next. No one who does good ever comes to a bad end.",
+   "पार्थ, उसका नाश न इस लोक में होता है, न परलोक में। भला करने वाला कभी दुर्गति को नहीं पाता।"
+  ],
+  "mood": "courage"
  },
  {
   "id": "bg-7-7",
@@ -234,6 +598,71 @@
   "mood": "faith"
  },
  {
+  "id": "bg-9-27",
+  "ref": [
+   "Bhagavad Gita 9.27",
+   "भगवद्गीता 9.27"
+  ],
+  "text": "यत्करोषि यदश्नासि यज्जुहोषि ददासि यत्। यत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम्॥",
+  "meaning": [
+   "Whatever you do, whatever you eat, whatever you offer or give, whatever effort you make, do it as an offering to me.",
+   "तुम जो करते हो, जो खाते हो, जो हवन करते हो, जो देते हो और जो तप करते हो, वह सब मुझे अर्पण करो।"
+  ],
+  "mood": "work"
+ },
+ {
+  "id": "bg-9-29",
+  "ref": [
+   "Bhagavad Gita 9.29",
+   "भगवद्गीता 9.29"
+  ],
+  "text": "समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः। ये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम्॥",
+  "meaning": [
+   "I am the same to all beings. No one is hateful to me and no one a favourite. But those who love me live in me, and I in them.",
+   "मैं सब प्राणियों में समान हूँ। न कोई मुझे अप्रिय है, न प्रिय। पर जो प्रेम से मुझे भजते हैं, वे मुझमें हैं और मैं उनमें।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-9-30",
+  "ref": [
+   "Bhagavad Gita 9.30",
+   "भगवद्गीता 9.30"
+  ],
+  "text": "अपि चेत्सुदुराचारो भजते मामनन्यभाक्। साधुरेव स मन्तव्यः सम्यग्व्यवसितो हि सः॥",
+  "meaning": [
+   "Even someone who has done great wrong, if they turn to me with a whole heart, should be seen as good, for they have resolved rightly.",
+   "यदि कोई बड़ा दुराचारी भी पूरे मन से मुझे भजे, तो उसे साधु ही मानना चाहिए, क्योंकि उसने सही निश्चय किया है।"
+  ],
+  "mood": "faith"
+ },
+ {
+  "id": "bg-9-31",
+  "ref": [
+   "Bhagavad Gita 9.31",
+   "भगवद्गीता 9.31"
+  ],
+  "text": "क्षिप्रं भवति धर्मात्मा शश्वच्छान्तिं निगच्छति। कौन्तेय प्रतिजानीहि न मे भक्तः प्रणश्यति॥",
+  "meaning": [
+   "Soon they become good at heart and find lasting peace. Declare it boldly, Arjuna: my devotee is never lost.",
+   "वह शीघ्र ही धर्मात्मा हो जाता है और स्थायी शांति पाता है। अर्जुन, निश्चय जानो, मेरे भक्त का कभी नाश नहीं होता।"
+  ],
+  "mood": "courage"
+ },
+ {
+  "id": "bg-9-34",
+  "ref": [
+   "Bhagavad Gita 9.34",
+   "भगवद्गीता 9.34"
+  ],
+  "text": "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु। मामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः॥",
+  "meaning": [
+   "Fix your mind on me, love me, worship me, bow to me. Joined to me this way, you will come to me.",
+   "मुझमें मन लगाओ, मेरे भक्त बनो, मेरी पूजा करो और मुझे प्रणाम करो। इस प्रकार मुझसे जुड़कर तुम मुझे ही पाओगे।"
+  ],
+  "mood": "faith"
+ },
+ {
   "id": "bg-10-20",
   "ref": [
    "Bhagavad Gita 10.20",
@@ -245,6 +674,19 @@
    "मैं सब प्राणियों के हृदय में स्थित आत्मा हूँ। मैं ही उनका आदि, मध्य और अंत हूँ।"
   ],
   "mood": "faith"
+ },
+ {
+  "id": "bg-11-33",
+  "ref": [
+   "Bhagavad Gita 11.33",
+   "भगवद्गीता 11.33"
+  ],
+  "text": "तस्मात्त्वमुत्तिष्ठ यशो लभस्व जित्वा शत्रून् भुङ्क्ष्व राज्यं समृद्धम्। मयैवैते निहताः पूर्वमेव निमित्तमात्रं भव सव्यसाचिन्॥",
+  "meaning": [
+   "So stand up and win your honour. The outcome is already settled by me. You need only be the instrument.",
+   "इसलिए उठो और यश पाओ। परिणाम मैं पहले ही तय कर चुका हूँ, अर्जुन, तुम केवल निमित्त बनो।"
+  ],
+  "mood": "courage"
  },
  {
   "id": "bg-11-55",
@@ -273,6 +715,19 @@
   "mood": "kindness"
  },
  {
+  "id": "bg-12-14",
+  "ref": [
+   "Bhagavad Gita 12.14",
+   "भगवद्गीता 12.14"
+  ],
+  "text": "सन्तुष्टः सततं योगी यतात्मा दृढनिश्चयः। मय्यर्पितमनोबुद्धिर्यो मद्भक्तः स मे प्रियः॥",
+  "meaning": [
+   "Always content, self-controlled, firm in resolve, with mind and heart given to me, such a devotee is dear to me.",
+   "जो सदा संतुष्ट है, संयमी है, दृढ़ निश्चय वाला है और जिसने मन-बुद्धि मुझे सौंप दी है, वह भक्त मुझे प्रिय है।"
+  ],
+  "mood": "peace"
+ },
+ {
   "id": "bg-12-15",
   "ref": [
    "Bhagavad Gita 12.15",
@@ -282,6 +737,19 @@
   "meaning": [
    "One who troubles no one and is troubled by no one, free of elation, anger, fear and anxiety, is dear to me.",
    "जिससे किसी को कष्ट न हो और जो किसी से विचलित न हो, जो हर्ष, क्रोध, भय और चिंता से मुक्त हो, वह मुझे प्रिय है।"
+  ],
+  "mood": "peace"
+ },
+ {
+  "id": "bg-12-18",
+  "ref": [
+   "Bhagavad Gita 12.18",
+   "भगवद्गीता 12.18"
+  ],
+  "text": "समः शत्रौ च मित्रे च तथा मानापमानयोः। शीतोष्णसुखदुःखेषु समः सङ्गविवर्जितः॥",
+  "meaning": [
+   "The same toward friend and enemy, in honour and insult, in cold and heat, in pleasure and pain, and free from clinging.",
+   "जो शत्रु और मित्र, मान और अपमान, सर्दी और गर्मी, सुख और दुख में समान रहता है और आसक्ति से मुक्त है।"
   ],
   "mood": "peace"
  },
@@ -325,6 +793,32 @@
   "mood": "faith"
  },
  {
+  "id": "bg-16-1",
+  "ref": [
+   "Bhagavad Gita 16.1",
+   "भगवद्गीता 16.1"
+  ],
+  "text": "अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः। दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम्॥",
+  "meaning": [
+   "Fearlessness, a clean heart, steadiness in knowledge, giving, self-control, worship, study, effort and honesty: these are divine qualities.",
+   "निर्भयता, मन की शुद्धि, ज्ञान में स्थिरता, दान, संयम, यज्ञ, स्वाध्याय, तप और सरलता, ये दैवी गुण हैं।"
+  ],
+  "mood": "courage"
+ },
+ {
+  "id": "bg-16-3",
+  "ref": [
+   "Bhagavad Gita 16.3",
+   "भगवद्गीता 16.3"
+  ],
+  "text": "तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता। भवन्ति सम्पदं दैवीमभिजातस्य भारत॥",
+  "meaning": [
+   "Energy, forgiveness, patience, cleanliness, no wish to harm and no excess of pride belong to one born with a divine nature.",
+   "तेज, क्षमा, धैर्य, शुद्धता, किसी से द्वेष न रखना और अभिमान न करना, ये दैवी स्वभाव के लक्षण हैं।"
+  ],
+  "mood": "anger"
+ },
+ {
   "id": "bg-16-21",
   "ref": [
    "Bhagavad Gita 16.21",
@@ -336,6 +830,19 @@
    "काम, क्रोध और लोभ, ये पतन के तीन द्वार हैं जो आत्मा का नाश करते हैं। इसलिए इन तीनों को त्याग दो।"
   ],
   "mood": "anger"
+ },
+ {
+  "id": "bg-17-3",
+  "ref": [
+   "Bhagavad Gita 17.3",
+   "भगवद्गीता 17.3"
+  ],
+  "text": "सत्त्वानुरूपा सर्वस्य श्रद्धा भवति भारत। श्रद्धामयोऽयं पुरुषो यो यच्छ्रद्धः स एव सः॥",
+  "meaning": [
+   "Each person's faith follows their nature. A person is made of faith. As their faith is, so they are.",
+   "हर व्यक्ति की श्रद्धा उसके स्वभाव के अनुसार होती है। मनुष्य श्रद्धा से ही बना है। जैसी उसकी श्रद्धा, वैसा ही वह है।"
+  ],
+  "mood": "faith"
  },
  {
   "id": "bg-17-15",
@@ -351,6 +858,71 @@
   "mood": "anger"
  },
  {
+  "id": "bg-17-20",
+  "ref": [
+   "Bhagavad Gita 17.20",
+   "भगवद्गीता 17.20"
+  ],
+  "text": "दातव्यमिति यद्दानं दीयतेऽनुपकारिणे। देशे काले च पात्रे च तद्दानं सात्त्विकं स्मृतम्॥",
+  "meaning": [
+   "Give because it is right to give, to someone who cannot repay you, at the right place and time, to one who deserves it. That is pure giving.",
+   "देना कर्तव्य है, ऐसा मानकर जो दान सही स्थान, समय और योग्य व्यक्ति को, बदले की आशा के बिना दिया जाए, वही सात्त्विक दान है।"
+  ],
+  "mood": "kindness"
+ },
+ {
+  "id": "bg-18-20",
+  "ref": [
+   "Bhagavad Gita 18.20",
+   "भगवद्गीता 18.20"
+  ],
+  "text": "सर्वभूतेषु येनैकं भावमव्ययमीक्षते। अविभक्तं विभक्तेषु तज्ज्ञानं विद्धि सात्त्विकम्॥",
+  "meaning": [
+   "The knowledge that sees one undivided, unchanging life in all beings that look separate is the purest knowledge.",
+   "जिस ज्ञान से मनुष्य अलग-अलग दिखने वाले सब प्राणियों में एक ही अविनाशी सत्ता को देखता है, वही सात्त्विक ज्ञान है।"
+  ],
+  "mood": "learning"
+ },
+ {
+  "id": "bg-18-37",
+  "ref": [
+   "Bhagavad Gita 18.37",
+   "भगवद्गीता 18.37"
+  ],
+  "text": "यत्तदग्रे विषमिव परिणामेऽमृतोपमम्। तत्सुखं सात्त्विकं प्रोक्तमात्मबुद्धिप्रसादजम्॥",
+  "meaning": [
+   "What feels like poison at first and becomes nectar in the end is true happiness, born of a clear mind.",
+   "जो आरंभ में विष जैसा लगे पर अंत में अमृत जैसा हो, वही सात्त्विक सुख है, जो निर्मल बुद्धि से मिलता है।"
+  ],
+  "mood": "work"
+ },
+ {
+  "id": "bg-18-46",
+  "ref": [
+   "Bhagavad Gita 18.46",
+   "भगवद्गीता 18.46"
+  ],
+  "text": "यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम्। स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः॥",
+  "meaning": [
+   "All beings come from God, and God fills everything. By worshipping God through one's own work, a person finds fulfilment.",
+   "जिससे सब प्राणी उत्पन्न हुए और जो सबमें व्याप्त है, उसकी पूजा अपने कर्म से करके मनुष्य सिद्धि पाता है।"
+  ],
+  "mood": "work"
+ },
+ {
+  "id": "bg-18-65",
+  "ref": [
+   "Bhagavad Gita 18.65",
+   "भगवद्गीता 18.65"
+  ],
+  "text": "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु। मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे॥",
+  "meaning": [
+   "Fix your mind on me, love me, worship me and bow to me. You will come to me. I promise you this, for you are dear to me.",
+   "मुझमें मन लगाओ, मेरे भक्त बनो, मेरी पूजा करो, मुझे प्रणाम करो। तुम मुझे ही पाओगे, यह मेरा वचन है, क्योंकि तुम मुझे प्रिय हो।"
+  ],
+  "mood": "faith"
+ },
+ {
   "id": "bg-18-66",
   "ref": [
    "Bhagavad Gita 18.66",
@@ -362,6 +934,19 @@
    "सब धर्मों को छोड़कर केवल मेरी शरण में आओ। मैं तुम्हें सब पापों से मुक्त कर दूँगा, शोक मत करो।"
   ],
   "mood": "grief"
+ },
+ {
+  "id": "bg-18-73",
+  "ref": [
+   "Bhagavad Gita 18.73",
+   "भगवद्गीता 18.73"
+  ],
+  "text": "नष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत। स्थितोऽस्मि गतसन्देहः करिष्ये वचनं तव॥",
+  "meaning": [
+   "My confusion is gone, Krishna, and by your grace I remember who I am. I stand firm, my doubts are over, and I will do as you say.",
+   "हे अच्युत, आपकी कृपा से मेरा मोह मिट गया और मुझे सुध आ गई। अब मैं संदेह से मुक्त होकर खड़ा हूँ और आपके वचन का पालन करूँगा।"
+  ],
+  "mood": "courage"
  },
  {
   "id": "bg-18-78",
@@ -530,6 +1115,198 @@
    "There is no dharma like doing good to others, and nothing as low as causing them pain.",
    "दूसरों की भलाई के समान कोई धर्म नहीं, और दूसरों को पीड़ा देने के समान कोई पाप नहीं।"
   ],
+  "mood": "kindness",
+  "lang": "hi"
+ },
+ {
+  "id": "priya-vakya",
+  "ref": [
+   "Chanakya Niti",
+   "चाणक्य नीति"
+  ],
+  "text": "प्रियवाक्यप्रदानेन सर्वे तुष्यन्ति जन्तवः। तस्मात्तदेव वक्तव्यं वचने का दरिद्रता॥",
+  "meaning": [
+   "Kind words please every living being. So speak only those. Why be poor in words?",
+   "मीठे वचन से सब प्राणी प्रसन्न होते हैं। इसलिए वही बोलना चाहिए। वचन में कैसी दरिद्रता?"
+  ],
   "mood": "kindness"
+ },
+ {
+  "id": "paropakaraya",
+  "ref": [
+   "Traditional Sanskrit verse",
+   "पारंपरिक सुभाषित"
+  ],
+  "text": "परोपकाराय फलन्ति वृक्षाः परोपकाराय वहन्ति नद्यः। परोपकाराय दुहन्ति गावः परोपकारार्थमिदं शरीरम्॥",
+  "meaning": [
+   "Trees bear fruit for others, rivers flow for others, and cows give milk for others. This body too is meant for the good of others.",
+   "वृक्ष दूसरों के लिए फलते हैं, नदियाँ दूसरों के लिए बहती हैं, गायें दूसरों के लिए दूध देती हैं। यह शरीर भी परोपकार के लिए ही है।"
+  ],
+  "mood": "kindness"
+ },
+ {
+  "id": "kaka-cheshta",
+  "ref": [
+   "Traditional Sanskrit verse",
+   "पारंपरिक सुभाषित"
+  ],
+  "text": "काकचेष्टा बकोध्यानं श्वाननिद्रा तथैव च। अल्पाहारी गृहत्यागी विद्यार्थी पञ्चलक्षणम्॥",
+  "meaning": [
+   "The effort of a crow, the focus of a heron, the light sleep of a dog, simple food and distance from home comforts: these are the five marks of a student.",
+   "कौए जैसी चेष्टा, बगुले जैसा ध्यान, कुत्ते जैसी हल्की नींद, कम भोजन और घर के आराम का त्याग, विद्यार्थी के ये पाँच लक्षण हैं।"
+  ],
+  "mood": "learning"
+ },
+ {
+  "id": "vidya-dhanam",
+  "ref": [
+   "Traditional Sanskrit verse",
+   "पारंपरिक सुभाषित"
+  ],
+  "text": "न चौरहार्यं न च राजहार्यं न भ्रातृभाज्यं न च भारकारि। व्यये कृते वर्धत एव नित्यं विद्याधनं सर्वधनप्रधानम्॥",
+  "meaning": [
+   "No thief can steal it, no king can seize it, brothers cannot divide it, and it weighs nothing. Spend it and it grows. Learning is the greatest wealth.",
+   "जिसे न चोर चुरा सके, न राजा छीन सके, न भाई बाँट सके, और जो बोझ भी नहीं। जो खर्च करने से बढ़ता है, वह विद्या धन सबसे श्रेष्ठ है।"
+  ],
+  "mood": "learning"
+ },
+ {
+  "id": "alasasya",
+  "ref": [
+   "Traditional Sanskrit verse",
+   "पारंपरिक सुभाषित"
+  ],
+  "text": "अलसस्य कुतो विद्या अविद्यस्य कुतो धनम्। अधनस्य कुतो मित्रममित्रस्य कुतः सुखम्॥",
+  "meaning": [
+   "How can the lazy have learning? Without learning, where is wealth? Without wealth, where are friends? And without friends, where is happiness?",
+   "आलसी को विद्या कहाँ, विद्या के बिना धन कहाँ, धन के बिना मित्र कहाँ, और मित्र के बिना सुख कहाँ?"
+  ],
+  "mood": "work"
+ },
+ {
+  "id": "dhire-dhire",
+  "ref": [
+   "Kabir",
+   "कबीर"
+  ],
+  "text": "धीरे धीरे रे मना, धीरे सब कुछ होय। माली सींचे सौ घड़ा, ऋतु आए फल होय॥",
+  "meaning": [
+   "Slowly, slowly, O mind. Everything happens in its own time. The gardener may pour a hundred pots of water, but fruit comes in its season.",
+   "हे मन, धीरज रख, सब कुछ धीरे-धीरे ही होता है। माली सौ घड़े पानी सींचे, तब भी फल ऋतु आने पर ही लगता है।"
+  ],
+  "mood": "work",
+  "lang": "hi"
+ },
+ {
+  "id": "aisi-vani",
+  "ref": [
+   "Kabir",
+   "कबीर"
+  ],
+  "text": "ऐसी बानी बोलिए, मन का आपा खोय। औरन को सीतल करे, आपहुँ सीतल होय॥",
+  "meaning": [
+   "Speak in a way that lets go of pride. Such words cool others, and they cool you too.",
+   "ऐसी वाणी बोलिए जिसमें मन का अहंकार न रहे। वह दूसरों को भी शीतलता देती है और स्वयं को भी।"
+  ],
+  "mood": "anger",
+  "lang": "hi"
+ },
+ {
+  "id": "bura-jo",
+  "ref": [
+   "Kabir",
+   "कबीर"
+  ],
+  "text": "बुरा जो देखन मैं चला, बुरा न मिलिया कोय। जो दिल खोजा आपना, मुझसे बुरा न कोय॥",
+  "meaning": [
+   "I went out looking for the bad in people and found no one. When I searched my own heart, no one was worse than me.",
+   "मैं बुराई खोजने निकला तो कोई बुरा न मिला। जब अपना हृदय टटोला, तो जाना कि मुझसे बुरा कोई नहीं।"
+  ],
+  "mood": "anger",
+  "lang": "hi"
+ },
+ {
+  "id": "dhai-akhar",
+  "ref": [
+   "Kabir",
+   "कबीर"
+  ],
+  "text": "पोथी पढ़ि पढ़ि जग मुआ, पंडित भया न कोय। ढाई आखर प्रेम का, पढ़े सो पंडित होय॥",
+  "meaning": [
+   "People wear out their lives reading books and no one becomes wise. One who learns the short word called love is truly wise.",
+   "पोथियाँ पढ़ते-पढ़ते संसार चला गया, पर कोई ज्ञानी न हुआ। जो प्रेम के ढाई अक्षर पढ़ ले, वही ज्ञानी है।"
+  ],
+  "mood": "learning",
+  "lang": "hi"
+ },
+ {
+  "id": "sukh-mein",
+  "ref": [
+   "Kabir",
+   "कबीर"
+  ],
+  "text": "दुख में सुमिरन सब करे, सुख में करे न कोय। जो सुख में सुमिरन करे, तो दुख काहे को होय॥",
+  "meaning": [
+   "Everyone remembers God in sorrow, and no one in joy. If you remember in joy, why would sorrow come?",
+   "दुख में सब भगवान को याद करते हैं, सुख में कोई नहीं करता। जो सुख में भी याद करे, उसे दुख क्यों हो?"
+  ],
+  "mood": "faith",
+  "lang": "hi"
+ },
+ {
+  "id": "rahiman-dhaga",
+  "ref": [
+   "Rahim",
+   "रहीम"
+  ],
+  "text": "रहिमन धागा प्रेम का, मत तोड़ो चटकाय। टूटे से फिर ना जुड़े, जुड़े गाँठ परि जाय॥",
+  "meaning": [
+   "Do not snap the thread of love, says Rahim. Once broken it does not join again, and if it does, a knot remains.",
+   "रहीम कहते हैं, प्रेम के धागे को झटके से मत तोड़ो। टूटने पर वह फिर नहीं जुड़ता, और जुड़े भी तो गाँठ पड़ जाती है।"
+  ],
+  "mood": "anger",
+  "lang": "hi"
+ },
+ {
+  "id": "dheeraj-dharam",
+  "ref": [
+   "Ramcharitmanas, Aranya Kand",
+   "रामचरितमानस, अरण्यकांड"
+  ],
+  "text": "धीरज धर्म मित्र अरु नारी। आपद काल परिखिअहिं चारी॥",
+  "meaning": [
+   "Patience, dharma, a friend and a life partner: these four are truly known in hard times.",
+   "धैर्य, धर्म, मित्र और जीवनसाथी, इन चारों की परख विपत्ति के समय ही होती है।"
+  ],
+  "mood": "courage",
+  "lang": "hi"
+ },
+ {
+  "id": "hoihi-soi",
+  "ref": [
+   "Ramcharitmanas, Bal Kand",
+   "रामचरितमानस, बालकांड"
+  ],
+  "text": "होइहि सोइ जो राम रचि राखा। को करि तर्क बढ़ावै साखा॥",
+  "meaning": [
+   "What Rama has planned is what will be. Why add branch upon branch of argument?",
+   "वही होगा जो राम ने रच रखा है। तर्क करके बात की शाखाएँ कौन बढ़ाए?"
+  ],
+  "mood": "grief",
+  "lang": "hi"
+ },
+ {
+  "id": "raghukul",
+  "ref": [
+   "Ramcharitmanas, Ayodhya Kand",
+   "रामचरितमानस, अयोध्याकांड"
+  ],
+  "text": "रघुकुल रीति सदा चलि आई। प्रान जाहुँ बरु बचनु न जाई॥",
+  "meaning": [
+   "This has always been the way of the house of Raghu: life may go, but a promise is never broken.",
+   "रघुकुल की यह रीति सदा से चली आई है कि प्राण चले जाएँ, पर दिया हुआ वचन न जाए।"
+  ],
+  "mood": "courage",
+  "lang": "hi"
  }
 ]

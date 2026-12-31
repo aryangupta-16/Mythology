@@ -1,9 +1,10 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Share, View } from 'react-native';
+import { View } from 'react-native';
 import { NotFound } from '@/components/NotFound';
 import { Bar, Button, Card, HeroScreen, RoundButton, Row, SaveButton, Section, T, Tap } from '@/components/ui';
 import { getDeity, getSeries, getStory, minutes, type Story } from '@/lib/content';
+import { shareText } from '@/lib/share';
 import { useReader } from '@/lib/speech';
 import { useApp, useMarkDone, useText, type Lang } from '@/lib/store';
 import { radius, useTheme } from '@/lib/theme';
@@ -24,6 +25,7 @@ function Reader({ story }: { story: Story }) {
   const text = story.body[i];
   const group = getSeries(story.series)!;
   const part = group.stories.indexOf(story.id);
+  const source = story.source ?? group.source;
   const next = getStory(group.stories[part + 1]);
   const best = useRef(state.progress[story.id] ?? 0);
 
@@ -60,7 +62,7 @@ function Reader({ story }: { story: Story }) {
       onScrollFraction={reach}
       actions={
         <>
-          <RoundButton icon="share" label={t('Share', 'साझा करें')} onPress={() => void Share.share({ message: `${story.title[i]}\n\n${story.summary[i]}\n\n${t('From Punyakatha', 'पुण्यकथा से')}` }).catch(() => {})} />
+          <RoundButton icon="share" label={t('Share', 'साझा करें')} onPress={() => void shareText(`${story.title[i]}\n\n${story.summary[i]}`, lang)} />
           <SaveButton kind="story" id={story.id} />
         </>
       }
@@ -102,7 +104,7 @@ function Reader({ story }: { story: Story }) {
       <View style={{ gap: 8 }}>
         <Bar value={(part + 1) / group.stories.length} style={{ borderRadius: 2 }} />
         <T v="small" color={c.soft}>
-          {t(`Source: ${group.source[0]}. Retold in simple words.`, `स्रोत: ${group.source[1]}। सरल शब्दों में पुनर्कथन।`)}
+          {t(`Source: ${source[0]}. Retold in simple words.`, `स्रोत: ${source[1]}। सरल शब्दों में पुनर्कथन।`)}
         </T>
       </View>
 

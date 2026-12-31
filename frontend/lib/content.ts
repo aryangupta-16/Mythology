@@ -17,18 +17,18 @@ export type Pair = readonly [string, string];
 type Body = readonly [string[], string[]];
 type Base = { id: string; title: Pair; image: ImageKey; summary: Pair };
 
-export type Story = Base & { deities: string[]; body: Body; lesson: Pair; series: string };
+export type Story = Base & { deities: string[]; body: Body; lesson: Pair; series: string; /** Set when a story comes from somewhere other than its series. */ source?: Pair };
 export type Series = Base & { source: Pair; stories: string[] };
 export type Mood = 'courage' | 'grief' | 'work' | 'faith' | 'learning' | 'kindness' | 'peace' | 'anger';
-export type Verse = { id: string; ref: Pair; text: string; meaning: Pair; mood: Mood | null };
+export type Verse = { id: string; ref: Pair; text: string; meaning: Pair; mood: Mood | null; /** Sanskrit unless this says Hindi. */ lang?: 'hi' };
 export type Chapter = { n: number; title: Pair; body: Pair; verse: string };
 export type PrayerKind = 'chalisa' | 'aarti' | 'mantra' | 'stotra';
 export type Prayer = Base & { kind: PrayerKind; deity: string | null; lang: 'hi' | 'sa'; verses: { text: string[]; meaning: Pair }[] };
-export type Deity = Base & { days: number[]; prayer: string | null; aliases: string[]; body: Body; symbols: { name: Pair; meaning: Pair }[] };
-export type Festival = Base & { deities: string[]; dates: string[]; aliases: string[]; body: Body; observe: Pair[] };
-export type Temple = Base & { deities: string[]; place: Pair; lat: number; lon: number; groups: string[]; body: Body; season: Pair; reach: Pair };
+export type Deity = Base & { days: number[]; prayer: string | null; aliases: string[]; body: Body; symbols: { name: Pair; meaning: Pair }[]; more: { family: Pair; forms: Pair; worship: Pair }; facts: Pair[] };
+export type Festival = Base & { deities: string[]; dates: string[]; aliases: string[]; body: Body; observe: Pair[]; stories: string[]; prayers: string[]; /** What to keep ready for the puja. */ items: Pair[]; /** Words for a greeting card. Solemn days have none. */ greeting: Pair | null };
+export type Temple = Base & { deities: string[]; place: Pair; lat: number; lon: number; groups: string[]; body: Body; season: Pair; reach: Pair; more: { legend: Pair; history: Pair; worship: Pair }; facts: Pair[] };
 export type Guide = Base & { kind: 'practice' | 'idea'; body: Body; steps: Pair[] };
-export type Credit = { image: ImageKey; title: string; by: string; licence: string; page: string };
+export type Credit = { image: ImageKey; title: string; by: string; licence: string; page: string; made?: boolean };
 
 export const stories = storiesJson as unknown as Story[];
 export const series = seriesJson as unknown as Series[];
@@ -65,16 +65,26 @@ export function deityOfDay(now = new Date()): Deity {
   return getDeity(today[Math.floor(dayNumber(now) / 7) % today.length])!;
 }
 
+/** Fasting stories belong to their own days, so they stay out of the daily turn. */
+export const VRAT = 'vrat-katha';
+const daily = series.filter((s) => s.id !== VRAT).flatMap((s) => s.stories);
+
+/** The festival kept today, if there is one. */
+export function festivalOfDay(now = new Date()): Festival | undefined {
+  const today = dayKey(now);
+  return festivals.find((f) => f.dates.includes(today));
+}
+
+/** A festival's own story on its day. Otherwise the next part of the series, so nothing repeats until all are told. */
 export function storyOfDay(now = new Date()): Story {
-  const { id } = deityOfDay(now);
-  const main = stories.filter((s) => s.deities[0] === id);
-  const pool = main.length ? main : stories.filter((s) => s.deities.includes(id));
-  return pool[Math.floor(dayNumber(now) / 7) % pool.length]!;
+  return getStory(festivalOfDay(now)?.stories[0]) ?? getStory(daily[dayNumber(now) % daily.length])!;
 }
 
 export const verseOfDay = (now = new Date()): Verse => verses[dayNumber(now) % verses.length]!;
 
 export function prayerOfDay(now = new Date()): Prayer {
+  const festive = getPrayer(festivalOfDay(now)?.prayers[0]);
+  if (festive) return festive;
   const deity = deityOfDay(now);
   return (
     prayers.find((p) => p.deity === deity.id && (p.kind === 'chalisa' || p.kind === 'aarti')) ??

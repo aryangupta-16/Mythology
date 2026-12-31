@@ -3,7 +3,7 @@ import { dayKey, daysUntil } from '../dates';
 import { getPanchang, sacredDays } from '../panchang';
 import { planReminders, syncReminders } from '../reminders';
 import { search } from '../search';
-import { hydrate, initialState, saveChat, streak, type Chat } from '../store';
+import { countJapa, countToday, hydrate, initialState, MALA, saveChat, setGoal, streak, type Chat } from '../store';
 import { toRoman } from '../translit';
 import { ask, ChatError } from '../chat';
 
@@ -50,6 +50,10 @@ describe('stored state', () => {
     const s = hydrate(JSON.stringify({ lang: 'hi', saved: 'x', remind: { daily: true } }), 'en');
     expect(s).toMatchObject({ lang: 'hi', saved: [], remind: { daily: true, hour: 7, festivals: false } });
   });
+  test('a japa count from the first version is kept', () => {
+    const s = hydrate(JSON.stringify({ japa: { mantra: 'ram-mantra', day: '2027-01-02', count: 40, totals: { 'ram-mantra': 90 } } }), 'en');
+    expect(s.japa).toEqual({ mantra: 'ram-mantra', day: '2027-01-02', counts: { 'ram-mantra': 40 }, totals: { 'ram-mantra': 90 }, goal: null });
+  });
   test('streak counts back from today or yesterday', () => {
     const now = new Date(2027, 0, 2, 9);
     const days = { '2027-01-01': { diya: true }, '2026-12-31': { japa: true }, '2026-12-29': { story: true } };
@@ -68,6 +72,39 @@ describe('stored state', () => {
   });
 });
 
+describe('japa', () => {
+  const day1 = new Date(2027, 0, 1, 9);
+  const day2 = new Date(2027, 0, 2, 9);
+  const repeat = (japa: typeof initialState.japa, n: number, now: Date) => {
+    for (let i = 0; i < n; i++) japa = countJapa(japa, 1, now);
+    return japa;
+  };
+  test('changing the mantra keeps the count of the first one', () => {
+    let japa = repeat(initialState.japa, 50, day1);
+    japa = repeat({ ...japa, mantra: 'ram-mantra' }, 3, day1);
+    expect(countToday({ japa }, 'ram-mantra', day1)).toBe(3);
+    expect(countToday({ japa }, 'om-namah-shivaya', day1)).toBe(50);
+    expect(countToday({ japa }, 'om-namah-shivaya', day2)).toBe(0);
+    expect(countJapa(japa, 1, day2)).toMatchObject({ counts: { 'ram-mantra': 1 }, totals: { 'ram-mantra': 4, 'om-namah-shivaya': 50 } });
+  });
+  test('a goal notes each day it is met, once, and undo takes it back', () => {
+    let japa = repeat({ ...initialState.japa, goal: { malas: 1, days: 21, met: [] } }, MALA - 1, day1);
+    expect(japa.goal!.met).toEqual([]);
+    japa = repeat(japa, 2, day1);
+    expect(japa.goal!.met).toEqual(['2027-01-01']);
+    japa = countJapa(countJapa(japa, -1, day1), -1, day1);
+    expect(japa.goal!.met).toEqual([]);
+    japa = repeat(repeat(japa, 1, day1), MALA, day2);
+    expect(japa.goal!.met).toEqual(['2027-01-01', '2027-01-02']);
+  });
+  test('a goal set after the malas are done counts today', () => {
+    const japa = repeat(initialState.japa, MALA, day1);
+    expect(setGoal(japa, { malas: 1, days: 11, met: [] }, day1).goal!.met).toEqual(['2027-01-01']);
+    expect(setGoal(japa, { malas: 3, days: 11, met: [] }, day1).goal!.met).toEqual([]);
+  });
+  test('the count never goes below zero', () => expect(countJapa(initialState.japa, -1, day1)).toBe(initialState.japa));
+});
+
 test('days are counted by date, not by hours', () => {
   expect(daysUntil('2027-01-15', new Date(2027, 0, 14, 23, 59))).toBe(1);
   expect(daysUntil('2027-01-15', new Date(2027, 0, 15, 0, 1))).toBe(0);
@@ -80,18 +117,23 @@ test('Devanagari reads naturally in English letters', () => {
 
 describe('reminders', () => {
   const now = new Date(2026, 11, 28, 8);
+  const OFF = initialState.remind;
+  const ALL = { daily: true, hour: 7, festivals: true, ekadashi: true, diya: true };
   test('nothing is planned unless asked for', () => {
-    expect(planReminders({ lang: 'en', remind: { daily: false, hour: 7, festivals: false } }, now)).toEqual([]);
+    expect(planReminders({ lang: 'en', remind: OFF }, now)).toEqual([]);
   });
   test('all are in the future, within the limit of 64, and in the chosen language', () => {
-    const plan = planReminders({ lang: 'hi', remind: { daily: true, hour: 7, festivals: true } }, now);
+    const plan = planReminders({ lang: 'hi', remind: ALL }, now);
     expect(plan.length).toBeGreaterThan(30);
     expect(plan.length).toBeLessThanOrEqual(64);
-    expect(plan.every((r) => r.date > now && /[\u0900-\u097f]/.test(r.title))).toBe(true);
-    expect(plan.find((r) => r.url === '/festival/makar-sankranti')!.date).toEqual(new Date(2027, 0, 14, 18));
+    expect(plan.every((r) => ('daily' in r || r.date > now) && /[\u0900-\u097f]/.test(r.title))).toBe(true);
+    expect(plan.find((r) => r.url === '/festival/makar-sankranti')).toMatchObject({ date: new Date(2027, 0, 14, 18) });
+    expect(plan.filter((r) => 'daily' in r)).toMatchObject([{ url: '/guide/lighting-a-diya', daily: { hour: 18, minute: 30 } }]);
+    // The fast on 3 January is announced on the evening of the 2nd.
+    expect(plan.find((r) => r.url === '/guide/ekadashi-vrat')).toMatchObject({ date: new Date(2027, 0, 2, 18) });
   });
   test('a change replaces the old schedule', async () => {
-    await syncReminders({ lang: 'en', remind: { daily: true, hour: 7, festivals: false } });
+    await syncReminders({ lang: 'en', remind: { ...OFF, daily: true } });
     expect(Notifications.cancelAllScheduledNotificationsAsync).toHaveBeenCalled();
     expect(jest.mocked(Notifications.scheduleNotificationAsync).mock.calls.length).toBeGreaterThanOrEqual(29);
   });

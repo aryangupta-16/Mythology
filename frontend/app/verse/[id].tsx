@@ -1,13 +1,12 @@
 import { useLocalSearchParams } from 'expo-router';
-import * as Sharing from 'expo-sharing';
 import { useRef } from 'react';
-import { Platform, Share, StyleSheet, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
-import { captureRef } from 'react-native-view-shot';
 import { NotFound } from '@/components/NotFound';
 import { Button, Photo, SaveButton, Screen, Section, Shelf, T, Tap } from '@/components/ui';
 import { useVerseReader, verseLines } from '@/components/VerseCard';
 import { getVerse, verses, type Verse } from '@/lib/content';
+import { shareCard } from '@/lib/share';
 import { useText } from '@/lib/store';
 import { toRoman } from '@/lib/translit';
 import { radius, useTheme } from '@/lib/theme';
@@ -21,26 +20,14 @@ export default function VersePage() {
 const BACKDROPS = ['boats', 'templedusk', 'ghats', 'river', 'bokeh'] as const;
 
 function VerseView({ verse }: { verse: Verse }) {
-  const { t, p } = useText();
+  const { t, p, lang } = useText();
   const c = useTheme();
   const card = useRef<View>(null);
   const { playing, toggle } = useVerseReader(verse);
   const backdrop = BACKDROPS[verses.indexOf(verse) % BACKDROPS.length]!;
   const related = verses.filter((v) => v.id !== verse.id && v.mood === verse.mood).slice(0, 6);
 
-  const share = async () => {
-    const message = `${verse.text}\n\n${p(verse.meaning)}\n${p(verse.ref)}\n\n${t('From Punyakatha', 'पुण्यकथा से')}`;
-    try {
-      if (Platform.OS !== 'web' && (await Sharing.isAvailableAsync())) {
-        const uri = await captureRef(card, { format: 'png', quality: 1 });
-        await Sharing.shareAsync(uri, { mimeType: 'image/png', dialogTitle: p(verse.ref) });
-        return;
-      }
-    } catch {
-      // Fall through to sharing as text.
-    }
-    await Share.share({ message }).catch(() => {});
-  };
+  const share = () => shareCard(card, p(verse.ref), `${verse.text}\n\n${p(verse.meaning)}\n${p(verse.ref)}`, lang);
 
   return (
     <Screen back reading actions={<SaveButton kind="verse" id={verse.id} />}>
@@ -77,7 +64,7 @@ function VerseView({ verse }: { verse: Verse }) {
         <T v="strong" color={c.accent}>
           {t('In English letters', 'अंग्रेज़ी अक्षरों में')}
         </T>
-        <T color={c.soft}>{toRoman(verse.text, verse.id === 'parhit' ? 'hi' : 'sa')}</T>
+        <T color={c.soft}>{toRoman(verse.text, verse.lang ?? 'sa')}</T>
       </View>
       {related.length ? (
         <Section title={t('More like this', 'ऐसे और श्लोक')}>

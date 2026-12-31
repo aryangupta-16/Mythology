@@ -2,20 +2,23 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { useState } from 'react';
 import { View } from 'react-native';
 import { Grid, Poster, Ring, Row, Rows, Screen, Section, T, Tabs, Tap } from '@/components/ui';
-import { getPrayer, prayerOfDay, prayers } from '@/lib/content';
-import { dayKey, weekday } from '@/lib/dates';
-import { useApp, useText } from '@/lib/store';
+import { getPrayer, getSeries, getStory, prayerOfDay, prayers, VRAT } from '@/lib/content';
+import { weekday } from '@/lib/dates';
+import { countToday, MALA, useApp, useText } from '@/lib/store';
 import { gradients, radius, useTheme } from '@/lib/theme';
 
 export default function Prayers() {
   const { t, p, lang } = useText();
   const { state } = useApp();
   const c = useTheme();
-  const [tab, setTab] = useState<'aarti' | 'mantra' | 'stotra'>('aarti');
+  const [tab, setTab] = useState<'aarti' | 'katha' | 'mantra' | 'stotra'>('aarti');
   const today = prayerOfDay();
-  const list = prayers.filter((x) => (tab === 'aarti' ? x.kind === 'aarti' || x.kind === 'chalisa' : x.kind === tab));
+  const list =
+    tab === 'katha'
+      ? getSeries(VRAT)!.stories.map((id) => ({ ...getStory(id)!, href: `/story/${id}` as const }))
+      : prayers.filter((x) => (tab === 'aarti' ? x.kind === 'aarti' || x.kind === 'chalisa' : x.kind === tab)).map((x) => ({ ...x, href: `/prayer/${x.id}` as const }));
   const mantra = getPrayer(state.japa.mantra)!;
-  const count = state.japa.day === dayKey() ? state.japa.count : 0;
+  const count = countToday(state);
   return (
     <Screen title={t('Prayers', 'प्रार्थना')}>
       <Grid min={300}>
@@ -34,7 +37,7 @@ export default function Prayers() {
                   {t('Count your mala here', 'यहाँ माला गिनें')}
                 </T>
               </View>
-              <Ring value={(count % 108) / 108 || (count ? 1 : 0)} size={104} stroke={10} track="rgba(255,255,255,0.25)">
+              <Ring value={(count % MALA) / MALA || (count ? 1 : 0)} size={104} stroke={10} track="rgba(255,255,255,0.25)">
                 <T v="title" color="#FFFFFF">
                   {count}
                 </T>
@@ -49,11 +52,12 @@ export default function Prayers() {
           onChange={setTab}
           items={[
             { key: 'aarti', label: t('Aarti and Chalisa', 'आरती और चालीसा') },
+            { key: 'katha', label: t('Vrat Katha', 'व्रत कथा') },
             { key: 'mantra', label: t('Mantras', 'मंत्र') },
             { key: 'stotra', label: t('Shlokas', 'श्लोक') },
           ]}
         />
-        <Rows>{list.map((x, i) => <Row key={x.id} first={i === 0} image={x.image} title={p(x.title)} note={p(x.summary)} href={`/prayer/${x.id}`} />)}</Rows>
+        <Rows>{list.map((x, i) => <Row key={x.id} first={i === 0} image={x.image} title={p(x.title)} note={p(x.summary)} href={x.href} />)}</Rows>
       </View>
       <Section title={t('How to pray at home', 'घर पर पूजा कैसे करें')}>
         <Grid min={156}>

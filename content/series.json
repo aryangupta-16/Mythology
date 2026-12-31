@@ -20,6 +20,7 @@
    "krishna-kaliya",
    "krishna-govardhan",
    "krishna-kamsa",
+   "radha-dust",
    "krishna-sudama"
   ]
  },
@@ -96,7 +97,8 @@
    "shiva-halahala",
    "shiva-ganga",
    "shiva-parvati",
-   "shiva-jyotirlinga"
+   "shiva-jyotirlinga",
+   "ayyappa-tigress"
   ]
  },
  {
@@ -105,7 +107,7 @@
    "Stories of the Goddess",
    "देवी कथा"
   ],
-  "image": "durga",
+  "image": "d-durga",
   "summary": [
    "Strength, fortune and a wife who out-argued Death",
    "शक्ति, सौभाग्य और यम से तर्क जीतने वाली सावित्री"
@@ -118,7 +120,8 @@
    "devi-mahishasura",
    "devi-kali",
    "devi-lakshmi",
-   "devi-savitri"
+   "devi-savitri",
+   "saraswati-boon"
   ]
  },
  {
@@ -146,13 +149,13 @@
  {
   "id": "bhakt-katha",
   "title": [
-   "Vishnu and his devotees",
-   "विष्णु और उनके भक्त"
+   "Gods and devotees",
+   "भगवान और भक्त"
   ],
   "image": "s-gajendra",
   "summary": [
-   "He came each time someone truly called",
-   "जब भी किसी ने सच्चे मन से पुकारा, वे आए"
+   "What happens when someone truly calls",
+   "जब कोई सच्चे मन से पुकारता है"
   ],
   "source": [
    "Bhagavata Purana, Ramayana",
@@ -163,7 +166,33 @@
    "vishnu-dhruva",
    "vishnu-gajendra",
    "vishnu-vamana",
-   "hanuman-sun"
+   "hanuman-sun",
+   "shani-hanuman"
+  ]
+ },
+ {
+  "id": "vrat-katha",
+  "title": [
+   "Vrat Katha",
+   "व्रत कथा"
+  ],
+  "image": "diya",
+  "summary": [
+   "The stories families read aloud on fasting days",
+   "व्रत के दिन परिवार में साथ बैठकर सुनी जाने वाली कथाएँ"
+  ],
+  "source": [
+   "Folk tradition",
+   "लोक परंपरा"
+  ],
+  "stories": [
+   "vrat-satyanarayan",
+   "vrat-karwa-chauth",
+   "vrat-ekadashi",
+   "vrat-somvar",
+   "vrat-guruvar",
+   "vrat-hartalika",
+   "vrat-nag-panchami"
   ]
  }
 ]

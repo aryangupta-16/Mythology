@@ -214,6 +214,13 @@ def test_search_by_words(question, expected):
     assert expected in [d.id for _, d in found][:3]
 
 
+def test_festivals_list_what_to_keep_ready_and_stories_name_their_source():
+    docs = {(d.type, d.id): d.text for d in load(settings.content_dir)}
+    assert "Keep ready for the puja: " in docs["festival", "karwa-chauth"]
+    assert "Keep ready" not in docs["festival", "holi"]
+    assert "Source: Padma Purana." in docs["story", "vrat-ekadashi"]
+
+
 def test_a_verse_number_finds_that_verse():
     assert [d.id for _, d in KNOWLEDGE.named("What does Gita 2.47 mean?")] == ["2", "bg-2-47"]
     assert [d.id for _, d in KNOWLEDGE.named("गीता 7.19")] == ["7"]

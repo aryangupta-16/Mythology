@@ -455,7 +455,7 @@
   "kind": "aarti",
   "deity": "vishnu",
   "lang": "hi",
-  "image": "diyas",
+  "image": "aarti",
   "summary": [
    "The aarti sung in more Indian homes than any other, written by Pandit Shraddha Ram Phillauri around 1870.",
    "भारत के घरों में सबसे अधिक गाई जाने वाली आरती, जिसे पंडित श्रद्धाराम फिल्लौरी ने लगभग 1870 में रचा।"
@@ -716,7 +716,7 @@
   "kind": "aarti",
   "deity": "durga",
   "lang": "hi",
-  "image": "f-navratri",
+  "image": "durga",
   "summary": [
    "The aarti of the Goddess, sung every evening of Navratri.",
    "देवी की आरती, जो नवरात्रि की हर संध्या गाई जाती है।"
@@ -813,7 +813,7 @@
   "kind": "aarti",
   "deity": "shiva",
   "lang": "hi",
-  "image": "shiva",
+  "image": "s-kailash",
   "summary": [
    "Sung on Mondays, in the month of Shravan, and on Maha Shivaratri.",
    "सोमवार, सावन और महाशिवरात्रि पर गाई जाने वाली आरती।"
@@ -984,6 +984,394 @@
     "meaning": [
      "One who sings Hanuman's aarti finds a home in Vaikuntha, the highest place.",
      "जो हनुमानजी की आरती गाता है, वह वैकुंठ में बसकर परम पद पाता है।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kunj-bihari-aarti",
+  "title": [
+   "Aarti Kunj Bihari Ki",
+   "आरती कुंजबिहारी की"
+  ],
+  "kind": "aarti",
+  "deity": "krishna",
+  "lang": "hi",
+  "image": "flute",
+  "summary": [
+   "The aarti of Krishna sung in homes and temples, above all on Janmashtami.",
+   "घर-घर और मंदिरों में गाई जाने वाली कृष्ण की आरती, विशेषकर जन्माष्टमी पर।"
+  ],
+  "verses": [
+   {
+    "text": [
+     "आरती कुंजबिहारी की,",
+     "श्री गिरिधर कृष्णमुरारी की॥"
+    ],
+    "meaning": [
+     "We sing the aarti of Krishna, who roams the groves of Vrindavan and lifted the mountain.",
+     "वृंदावन के कुंजों में विहार करने वाले, गोवर्धनधारी श्रीकृष्ण की हम आरती करते हैं।"
+    ]
+   },
+   {
+    "text": [
+     "गले में बैजंती माला, बजावै मुरली मधुर बाला।",
+     "श्रवण में कुण्डल झलकाला, नंद के आनंद नंदलाला॥"
+    ],
+    "meaning": [
+     "He wears a garland of forest flowers and plays the sweet flute. Earrings shine at his ears. He is the joy of his father Nanda.",
+     "गले में वैजयंती माला है और वे मधुर मुरली बजाते हैं। कानों में कुंडल झलकते हैं। वे नंद बाबा के आनंद हैं।"
+    ]
+   },
+   {
+    "text": [
+     "गगन सम अंग कांति काली, राधिका चमक रही आली।",
+     "लतन में ठाढ़े बनमाली॥"
+    ],
+    "meaning": [
+     "His body is dark like a rain-filled sky, and Radha shines beside him. The Lord of the forest stands among the vines.",
+     "उनका श्याम तन मेघ भरे आकाश जैसा है और पास में राधिका चमक रही हैं। वनमाली लताओं के बीच खड़े हैं।"
+    ]
+   },
+   {
+    "text": [
+     "भ्रमर सी अलक, कस्तूरी तिलक, चंद्र सी झलक।",
+     "ललित छवि श्यामा प्यारी की॥"
+    ],
+    "meaning": [
+     "Curls dark as bees, a mark of musk on the brow, a face like the moon. How lovely is the sight of Krishna with his beloved Radha.",
+     "भौंरों जैसी काली अलकें, माथे पर कस्तूरी का तिलक, चंद्रमा जैसी झलक। श्यामा प्यारी के साथ यह छवि मनोहर है।"
+    ]
+   },
+   {
+    "text": [
+     "कनकमय मोर मुकुट बिलसै, देवता दरसन को तरसैं।",
+     "गगन सों सुमन रासि बरसै॥"
+    ],
+    "meaning": [
+     "A golden crown with a peacock feather rests on his head. Even the gods long to see him, and flowers rain from the sky.",
+     "सिर पर सोने का मोर मुकुट शोभित है। देवता भी दर्शन को तरसते हैं और आकाश से फूल बरसते हैं।"
+    ]
+   },
+   {
+    "text": [
+     "बजे मुरचंग, मधुर मिरदंग, ग्वालिन संग।",
+     "अतुल रति गोप कुमारी की॥"
+    ],
+    "meaning": [
+     "The murchang and the sweet mridang play as he dances with the cowherd girls, whose love has no equal.",
+     "मुरचंग और मधुर मृदंग बज रहे हैं, ग्वालिनें साथ हैं। गोप कुमारियों का प्रेम अतुलनीय है।"
+    ]
+   },
+   {
+    "text": [
+     "जहाँ ते प्रकट भई गंगा, सकल मन हारिणि श्री गंगा।",
+     "स्मरन ते होत मोह भंगा॥"
+    ],
+    "meaning": [
+     "From these feet the Ganga came, who wins every heart. Remembering them ends all confusion.",
+     "इन्हीं चरणों से सबका मन हरने वाली गंगा प्रकट हुईं। इनके स्मरण से मोह मिट जाता है।"
+    ]
+   },
+   {
+    "text": [
+     "बसी शिव सीस, जटा के बीच, हरै अघ कीच।",
+     "चरन छवि श्रीबनवारी की॥"
+    ],
+    "meaning": [
+     "She rests in the locks of Shiva and washes away wrong. Such is the beauty of Krishna's feet.",
+     "वे शिव की जटाओं में बसीं और पाप की कीच हर लेती हैं। ऐसी है श्री बनवारी के चरणों की शोभा।"
+    ]
+   },
+   {
+    "text": [
+     "चमकती उज्ज्वल तट रेनू, बज रही वृंदावन बेनू।",
+     "चहुँ दिसि गोपि ग्वाल धेनू॥"
+    ],
+    "meaning": [
+     "The bright sand of the riverbank glitters and the flute sounds through Vrindavan. On every side are gopis, cowherds and cows.",
+     "यमुना तट की उजली रेत चमक रही है और वृंदावन में वेणु बज रही है। चारों ओर गोपियाँ, ग्वाले और गायें हैं।"
+    ]
+   },
+   {
+    "text": [
+     "हँसत मृदु मंद, चाँदनी चंद, कटत भव फंद।",
+     "टेर सुन दीन दुखारी की॥"
+    ],
+    "meaning": [
+     "He smiles softly in the moonlight, and the knots of worldly life come undone. Lord, hear the call of those in sorrow.",
+     "चाँदनी में वे मंद-मंद मुस्कुराते हैं और संसार के बंधन कट जाते हैं। हे प्रभु, दीन-दुखियों की पुकार सुनिए।"
+    ]
+   },
+   {
+    "text": [
+     "आरती कुंजबिहारी की,",
+     "श्री गिरिधर कृष्णमुरारी की॥"
+    ],
+    "meaning": [
+     "We sing the aarti of Krishna, who roams the groves of Vrindavan and lifted the mountain.",
+     "कुंजबिहारी, गोवर्धनधारी श्रीकृष्ण की हम आरती करते हैं।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "saraswati-aarti",
+  "title": [
+   "Jai Saraswati Mata",
+   "जय सरस्वती माता"
+  ],
+  "kind": "aarti",
+  "deity": "saraswati",
+  "lang": "hi",
+  "image": "saraswati",
+  "summary": [
+   "For students, singers and anyone starting to learn.",
+   "विद्यार्थियों, गायकों और सीखना आरंभ करने वालों के लिए।"
+  ],
+  "verses": [
+   {
+    "text": [
+     "जय सरस्वती माता, मैया जय सरस्वती माता।",
+     "सदगुण वैभव शालिनि, त्रिभुवन विख्याता॥"
+    ],
+    "meaning": [
+     "Victory to Mother Saraswati, rich in every virtue and known in all three worlds.",
+     "माता सरस्वती की जय हो, जो सद्गुणों के वैभव से संपन्न हैं और तीनों लोकों में विख्यात हैं।"
+    ]
+   },
+   {
+    "text": [
+     "चंद्रवदनि पद्मासिनि, द्युति मंगलकारी।",
+     "सोहे शुभ हंस सवारी, अतुल तेजधारी॥"
+    ],
+    "meaning": [
+     "Her face is like the moon and she sits on a lotus. Her light brings good. She rides a white swan and her radiance has no equal.",
+     "चंद्रमा जैसा मुख, कमल का आसन और मंगलकारी आभा। शुभ हंस उनकी सवारी है और उनका तेज अतुलनीय है।"
+    ]
+   },
+   {
+    "text": [
+     "बाएँ कर में वीणा, दाएँ कर माला।",
+     "शीश मुकुट मणि सोहे, गल मोतियन माला॥"
+    ],
+    "meaning": [
+     "In her left hand is the veena, in her right a rosary. A jewelled crown is on her head and pearls are at her neck.",
+     "बाएँ हाथ में वीणा, दाएँ हाथ में माला, सिर पर मणि जड़ा मुकुट और गले में मोतियों की माला है।"
+    ]
+   },
+   {
+    "text": [
+     "देवी शरण जो आए, उनका उद्धार किया।",
+     "पैठी मंथरा दासी, रावण संहार किया॥"
+    ],
+    "meaning": [
+     "She lifts up all who come to her. By moving the maid Manthara to speak, she set in motion the end of Ravana.",
+     "जो देवी की शरण आया, उसका उद्धार हुआ। मंथरा की वाणी में बैठकर उन्होंने रावण के अंत का मार्ग बनाया।"
+    ]
+   },
+   {
+    "text": [
+     "विद्या ज्ञान प्रदायिनि, ज्ञान प्रकाश भरो।",
+     "मोह अज्ञान और तिमिर का, जग से नाश करो॥"
+    ],
+    "meaning": [
+     "Giver of learning, fill us with light. Remove delusion, ignorance and darkness from the world.",
+     "हे विद्या और ज्ञान देने वाली, हममें प्रकाश भरो। जग से मोह, अज्ञान और अंधकार मिटाओ।"
+    ]
+   },
+   {
+    "text": [
+     "धूप दीप फल मेवा, माँ स्वीकार करो।",
+     "ज्ञानचक्षु दे माता, जग निस्तार करो॥"
+    ],
+    "meaning": [
+     "Mother, accept this incense, lamp, fruit and sweets. Give us eyes that truly see, and carry the world across.",
+     "माँ, धूप, दीप, फल और मेवा स्वीकार करो। ज्ञान की आँखें देकर जग का उद्धार करो।"
+    ]
+   },
+   {
+    "text": [
+     "माँ सरस्वती की आरती, जो कोई जन गावे।",
+     "हितकारी सुखकारी, ज्ञान भक्ति पावे॥"
+    ],
+    "meaning": [
+     "Whoever sings this aarti of Mother Saraswati finds what is good and happy, along with wisdom and devotion.",
+     "जो कोई माँ सरस्वती की यह आरती गाता है, वह हित, सुख, ज्ञान और भक्ति पाता है।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shani-aarti",
+  "title": [
+   "Jai Jai Shri Shanidev",
+   "जय जय श्री शनिदेव"
+  ],
+  "kind": "aarti",
+  "deity": "shani",
+  "lang": "hi",
+  "image": "d-shani",
+  "summary": [
+   "Sung on Saturdays with a lamp of mustard or sesame oil.",
+   "शनिवार को सरसों या तिल के तेल का दीप जलाकर गाई जाती है।"
+  ],
+  "verses": [
+   {
+    "text": [
+     "जय जय श्री शनिदेव भक्तन हितकारी।",
+     "सूरज के पुत्र प्रभु छाया महतारी॥"
+    ],
+    "meaning": [
+     "Victory to Shani Dev, who does good to his devotees, son of the Sun and of Mother Chhaya.",
+     "भक्तों का हित करने वाले, सूर्यपुत्र और छाया माता के लाल श्री शनिदेव की जय हो।"
+    ]
+   },
+   {
+    "text": [
+     "श्याम अंग वक्र दृष्टि चतुर्भुजा धारी।",
+     "नीलाम्बर धार नाथ गज की असवारी॥"
+    ],
+    "meaning": [
+     "He is dark in form, with a sidelong gaze and four arms. He wears blue and rides an elephant.",
+     "श्याम शरीर, तिरछी दृष्टि और चार भुजाएँ हैं। वे नीले वस्त्र पहनते हैं और हाथी पर सवार होते हैं।"
+    ]
+   },
+   {
+    "text": [
+     "क्रीट मुकुट शीश राजित दिपत है लिलारी।",
+     "मुक्तन की माला गले शोभित बलिहारी॥"
+    ],
+    "meaning": [
+     "A crown rests on his head and his forehead glows. A string of pearls adorns his neck.",
+     "सिर पर मुकुट विराजता है, ललाट दमकता है और गले में मोतियों की माला शोभित है।"
+    ]
+   },
+   {
+    "text": [
+     "मोदक मिष्ठान पान चढ़त हैं सुपारी।",
+     "लोहा तिल तेल उड़द महिषी अति प्यारी॥"
+    ],
+    "meaning": [
+     "Sweets, betel leaf and nut are offered to him. Iron, sesame, oil and black gram are dear to him.",
+     "उन्हें मोदक, मिठाई, पान और सुपारी चढ़ती है। लोहा, तिल, तेल, उड़द और भैंस उन्हें प्रिय हैं।"
+    ]
+   },
+   {
+    "text": [
+     "देव दनुज ऋषि मुनि सुमिरत नर नारी।",
+     "विश्वनाथ धरत ध्यान शरण हैं तुम्हारी॥"
+    ],
+    "meaning": [
+     "Gods, demons, sages, men and women all remember you. Even Vishwanath meditates. We have come to you for shelter.",
+     "देव, दानव, ऋषि, मुनि, नर-नारी सब आपका स्मरण करते हैं। हम आपकी शरण में हैं।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "satyanarayan-aarti",
+  "title": [
+   "Jai Lakshmi Ramana",
+   "जय लक्ष्मी रमणा"
+  ],
+  "kind": "aarti",
+  "deity": "vishnu",
+  "lang": "hi",
+  "image": "satyanarayan",
+  "summary": [
+   "Sung at the close of the Satyanarayan Katha.",
+   "सत्यनारायण कथा के अंत में गाई जाने वाली आरती।"
+  ],
+  "verses": [
+   {
+    "text": [
+     "जय लक्ष्मी रमणा, स्वामी जय लक्ष्मी रमणा।",
+     "सत्यनारायण स्वामी, जन पातक हरणा॥"
+    ],
+    "meaning": [
+     "Victory to the Lord of Lakshmi, Satyanarayan, who takes away the wrongs of his people.",
+     "लक्ष्मीपति सत्यनारायण स्वामी की जय हो, जो भक्तों के पाप हर लेते हैं।"
+    ]
+   },
+   {
+    "text": [
+     "रत्नजड़ित सिंहासन, अद्भुत छवि राजे।",
+     "नारद करत निराजन, घंटा ध्वनि बाजे॥"
+    ],
+    "meaning": [
+     "He sits on a throne set with gems, wonderful to see. Narada waves the lamp and bells ring.",
+     "रत्नजड़ित सिंहासन पर उनकी अद्भुत छवि विराजती है। नारद आरती करते हैं और घंटा बजता है।"
+    ]
+   },
+   {
+    "text": [
+     "प्रकट भए कलि कारण, द्विज को दर्श दियो।",
+     "बूढ़ो ब्राह्मण बनकर, कंचन महल कियो॥"
+    ],
+    "meaning": [
+     "He appeared for the people of this age. He came to a poor brahmin as an old man and turned his hut into a golden home.",
+     "कलियुग के लोगों के लिए वे प्रकट हुए। बूढ़े ब्राह्मण का रूप लेकर निर्धन द्विज को दर्शन दिए और उसका घर सोने सा कर दिया।"
+    ]
+   },
+   {
+    "text": [
+     "दुर्बल भील कठारो, इन पर कृपा करी।",
+     "चंद्रचूड़ एक राजा, जिनकी विपति हरी॥"
+    ],
+    "meaning": [
+     "He was kind to a poor woodcutter, and took away the troubles of King Chandrachuda.",
+     "दुर्बल लकड़हारे भील पर कृपा की और राजा चंद्रचूड़ की विपत्ति हरी।"
+    ]
+   },
+   {
+    "text": [
+     "वैश्य मनोरथ पायो, श्रद्धा तज दीनी।",
+     "सो फल भोग्यो प्रभुजी, फिर स्तुति कीनी॥"
+    ],
+    "meaning": [
+     "A merchant got his wish and then forgot his promise. He bore the result, and turned back to praise.",
+     "वैश्य ने मनोरथ पाकर श्रद्धा छोड़ दी। उसका फल भोगा और फिर प्रभु की स्तुति की।"
+    ]
+   },
+   {
+    "text": [
+     "भाव भक्ति के कारण, छिन-छिन रूप धर्यो।",
+     "श्रद्धा धारण कीनी, तिनको काज सर्यो॥"
+    ],
+    "meaning": [
+     "For love and devotion he takes a new form each moment. Those who keep faith see their work done.",
+     "भाव और भक्ति के कारण प्रभु क्षण-क्षण रूप धरते हैं। जिन्होंने श्रद्धा रखी, उनके काम पूरे हुए।"
+    ]
+   },
+   {
+    "text": [
+     "ग्वाल बाल संग राजा, वन में भक्ति करी।",
+     "मनवांछित फल दीनो, दीनदयाल हरी॥"
+    ],
+    "meaning": [
+     "A king worshipped in the forest with the cowherds, and the Lord who is kind to the humble gave him what he sought.",
+     "राजा ने वन में ग्वालबालों के साथ भक्ति की और दीनदयाल हरि ने मनचाहा फल दिया।"
+    ]
+   },
+   {
+    "text": [
+     "चढ़त प्रसाद सवाया, कदली फल मेवा।",
+     "धूप दीप तुलसी से, राजी सत्यदेवा॥"
+    ],
+    "meaning": [
+     "Prasad is offered with bananas and dry fruit. Incense, a lamp and tulsi are enough to please him.",
+     "केले, फल और मेवे का सवाया प्रसाद चढ़ता है। धूप, दीप और तुलसी से ही सत्यदेव प्रसन्न हो जाते हैं।"
+    ]
+   },
+   {
+    "text": [
+     "श्री सत्यनारायण जी की आरती, जो कोई नर गावे।",
+     "कहत शिवानंद स्वामी, मनवांछित फल पावे॥"
+    ],
+    "meaning": [
+     "Whoever sings this aarti, says Shivananda Swami, receives the wish of their heart.",
+     "स्वामी शिवानंद कहते हैं, जो कोई यह आरती गाता है, वह मनचाहा फल पाता है।"
     ]
    }
   ]
@@ -1452,6 +1840,59 @@
     "meaning": [
      "I bow to the Sun.",
      "मैं सूर्यदेव को नमन करता हूँ।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "radhe-krishna",
+  "title": [
+   "Radhe Krishna",
+   "राधे कृष्ण"
+  ],
+  "kind": "mantra",
+  "deity": "radha",
+  "lang": "hi",
+  "image": "d-radha",
+  "summary": [
+   "The two names together, as they are sung in Braj.",
+   "दोनों नाम एक साथ, जैसे ब्रज में गाए जाते हैं।"
+  ],
+  "verses": [
+   {
+    "text": [
+     "राधे कृष्ण राधे कृष्ण कृष्ण कृष्ण राधे राधे।",
+     "राधे श्याम राधे श्याम श्याम श्याम राधे राधे॥"
+    ],
+    "meaning": [
+     "A call to Radha and Krishna, love and the beloved, who are never apart.",
+     "राधा और कृष्ण का स्मरण, जो प्रेम और प्रियतम के रूप में कभी अलग नहीं।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ayyappa-mantra",
+  "title": [
+   "Swamiye Saranam Ayyappa",
+   "स्वामिये शरणम् अय्यप्पा"
+  ],
+  "kind": "mantra",
+  "deity": "ayyappa",
+  "lang": "sa",
+  "image": "d-ayyappa",
+  "summary": [
+   "The call of every pilgrim on the hill of Sabarimala.",
+   "शबरीमला की चढ़ाई पर हर यात्री की पुकार।"
+  ],
+  "verses": [
+   {
+    "text": [
+     "स्वामिये शरणम् अय्यप्पा॥"
+    ],
+    "meaning": [
+     "Lord Ayyappa, I take shelter in you.",
+     "हे स्वामी अय्यप्पा, मैं आपकी शरण में हूँ।"
     ]
    }
   ]

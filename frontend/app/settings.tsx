@@ -51,7 +51,7 @@ export default function Settings() {
   const [asking, setAsking] = useState(false);
   const { remind } = state;
 
-  const toggle = async (key: 'daily' | 'festivals') => {
+  const toggle = async (key: 'daily' | 'festivals' | 'ekadashi' | 'diya') => {
     if (!remind[key] && !(await allowReminders())) return setBlocked(true);
     setBlocked(false);
     update((s) => ({ remind: { ...s.remind, [key]: !s.remind[key] } }));
@@ -73,6 +73,8 @@ export default function Settings() {
           <Switch label={t('A verse each morning', 'हर सुबह एक श्लोक')} note={t('One quiet notification a day', 'दिन में एक शांत सूचना')} on={remind.daily} onPress={() => void toggle('daily')} />
           {remind.daily ? <Choice label={t('Time', 'समय')} value={remind.hour} options={[[6, t('6 am', 'प्रातः 6')], [7, t('7 am', 'प्रातः 7')], [8, t('8 am', 'प्रातः 8')], [20, t('8 pm', 'रात 8')]]} onChange={(hour) => update((s) => ({ remind: { ...s.remind, hour } }))} /> : null}
           <Switch label={t('Festival reminders', 'पर्व स्मरण')} note={t('The evening before each festival', 'हर पर्व की पिछली संध्या')} on={remind.festivals} onPress={() => void toggle('festivals')} />
+          <Switch label={t('Ekadashi reminders', 'एकादशी स्मरण')} note={t('The evening before each fast', 'हर व्रत की पिछली संध्या')} on={remind.ekadashi} onPress={() => void toggle('ekadashi')} />
+          <Switch label={t('Evening diya', 'संध्या दीप')} note={t('Every day at 6:30 pm', 'प्रतिदिन संध्या 6:30 बजे')} on={remind.diya} onPress={() => void toggle('diya')} />
           {blocked ? (
             <View style={{ gap: 12, alignItems: 'flex-start' }}>
               <T color={c.danger}>{t('Notifications are turned off for this app in your phone settings.', 'फ़ोन की सेटिंग में इस ऐप की सूचनाएँ बंद हैं।')}</T>

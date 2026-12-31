@@ -29,7 +29,7 @@ export default function Calendar() {
   const p1 = getPanchang(picked);
   const events = days.flatMap((d) => [
     ...d.festivals.map((f) => ({ key: f.id, title: p(f.title), date: d.date, href: `/festival/${f.id}` as const, image: f.image })),
-    ...(d.sacred ? [{ key: d.key, title: p(d.sacred.title), date: d.date, href: undefined, image: undefined }] : []),
+    ...(d.sacred ? [{ key: d.key, title: p(d.sacred.title), date: d.date, href: d.sacred.kind === 'ekadashi' ? ('/guide/ekadashi-vrat' as const) : undefined, image: undefined }] : []),
   ]);
   const move = (by: number) => {
     const next = new Date(month.getFullYear(), month.getMonth() + by, 1);
