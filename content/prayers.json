@@ -619,7 +619,7 @@
   "kind": "aarti",
   "deity": "lakshmi",
   "lang": "hi",
-  "image": "lakshmi",
+  "image": "d-lakshmi",
   "summary": [
    "Sung on Diwali night and on Fridays to welcome the Goddess of fortune.",
    "दीपावली की रात और शुक्रवार को माँ लक्ष्मी के स्वागत में गाई जाती है।"
@@ -813,7 +813,7 @@
   "kind": "aarti",
   "deity": "shiva",
   "lang": "hi",
-  "image": "s-kailash",
+  "image": "s-baraat",
   "summary": [
    "Sung on Mondays, in the month of Shravan, and on Maha Shivaratri.",
    "सोमवार, सावन और महाशिवरात्रि पर गाई जाने वाली आरती।"
@@ -997,7 +997,7 @@
   "kind": "aarti",
   "deity": "krishna",
   "lang": "hi",
-  "image": "flute",
+  "image": "s-radha",
   "summary": [
    "The aarti of Krishna sung in homes and temples, above all on Janmashtami.",
    "घर-घर और मंदिरों में गाई जाने वाली कृष्ण की आरती, विशेषकर जन्माष्टमी पर।"
@@ -1124,7 +1124,7 @@
   "kind": "aarti",
   "deity": "saraswati",
   "lang": "hi",
-  "image": "saraswati",
+  "image": "d-saraswati",
   "summary": [
    "For students, singers and anyone starting to learn.",
    "विद्यार्थियों, गायकों और सीखना आरंभ करने वालों के लिए।"
@@ -1452,7 +1452,7 @@
   "kind": "stotra",
   "deity": "saraswati",
   "lang": "sa",
-  "image": "saraswati",
+  "image": "d-saraswati",
   "summary": [
    "Recited by students before study and on Vasant Panchami.",
    "विद्यार्थी अध्ययन से पहले और वसंत पंचमी पर इसका पाठ करते हैं।"

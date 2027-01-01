@@ -1,0 +1,23 @@
+# Hosts the question service on Render: New > Blueprint, then choose this repository.
+services:
+  - type: web
+    name: punyakatha
+    runtime: docker
+    region: singapore # the closest one to India
+    # "free" sleeps after 15 minutes without use, and the next question then waits about a minute.
+    # Change it to 0.5c-512mb (7 US dollars a month) before the public release.
+    plan: free
+    numInstances: 1 # the limits are counted in memory
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    buildFilter:
+      paths:
+        - backend/**
+        - content/**
+        - render.yaml
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false # Render asks for it. Never write it here.
+      - key: CLIENT_IP_HEADER
+        value: cf-connecting-ip

@@ -1,6 +1,6 @@
 # Privacy policy for Punyakatha
 
-Last updated: 28 December 2026
+Last updated: 1 January 2027
 
 **What stays on your phone.** Saved items, reading progress, japa counts, daily practice, settings and past questions are kept
 only on your phone. There is no account. You can delete all of it in Settings, or by removing the app.
@@ -23,4 +23,4 @@ Reminders are set on your phone and do not pass through our server.
 
 **Changes.** If this policy changes, the new version will appear on this page with a new date.
 
-**Contact.** CONTACT EMAIL TO BE ADDED
+**Contact.** aryanguptaa.1604@gmail.com

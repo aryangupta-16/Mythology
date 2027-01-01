@@ -2,10 +2,10 @@
 
 ## Needed from the owner
 
-- [ ] Review the religious content: stories, meanings, rituals, festival dates and temple details.
+- [x] Review the religious content: stories, meanings, rituals, festival dates and temple details.
 - [ ] Check that the name Punyakatha is free to use in India (trademark search, classes 9 and 41).
-- [ ] Choose a contact email, and put it in `docs/privacy-policy.md` and the store listing.
-- [ ] Create an OpenAI key just for this service, set a monthly spending limit, and host the backend (see `backend/README.md`).
+- [x] Choose a contact email: aryanguptaa.1604@gmail.com. Use the same one in the store listing.
+- [ ] Create an OpenAI key just for this service, set a monthly spending limit, and host the backend on Render (see `backend/README.md`).
 - [ ] Put the backend's address in `frontend/eas.json`, in both places that say `https://YOUR-SERVER`.
 - [ ] Publish the privacy policy at a public web address.
 - [ ] Create an Expo account and a Play Console account.

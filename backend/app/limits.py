@@ -32,8 +32,10 @@ class Limiter:
         return True
 
 
-def client_address(request: Request, trusted_proxies: int) -> str:
-    """The caller's address. Each trusted proxy adds one entry at the right end of the header."""
+def client_address(request: Request, trusted_proxies: int, header: str = "") -> str:
+    """The caller's address. Each trusted proxy adds one entry at the right end of X-Forwarded-For."""
+    if header and (address := request.headers.get(header, "").strip()):
+        return address
     if trusted_proxies > 0:
         chain = [x.strip() for x in request.headers.get("x-forwarded-for", "").split(",") if x.strip()]
         if len(chain) >= trusted_proxies:

@@ -276,16 +276,12 @@ export function HeroScreen({
 // Where the subject sits in pictures that are taller than the space they are shown in.
 const FOCUS: Partial<Record<ImageKey, ImageContentPosition>> = {
   'd-shiva': { top: '10%', left: '50%' },
-  shiva: { top: '30%', left: '50%' },
-  'lanka-burning': { top: 0, left: 0 },
-  's-ayyappa': { top: '50%', left: '92%' },
-  's-ganga2': { top: 0, left: '50%' },
   omkareshwar: { top: '50%', left: '92%' },
   aarti: { top: '50%', left: '100%' },
 };
 
 export function Photo({ name, style, priority }: { name: ImageKey; style?: StyleProp<ViewStyle>; priority?: boolean }) {
-  const portrait = /^(d-|s-|f-|ram$|yashoda|hanuman|lanka|krishna|durga|lakshmi|saraswati|flute)/.test(name);
+  const portrait = /^(d-|s-|f-|ram$|shiva$|yashoda|govardhan|wheel|ekadashi|satyanarayan|thali|hanuman|lanka|krishna|durga|lakshmi|saraswati|flute)/.test(name);
   return (
     <View style={[{ overflow: 'hidden', backgroundColor: '#5A3B66' }, style]} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
       <Image

@@ -24,6 +24,9 @@ class Settings(BaseSettings):
     # How many proxies the host puts in front of this service. Most hosts add one.
     # With 0 the X-Forwarded-For header is ignored, because anyone can write it.
     trusted_proxies: int = 0
+    # A header that the host itself always overwrites with the caller's address. It is used before the setting above.
+    # On Render this is cf-connecting-ip.
+    client_ip_header: str = ""
 
     # Only web pages are subject to CORS. The phone apps are not.
     cors_origins: list[str] = ["http://localhost:8081"]

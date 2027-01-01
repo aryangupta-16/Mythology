@@ -193,6 +193,9 @@ def test_forwarded_address_cannot_be_faked():
     request = NS(headers={"x-forwarded-for": "1.1.1.1, 2.2.2.2"}, client=NS(host="9.9.9.9"))
     assert client_address(request, 0) == "9.9.9.9"
     assert client_address(request, 1) == "2.2.2.2"
+    assert client_address(request, 1, "cf-connecting-ip") == "2.2.2.2"  # the host did not send it
+    request.headers["cf-connecting-ip"] = "3.3.3.3"
+    assert client_address(request, 1, "cf-connecting-ip") == "3.3.3.3"
 
 
 KNOWLEDGE = Knowledge(load(settings.content_dir))

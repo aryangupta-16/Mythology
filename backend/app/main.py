@@ -154,7 +154,7 @@ async def chat(request: Request, body: ChatIn) -> StreamingResponse:
         raise HTTPException(422, "The last message must be a question.")
     crisis = in_crisis(body.messages[-1].content)
     has_ai = request.app.state.ai is not None
-    allowed = has_ai and request.app.state.limiter.allow(client_address(request, settings.trusted_proxies))
+    allowed = has_ai and request.app.state.limiter.allow(client_address(request, settings.trusted_proxies, settings.client_ip_header))
     if not crisis and not has_ai:
         raise HTTPException(503, "Answers are not available right now.")
     if not crisis and not allowed:
@@ -169,7 +169,7 @@ async def chat(request: Request, body: ChatIn) -> StreamingResponse:
 @app.post("/report", status_code=202)
 async def report(request: Request, body: ReportIn) -> dict:
     """Reports go to the service log, where the owner reads them. No address or device is recorded."""
-    if not request.app.state.reports.allow(client_address(request, settings.trusted_proxies)):
+    if not request.app.state.reports.allow(client_address(request, settings.trusted_proxies, settings.client_ip_header)):
         raise HTTPException(429, "Too many reports.")
     clean = {k: re.sub(r"\s+", " ", v) for k, v in body.model_dump().items()}
     log.info("REPORT %s", json.dumps(clean, ensure_ascii=False))

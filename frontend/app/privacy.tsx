@@ -24,6 +24,10 @@ const POINTS: [[string, string], [string, string]][] = [
     ['Your choice', 'आपका अधिकार'],
     ['Settings has one button that deletes everything the app has stored on this phone.', 'सेटिंग्स में एक बटन है जो इस फ़ोन पर ऐप का सहेजा सब कुछ हटा देता है।'],
   ],
+  [
+    ['Contact', 'संपर्क'],
+    ['Write to aryanguptaa.1604@gmail.com', 'aryanguptaa.1604@gmail.com पर लिखें'],
+  ],
 ];
 
 export default function Privacy() {

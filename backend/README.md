@@ -23,12 +23,15 @@ Put these in `.env` locally, or in the host's settings. The full list is in `app
 | --- | --- |
 | `OPENAI_API_KEY` | Needed for answers. |
 | `TRUSTED_PROXIES` | How many proxies the host puts in front, usually `1`. If it is wrong, all readers share one limit. |
+| `CLIENT_IP_HEADER` | Used instead of the above when the host sends the reader's address in its own header. On Render: `cf-connecting-ip`. |
 | `QUESTIONS_PER_DAY` | A cap for the whole service, 2000 by default. |
 | `CORS_ORIGINS` | Only for a web version of the app. |
 
 ## Deploy
 
-Any host that runs a Docker image will do. Build from the repository root, because the image includes `content/`:
+**Render:** choose New > Blueprint, pick this repository and paste the OpenAI key when asked. Everything else is in `render.yaml`.
+
+Any other host that runs a Docker image will do. Build from the repository root, because the image includes `content/`:
 
 ```sh
 docker build -f backend/Dockerfile -t punyakatha .
