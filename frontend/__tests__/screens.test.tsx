@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { fireEvent, renderRouter, screen, waitFor } from 'expo-router/testing-library';
+import { act, fireEvent, renderRouter, screen, waitFor } from 'expo-router/testing-library';
+import { DeviceEventEmitter, Platform, StyleSheet } from 'react-native';
 import { getDeity } from '@/lib/content';
 import { initialState } from '@/lib/store';
 
@@ -82,4 +83,30 @@ test('reminders are offered after the first practice, and only once', async () =
   await fireEvent.press(await screen.findByLabelText('Light a diya, mark as done'));
   await fireEvent.press(await screen.findByLabelText('Not now'));
   await waitFor(() => expect(screen.queryByText('A good beginning')).toBeNull());
+});
+
+test.each([
+  ['/ask', 'Your question'],
+  ['/greet/diwali', 'Your name on the card'],
+])('on Android the keyboard does not cover the text box on %s', async (url, label) => {
+  const os = jest.replaceProperty(Platform, 'OS', 'android');
+  try {
+    await open(url, { aiConsent: true });
+    const input = await screen.findByLabelText(label);
+    const padding = () => {
+      for (let v = input.parent; v; v = v.parent) {
+        const style = StyleSheet.flatten(v.props.style) as { paddingBottom?: number } | undefined;
+        if (v.props.onLayout && style?.paddingBottom !== undefined) return { view: v, bottom: style.paddingBottom };
+      }
+      return null;
+    };
+    await fireEvent(padding()!.view, 'layout', { persist() {}, nativeEvent: { layout: { x: 0, y: 0, width: 400, height: 730 } } });
+    expect(padding()!.bottom).toBe(0);
+    await act(async () => void DeviceEventEmitter.emit('keyboardDidShow', { duration: 0, easing: 'keyboard', endCoordinates: { screenX: 0, screenY: 500, width: 400, height: 276 } }));
+    expect(padding()!.bottom).toBe(230);
+    await act(async () => void DeviceEventEmitter.emit('keyboardDidHide', { endCoordinates: { screenX: 0, screenY: 800, width: 400, height: 0 } }));
+    expect(padding()!.bottom).toBe(0);
+  } finally {
+    os.restore();
+  }
 });

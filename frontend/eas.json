@@ -14,13 +14,13 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://YOUR-SERVER"
+        "EXPO_PUBLIC_API_URL": "https://punyakatha.onrender.com"
       }
     },
     "production": {
       "autoIncrement": true,
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://YOUR-SERVER"
+        "EXPO_PUBLIC_API_URL": "https://punyakatha.onrender.com"
       }
     }
   },

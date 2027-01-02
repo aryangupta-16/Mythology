@@ -1,6 +1,6 @@
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, KeyboardAvoidingView, Platform, ScrollView, TextInput, View } from 'react-native';
+import { ActivityIndicator, Keyboard, KeyboardAvoidingView, Platform, ScrollView, TextInput, View } from 'react-native';
 import type { Href } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Icon } from '@/components/Icon';
@@ -99,6 +99,8 @@ export default function Ask() {
     const next = { ...chat, messages: [...chat.messages, { id: newId(), role: 'user' as const, text: clean }] };
     setChat(next);
     setDraft('');
+    // On a phone the keyboard would cover most of the answer while it is being written.
+    if (Platform.OS !== 'web') Keyboard.dismiss();
     void run(next);
   };
 
@@ -112,7 +114,7 @@ export default function Ask() {
 
   const hindiInput = /[\u0900-\u097f]/.test(draft || t('', 'अ'));
   return (
-    <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+    <KeyboardAvoidingView style={{ flex: 1 }} behavior="padding">
       <Ground />
       <ScrollView
         ref={scroll}

@@ -58,6 +58,13 @@
           "color": "#C93A72"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "fd8034a3-0266-40e3-985b-76e3d362c5c7"
+      }
+    },
+    "owner": "aryan-1604s-team"
   }
 }
